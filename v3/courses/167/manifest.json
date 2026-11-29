@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 3,
+  "course": 167,
+  "gameplayRules": "studio-v1",
+  "geometrySHA256": "450fb237c315839066b0f9561e4b96cd4d804cfd31f5934f69f31420c579873a",
+  "artworkSHA256": "a98a2b655cfe9d72852291c72b318e2399a45e3cfb5ab1967f90bf8b6d0b79c3",
+  "artRulesVersion": "course-studio-artwork-1",
+  "minimumAppVersion": "1.8",
+  "mowing": "diagonal",
+  "forest": "northwoods"
+}

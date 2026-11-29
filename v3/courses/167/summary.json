@@ -1,0 +1,196 @@
+{
+  "course": 167,
+  "date": "2026-11-30",
+  "name": "Saddle Bay",
+  "studioJob": "63290bc2-20b7-4b03-b113-da7bd200a070",
+  "draftFingerprint": "4bf483f1dea3b1b59a2b4467accc12c63f2418b151ab083c7e4fb0474f343e64",
+  "approval": {
+    "approvedAt": "2026-11-29T00:17:03.592Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 167,
+        "artworkSHA256": "d41364afa15bdc8b9cc9cdb2ff9f6369311600cdc35169e9b8075b906ea32941",
+        "schemaVersion": 1,
+        "geometrySHA256": "1a7273a19fb28a69444eae30a189c82b81c892ed598fd46749357cf7ae3331b1",
+        "artRulesVersion": "fairway-stripes-v4"
+      },
+      "pairMatchupID": null
+    },
+    "artworkOverrides": [],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "450fb237c315839066b0f9561e4b96cd4d804cfd31f5934f69f31420c579873a",
+  "artworkSHA256": "a98a2b655cfe9d72852291c72b318e2399a45e3cfb5ab1967f90bf8b6d0b79c3",
+  "artworkReview": {
+    "issues": [],
+    "reason": "The illustration preserves the mapped property silhouette, hole directions, fairway sections, water and both timber bridges. All tees and greens are visible, and the fairways have clear diagonal mowing stripes. The putting greens read as continuous surfaces, and the woodland leaves the mapped playing corridors clear. The illustration preserves the mapped property silhouette, tee-to-green directions, fairway sections, water extents, bunkers, and both timber bridges. All mapped fairway sections have visible diagonal striping, the greens read as continuous natural putting surfaces, and the course is clearly framed on white with no drawn paths.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property silhouette, hole directions, fairway sections, water and both timber bridges. All tees and greens are visible, and the fairways have clear diagonal mowing stripes. The putting greens read as continuous surfaces, and the woodland leaves the mapped playing corridors clear.",
+          "scores": {
+            "naturalGreens": 4,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 5
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0f6244e398267515016b0b6e6e0dbc87d1aa9567748cdcf6bb"
+      },
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property silhouette, tee-to-green directions, fairway sections, water extents, bunkers, and both timber bridges. All mapped fairway sections have visible diagonal striping, the greens read as continuous natural putting surfaces, and the course is clearly framed on white with no drawn paths.",
+          "scores": {
+            "naturalGreens": 4,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 5
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0360b8bc3e9baa6e016b0b6e6e191c87d1bd3df3da45f6bd59"
+      }
+    ],
+    "approved": true,
+    "artworkSHA256": "a98a2b655cfe9d72852291c72b318e2399a45e3cfb5ab1967f90bf8b6d0b79c3",
+    "geometrySHA256": "b1853877b19fa078e6f5dce52488b00c32d639edee2107c53e52e39c636bb98b",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "1ff7892409ebaac98ec97505173415ee729edcb62c7c23647fe0cbf47e8c6f03"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 51.21902482838373,
+        "addedFairwayPercent": 0.45511869366086055,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                160.14659235946618,
+                357.7251340727396
+              ],
+              [
+                160.870608206698,
+                357.51321850318504
+              ],
+              [
+                161.55356576246447,
+                357.2021794495271
+              ],
+              [
+                161.6013037783236,
+                357.31742921485494
+              ],
+              [
+                161.60461295578588,
+                357.3425649131739
+              ],
+              [
+                170.36243725884665,
+                383.25054496885076
+              ],
+              [
+                168.66473362460238,
+                382.91235563350125
+              ],
+              [
+                160.16811993242413,
+                357.7771062313396
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                172.7270593798569,
+                394.9297986655582
+              ],
+              [
+                172.936,
+                394.969
+              ],
+              [
+                174.42997742070352,
+                395.2834136063527
+              ],
+              [
+                181.37457940360486,
+                415.82739844111836
+              ],
+              [
+                181.38417938949783,
+                415.85057485725974
+              ],
+              [
+                179.96000286916419,
+                416.3319974812861
+              ],
+              [
+                179.9413955577054,
+                416.287075457603
+              ],
+              [
+                179.9380863802431,
+                416.2619397592841
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 4,
+      "lengthYards": 428,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 463,
+      "type": "straight"
+    },
+    {
+      "par": 3,
+      "lengthYards": 186,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 167,
+      "artworkSHA256": "d41364afa15bdc8b9cc9cdb2ff9f6369311600cdc35169e9b8075b906ea32941",
+      "schemaVersion": 1,
+      "geometrySHA256": "1a7273a19fb28a69444eae30a189c82b81c892ed598fd46749357cf7ae3331b1",
+      "artRulesVersion": "fairway-stripes-v4"
+    },
+    "pairMatchupID": null
+  }
+}
