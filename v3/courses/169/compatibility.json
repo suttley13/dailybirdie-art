@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "course": 169,
+  "date": "2026-12-02",
+  "matchupID": "studio-pair-v1-169-18fed4552639628ea105cab1a6758f3547eb7fc2cf13be4a6a6a95306b40ca91",
+  "members": {
+    "legacy": {
+      "schemaVersion": 1,
+      "course": 169,
+      "geometrySHA256": "0d10d75307fcbf4bcda214f4e125b27974016325f4e0f4ec1f487d718ebf7fb6",
+      "artworkSHA256": "e7016a09bf6a88d9119b6ec203a6fe294f664fe384790ae6fffe3a76c33ecc76",
+      "artRulesVersion": "studio-compatible-artwork-1"
+    },
+    "custom": {
+      "schemaVersion": 3,
+      "course": 169,
+      "gameplayRules": "studio-v1",
+      "geometrySHA256": "3e5d49e5a17e8d1a5998029766d8c20e458b3dba9c8236902b031d89b7c521dd",
+      "artworkSHA256": "0d737b53efff7a8e0ef4a0374733c7885fe1f31b3547562d7ef50edb9587f11f",
+      "artRulesVersion": "course-studio-artwork-1",
+      "minimumAppVersion": "1.8",
+      "mowing": "diagonal",
+      "forest": "hardwood"
+    }
+  },
+  "correspondence": {
+    "policy": "studio-compatible-v1",
+    "validator": "studio-compatible-1",
+    "legacyGeometrySHA256": "0d10d75307fcbf4bcda214f4e125b27974016325f4e0f4ec1f487d718ebf7fb6",
+    "customGeometrySHA256": "3e5d49e5a17e8d1a5998029766d8c20e458b3dba9c8236902b031d89b7c521dd"
+  },
+  "approval": {
+    "approvedAt": "2026-11-29T03:07:52.410Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "decisionKey": "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e",
+        "artworkSHA256": "0d737b53efff7a8e0ef4a0374733c7885fe1f31b3547562d7ef50edb9587f11f",
+        "geometrySHA256": "d879298d4e4958611d004c7e36e05b21e8dcad21783ba794e7269ec15cce8ba8",
+        "acceptedFindings": [
+          "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e:0",
+          "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e:1"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "decisionKey": "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588",
+        "artworkSHA256": "e7016a09bf6a88d9119b6ec203a6fe294f664fe384790ae6fffe3a76c33ecc76",
+        "geometrySHA256": "09d33f9d338f54ad20f55fbed437e370a39a85592b8858d7f7079a0e52dd87d0",
+        "acceptedFindings": [
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:0",
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:1",
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:2",
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:3"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  }
+}

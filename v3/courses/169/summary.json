@@ -1,0 +1,468 @@
+{
+  "course": 169,
+  "date": "2026-12-02",
+  "name": "Juniper Barrens",
+  "studioJob": "80c81387-4903-4a7f-861e-564c7a6b5ee8",
+  "draftFingerprint": "62c36ecd3b4d3a5409eebce023cd4b58979575011ced1cb98e3bed2b8c6ea02d",
+  "approval": {
+    "approvedAt": "2026-11-29T03:07:52.410Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The natural green treatment and overall visual presentation work, but Hole 1\u2019s green is visibly displaced from its mapped location, so the overview does not faithfully show the frozen geometry. The fairways, mapped water, property silhouette and continuous greens are clearly represented, with visible diagonal mowing stripes. However, the illustration includes an unmapped tan path, which is prohibited.",
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The illustration places Hole 1\u2019s putting green in the lower-left corner (around x=0.19, y=0.70). The diagram maps G1 beside the lower fairway patches, substantially farther right and higher (around x=0.34, y=0.62).",
+              "region": {
+                "x": 0.16,
+                "y": 0.56,
+                "width": 0.22,
+                "height": 0.24
+              },
+              "consequence": "Viewers would read Hole 1 as ending in a different location relative to its fairway sections and the other holes."
+            },
+            {
+              "code": "style",
+              "hole": 0,
+              "detail": "A tan path runs from the right-side tee area diagonally toward the lower-right property edge; the diagram maps no paths.",
+              "region": {
+                "x": 0.86,
+                "y": 0.51,
+                "width": 0.11,
+                "height": 0.19
+              },
+              "consequence": "If accepted, the overview would depict an unapproved walking or cart route."
+            }
+          ],
+          "reason": "The natural green treatment and overall visual presentation work, but Hole 1\u2019s green is visibly displaced from its mapped location, so the overview does not faithfully show the frozen geometry. The fairways, mapped water, property silhouette and continuous greens are clearly represented, with visible diagonal mowing stripes. However, the illustration includes an unmapped tan path, which is prohibited.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 1,
+                    "detail": "The illustration places Hole 1\u2019s putting green in the lower-left corner (around x=0.19, y=0.70). The diagram maps G1 beside the lower fairway patches, substantially farther right and higher (around x=0.34, y=0.62).",
+                    "region": {
+                      "x": 0.16,
+                      "y": 0.56,
+                      "width": 0.22,
+                      "height": 0.24
+                    },
+                    "consequence": "Viewers would read Hole 1 as ending in a different location relative to its fairway sections and the other holes."
+                  }
+                ],
+                "reason": "The natural green treatment and overall visual presentation work, but Hole 1\u2019s green is visibly displaced from its mapped location, so the overview does not faithfully show the frozen geometry.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 2,
+                  "styleConsistency": 4
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_05cfd8d6d63ddf02016b0b91329d6c87d1b8afc0558641926e"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "style",
+                    "hole": 0,
+                    "detail": "A tan path runs from the right-side tee area diagonally toward the lower-right property edge; the diagram maps no paths.",
+                    "region": {
+                      "x": 0.86,
+                      "y": 0.51,
+                      "width": 0.11,
+                      "height": 0.19
+                    },
+                    "consequence": "If accepted, the overview would depict an unapproved walking or cart route."
+                  }
+                ],
+                "reason": "The fairways, mapped water, property silhouette and continuous greens are clearly represented, with visible diagonal mowing stripes. However, the illustration includes an unmapped tan path, which is prohibited.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0862c32ae478f371016b0b9132a75087d1aa36b210f9e026a2"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e",
+          "artworkSHA256": "0d737b53efff7a8e0ef4a0374733c7885fe1f31b3547562d7ef50edb9587f11f",
+          "geometrySHA256": "d879298d4e4958611d004c7e36e05b21e8dcad21783ba794e7269ec15cce8ba8",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e",
+        "artworkSHA256": "0d737b53efff7a8e0ef4a0374733c7885fe1f31b3547562d7ef50edb9587f11f",
+        "geometrySHA256": "d879298d4e4958611d004c7e36e05b21e8dcad21783ba794e7269ec15cce8ba8",
+        "acceptedFindings": [
+          "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e:0",
+          "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e:1"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The course layout, hazards, fairway stripes, and natural green surfaces are otherwise well represented, but the mapped flags are absent from all three greens. The course layout, mapped features, natural greens, and visible fairway striping are otherwise well represented. A prominent unmapped path on the right side prevents approval.",
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The mapped flag marker is missing from the G1 green.",
+              "region": {
+                "x": 0.32,
+                "y": 0.55,
+                "width": 0.05,
+                "height": 0.07
+              },
+              "consequence": "The overview does not preserve the marked hole location on this green."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 2,
+              "detail": "The mapped flag marker is missing from the G2 green.",
+              "region": {
+                "x": 0.18,
+                "y": 0.37,
+                "width": 0.05,
+                "height": 0.07
+              },
+              "consequence": "The overview does not preserve the marked hole location on this green."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 3,
+              "detail": "The mapped flag marker is missing from the G3 green.",
+              "region": {
+                "x": 0.75,
+                "y": 0.29,
+                "width": 0.05,
+                "height": 0.07
+              },
+              "consequence": "The overview does not preserve the marked hole location on this green."
+            },
+            {
+              "code": "style",
+              "hole": 0,
+              "detail": "A tan path runs diagonally from the right-side course area toward the lower-right property edge; no path is mapped.",
+              "region": {
+                "x": 0.87,
+                "y": 0.49,
+                "width": 0.11,
+                "height": 0.21
+              },
+              "consequence": "It presents an invented route across the overview and conflicts with the mapped course layout."
+            }
+          ],
+          "reason": "The course layout, hazards, fairway stripes, and natural green surfaces are otherwise well represented, but the mapped flags are absent from all three greens. The course layout, mapped features, natural greens, and visible fairway striping are otherwise well represented. A prominent unmapped path on the right side prevents approval.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 1,
+                    "detail": "The mapped flag marker is missing from the G1 green.",
+                    "region": {
+                      "x": 0.32,
+                      "y": 0.55,
+                      "width": 0.05,
+                      "height": 0.07
+                    },
+                    "consequence": "The overview does not preserve the marked hole location on this green."
+                  },
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 2,
+                    "detail": "The mapped flag marker is missing from the G2 green.",
+                    "region": {
+                      "x": 0.18,
+                      "y": 0.37,
+                      "width": 0.05,
+                      "height": 0.07
+                    },
+                    "consequence": "The overview does not preserve the marked hole location on this green."
+                  },
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 3,
+                    "detail": "The mapped flag marker is missing from the G3 green.",
+                    "region": {
+                      "x": 0.75,
+                      "y": 0.29,
+                      "width": 0.05,
+                      "height": 0.07
+                    },
+                    "consequence": "The overview does not preserve the marked hole location on this green."
+                  }
+                ],
+                "reason": "The course layout, hazards, fairway stripes, and natural green surfaces are otherwise well represented, but the mapped flags are absent from all three greens.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 5,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 5
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0e28742a49042306016b0b9113c50087d1bca20d32c71ae32e"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "style",
+                    "hole": 0,
+                    "detail": "A tan path runs diagonally from the right-side course area toward the lower-right property edge; no path is mapped.",
+                    "region": {
+                      "x": 0.87,
+                      "y": 0.49,
+                      "width": 0.11,
+                      "height": 0.21
+                    },
+                    "consequence": "It presents an invented route across the overview and conflicts with the mapped course layout."
+                  }
+                ],
+                "reason": "The course layout, mapped features, natural greens, and visible fairway striping are otherwise well represented. A prominent unmapped path on the right side prevents approval.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0013e158d8944695016b0b9113c85087d19065034916ba331d"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588",
+          "artworkSHA256": "e7016a09bf6a88d9119b6ec203a6fe294f664fe384790ae6fffe3a76c33ecc76",
+          "geometrySHA256": "09d33f9d338f54ad20f55fbed437e370a39a85592b8858d7f7079a0e52dd87d0",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588",
+        "artworkSHA256": "e7016a09bf6a88d9119b6ec203a6fe294f664fe384790ae6fffe3a76c33ecc76",
+        "geometrySHA256": "09d33f9d338f54ad20f55fbed437e370a39a85592b8858d7f7079a0e52dd87d0",
+        "acceptedFindings": [
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:0",
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:1",
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:2",
+          "4f3e29eb1f34edf8cd8dfe799fe37e9ac66a8a946a3da7ef1b53c814cb229588:3"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "3e5d49e5a17e8d1a5998029766d8c20e458b3dba9c8236902b031d89b7c521dd",
+  "artworkSHA256": "0d737b53efff7a8e0ef4a0374733c7885fe1f31b3547562d7ef50edb9587f11f",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 1,
+        "detail": "The illustration places Hole 1\u2019s putting green in the lower-left corner (around x=0.19, y=0.70). The diagram maps G1 beside the lower fairway patches, substantially farther right and higher (around x=0.34, y=0.62).",
+        "region": {
+          "x": 0.16,
+          "y": 0.56,
+          "width": 0.22,
+          "height": 0.24
+        },
+        "consequence": "Viewers would read Hole 1 as ending in a different location relative to its fairway sections and the other holes."
+      },
+      {
+        "code": "style",
+        "hole": 0,
+        "detail": "A tan path runs from the right-side tee area diagonally toward the lower-right property edge; the diagram maps no paths.",
+        "region": {
+          "x": 0.86,
+          "y": 0.51,
+          "width": 0.11,
+          "height": 0.19
+        },
+        "consequence": "If accepted, the overview would depict an unapproved walking or cart route."
+      }
+    ],
+    "reason": "The natural green treatment and overall visual presentation work, but Hole 1\u2019s green is visibly displaced from its mapped location, so the overview does not faithfully show the frozen geometry. The fairways, mapped water, property silhouette and continuous greens are clearly represented, with visible diagonal mowing stripes. However, the illustration includes an unmapped tan path, which is prohibited.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The illustration places Hole 1\u2019s putting green in the lower-left corner (around x=0.19, y=0.70). The diagram maps G1 beside the lower fairway patches, substantially farther right and higher (around x=0.34, y=0.62).",
+              "region": {
+                "x": 0.16,
+                "y": 0.56,
+                "width": 0.22,
+                "height": 0.24
+              },
+              "consequence": "Viewers would read Hole 1 as ending in a different location relative to its fairway sections and the other holes."
+            }
+          ],
+          "reason": "The natural green treatment and overall visual presentation work, but Hole 1\u2019s green is visibly displaced from its mapped location, so the overview does not faithfully show the frozen geometry.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 2,
+            "styleConsistency": 4
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_05cfd8d6d63ddf02016b0b91329d6c87d1b8afc0558641926e"
+      },
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "style",
+              "hole": 0,
+              "detail": "A tan path runs from the right-side tee area diagonally toward the lower-right property edge; the diagram maps no paths.",
+              "region": {
+                "x": 0.86,
+                "y": 0.51,
+                "width": 0.11,
+                "height": 0.19
+              },
+              "consequence": "If accepted, the overview would depict an unapproved walking or cart route."
+            }
+          ],
+          "reason": "The fairways, mapped water, property silhouette and continuous greens are clearly represented, with visible diagonal mowing stripes. However, the illustration includes an unmapped tan path, which is prohibited.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 5,
+            "styleConsistency": 3
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0862c32ae478f371016b0b9132a75087d1aa36b210f9e026a2"
+      }
+    ],
+    "approved": false,
+    "artworkSHA256": "0d737b53efff7a8e0ef4a0374733c7885fe1f31b3547562d7ef50edb9587f11f",
+    "geometrySHA256": "d879298d4e4958611d004c7e36e05b21e8dcad21783ba794e7269ec15cce8ba8",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "0c6a406f9334bcf0c8604c57ccc4ad8a8d0129a855e874fdbd7b1eacd68f084e"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 2,
+        "addedFairwayYards": 28.641084532134503,
+        "addedFairwayPercent": 0.18854124397254768,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                121.98165950168428,
+                437.4641842785452
+              ],
+              [
+                122.02741881367213,
+                437.445230150915
+              ],
+              [
+                145.73034861252427,
+                423.7646110417795
+              ],
+              [
+                145.76964407213802,
+                423.73445857511285
+              ],
+              [
+                145.87449019519838,
+                423.691029888979
+              ],
+              [
+                146.14787993235558,
+                424.38958230225415
+              ],
+              [
+                146.52827836724728,
+                425.04304662748444
+              ],
+              [
+                146.52611579257314,
+                425.04470602939546
+              ],
+              [
+                146.48026114870748,
+                425.0636996447824
+              ],
+              [
+                122.77733134985534,
+                438.7443187539178
+              ],
+              [
+                122.73803589024155,
+                438.77447122058453
+              ],
+              [
+                122.73794055836368,
+                438.77451070834127
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 5,
+      "lengthYards": 584,
+      "type": "straight"
+    },
+    {
+      "par": 3,
+      "lengthYards": 228,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 573,
+      "type": "straight"
+    }
+  ]
+}
