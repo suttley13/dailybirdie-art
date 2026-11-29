@@ -1,0 +1,172 @@
+{
+  "geometrySHA256": "46684f5ca7183214d0982ead1db826de0e08fb58af767c007d3c140b0eaf6998",
+  "artworkSHA256": "d543dded5a6753796460468131437079fe53cf72a874f3965025f9684e669c9d",
+  "humanApproved": true,
+  "reviews": [
+    {
+      "review": {
+        "issues": [
+          {
+            "code": "style",
+            "hole": 2,
+            "detail": "A tan path runs from the Hole 2 green southeast across the rough; no path is mapped.",
+            "region": {
+              "x": 0.85,
+              "y": 0.54,
+              "width": 0.13,
+              "height": 0.16
+            },
+            "consequence": "The overview depicts an extra route that could mislead viewers about the course layout."
+          }
+        ],
+        "reason": "The course layout, mapped features, continuous greens, and clearly striped fairways are well represented. However, the illustration adds an unmapped path beside Hole 2.",
+        "scores": {
+          "naturalGreens": 5,
+          "visualClarity": 5,
+          "geometryFidelity": 5,
+          "styleConsistency": 3
+        },
+        "approved": false,
+        "candidate": 0,
+        "reviewKind": "artwork-only-v1"
+      },
+      "responseID": "resp_05f220437abaa100016b0b7a1f701487d1864906d4f6855fe0"
+    },
+    {
+      "review": {
+        "issues": [
+          {
+            "code": "invented-hazard",
+            "hole": 1,
+            "detail": "A broad lake is drawn below Hole 1\u2019s fairway. The diagram maps only the narrow winding water feature there, not this additional lake.",
+            "region": {
+              "x": 0.2,
+              "y": 0.78,
+              "width": 0.72,
+              "height": 0.18
+            },
+            "consequence": "The overview would falsely show a major water hazard bordering the fairway and extending across the lower property."
+          }
+        ],
+        "reason": "The illustration has clear, naturally treated greens and visible fairway striping, but it adds a large body of water that is not in the numbered diagram.",
+        "scores": {
+          "naturalGreens": 5,
+          "visualClarity": 4,
+          "geometryFidelity": 2,
+          "styleConsistency": 4
+        },
+        "approved": false,
+        "candidate": 0,
+        "reviewKind": "artwork-only-v1"
+      },
+      "responseID": "resp_0bed419cc4b3eb31016b0b7a1f71b487d1a02ac584a59cb94a"
+    }
+  ],
+  "humanArtworkAcceptance": {
+    "policy": "studio-human-artwork-v1",
+    "reason": "The course layout, mapped features, continuous greens, and clearly striped fairways are well represented. However, the illustration adds an unmapped path beside Hole 2. The illustration has clear, naturally treated greens and visible fairway striping, but it adds a large body of water that is not in the numbered diagram.",
+    "review": {
+      "issues": [
+        {
+          "code": "style",
+          "hole": 2,
+          "detail": "A tan path runs from the Hole 2 green southeast across the rough; no path is mapped.",
+          "region": {
+            "x": 0.85,
+            "y": 0.54,
+            "width": 0.13,
+            "height": 0.16
+          },
+          "consequence": "The overview depicts an extra route that could mislead viewers about the course layout."
+        },
+        {
+          "code": "invented-hazard",
+          "hole": 1,
+          "detail": "A broad lake is drawn below Hole 1\u2019s fairway. The diagram maps only the narrow winding water feature there, not this additional lake.",
+          "region": {
+            "x": 0.2,
+            "y": 0.78,
+            "width": 0.72,
+            "height": 0.18
+          },
+          "consequence": "The overview would falsely show a major water hazard bordering the fairway and extending across the lower property."
+        }
+      ],
+      "reason": "The course layout, mapped features, continuous greens, and clearly striped fairways are well represented. However, the illustration adds an unmapped path beside Hole 2. The illustration has clear, naturally treated greens and visible fairway striping, but it adds a large body of water that is not in the numbered diagram.",
+      "reviews": [
+        {
+          "review": {
+            "issues": [
+              {
+                "code": "style",
+                "hole": 2,
+                "detail": "A tan path runs from the Hole 2 green southeast across the rough; no path is mapped.",
+                "region": {
+                  "x": 0.85,
+                  "y": 0.54,
+                  "width": 0.13,
+                  "height": 0.16
+                },
+                "consequence": "The overview depicts an extra route that could mislead viewers about the course layout."
+              }
+            ],
+            "reason": "The course layout, mapped features, continuous greens, and clearly striped fairways are well represented. However, the illustration adds an unmapped path beside Hole 2.",
+            "scores": {
+              "naturalGreens": 5,
+              "visualClarity": 5,
+              "geometryFidelity": 5,
+              "styleConsistency": 3
+            },
+            "approved": false,
+            "candidate": 0,
+            "reviewKind": "artwork-only-v1"
+          },
+          "responseID": "resp_05f220437abaa100016b0b7a1f701487d1864906d4f6855fe0"
+        },
+        {
+          "review": {
+            "issues": [
+              {
+                "code": "invented-hazard",
+                "hole": 1,
+                "detail": "A broad lake is drawn below Hole 1\u2019s fairway. The diagram maps only the narrow winding water feature there, not this additional lake.",
+                "region": {
+                  "x": 0.2,
+                  "y": 0.78,
+                  "width": 0.72,
+                  "height": 0.18
+                },
+                "consequence": "The overview would falsely show a major water hazard bordering the fairway and extending across the lower property."
+              }
+            ],
+            "reason": "The illustration has clear, naturally treated greens and visible fairway striping, but it adds a large body of water that is not in the numbered diagram.",
+            "scores": {
+              "naturalGreens": 5,
+              "visualClarity": 4,
+              "geometryFidelity": 2,
+              "styleConsistency": 4
+            },
+            "approved": false,
+            "candidate": 0,
+            "reviewKind": "artwork-only-v1"
+          },
+          "responseID": "resp_0bed419cc4b3eb31016b0b7a1f71b487d1a02ac584a59cb94a"
+        }
+      ],
+      "approved": false,
+      "decisionKey": "df1f2073e5e63c84a33c33630c965c670f18ba024e6cc244b1f200c532679e5e",
+      "artworkSHA256": "d543dded5a6753796460468131437079fe53cf72a874f3965025f9684e669c9d",
+      "geometrySHA256": "267019e0a6e10f3ab4c904303b560cd816aa9d7790d778d1c6a8872df249895b",
+      "geometryEncoding": "studio-stable-json-v1"
+    },
+    "decisionKey": "df1f2073e5e63c84a33c33630c965c670f18ba024e6cc244b1f200c532679e5e",
+    "artworkSHA256": "d543dded5a6753796460468131437079fe53cf72a874f3965025f9684e669c9d",
+    "geometrySHA256": "46684f5ca7183214d0982ead1db826de0e08fb58af767c007d3c140b0eaf6998",
+    "acceptedFindings": [
+      "df1f2073e5e63c84a33c33630c965c670f18ba024e6cc244b1f200c532679e5e:0",
+      "df1f2073e5e63c84a33c33630c965c670f18ba024e6cc244b1f200c532679e5e:1"
+    ],
+    "sourceGeometrySHA256": "267019e0a6e10f3ab4c904303b560cd816aa9d7790d778d1c6a8872df249895b",
+    "approvedAt": "2026-11-29T02:19:32.511Z"
+  }
+}
