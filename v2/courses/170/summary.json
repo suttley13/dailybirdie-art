@@ -1,0 +1,20 @@
+{
+  "course": 170,
+  "geometrySHA256": "cdb4049704784899c8d2725791cefaf768625fcde1a05aa1c3746eacbfe12ace",
+  "artworkSHA256": "a8fc5dd36a90ffb11a540ebc16aa1f11f5e5da7d42a8a15cbe6a3e05910448c4",
+  "environment": "palmSprings",
+  "artworkStatus": "approved",
+  "artRulesVersion": "palm-springs-stripes-v2",
+  "artworkApproval": "human-override",
+  "holes": [
+    {
+      "par": 3
+    },
+    {
+      "par": 5
+    },
+    {
+      "par": 5
+    }
+  ]
+}
