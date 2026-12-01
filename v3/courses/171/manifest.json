@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 3,
+  "course": 171,
+  "gameplayRules": "studio-v1",
+  "geometrySHA256": "452458ef8eee679d0c3688c63d87b3f30685c169f393fb9be3eef1a0bcda2c4b",
+  "artworkSHA256": "1ad1d28ac01d7619899c0d468a89881082ae7e3e919f64563b7a3ca02a4c0124",
+  "artRulesVersion": "course-studio-artwork-1",
+  "minimumAppVersion": "1.8",
+  "mowing": "checkerboard",
+  "forest": "hardwood"
+}
