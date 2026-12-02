@@ -1,18 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1796189901,
-  "currentCourse": 169,
+  "checkedAt": 1796227641,
+  "currentCourse": 170,
   "minimumFutureCourses": 3,
-  "readyFutureCourses": 2,
+  "readyFutureCourses": 1,
   "unavailableCourse": null,
   "status": "warning",
   "courses": [
-    {
-      "course": 168,
-      "status": "ready",
-      "paired": true,
-      "matchupID": "daily-pair-v1-168-89505cf23766f58def3ee244671f7f23f415ec45e45f7555dcbd24381bb75766"
-    },
     {
       "course": 169,
       "status": "ready"
@@ -34,6 +28,11 @@
     },
     {
       "course": 173,
+      "status": "missing",
+      "error": "No published manifest"
+    },
+    {
+      "course": 174,
       "status": "missing",
       "error": "No published manifest"
     }
