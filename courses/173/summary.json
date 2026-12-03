@@ -1,0 +1,138 @@
+{
+  "course": 173,
+  "geometrySHA256": "c046855ac67ef106ccc84ab1295480b727dde2e485625c24a0bd5a22bdf70618",
+  "artworkSHA256": "d4d8d638b404db85ba615c0140b13b8e68748d421469c42c3a1447adea1b6d3c",
+  "holes": [
+    {
+      "bunkerCount": 4,
+      "fairwayArea": 11294.5645797561,
+      "greenArea": 3669.72103789018,
+      "par": 4,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          206.4904997030504,
+          400.37094560842064
+        ],
+        [
+          201.9377104242695,
+          550.2938624786436
+        ]
+      ],
+      "simulatedShotsToGreen": 2,
+      "teeAdvancingOptions": 6,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 6,
+      "teeDispersionSafe": 3,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 20,
+      "teeShotSamples": 216,
+      "type": "narrowCorridor",
+      "waterArea": 21511.527277078603,
+      "yards": 436
+    },
+    {
+      "bunkerCount": 7,
+      "fairwayArea": 6112.499263366488,
+      "greenArea": 3714.8945689454486,
+      "par": 3,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          212.06283147201322,
+          305.2479236246376
+        ]
+      ],
+      "simulatedShotsToGreen": 1,
+      "teeAdvancingOptions": 8,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 6,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 29,
+      "teeShotSamples": 216,
+      "type": "longPar3",
+      "waterArea": 0,
+      "yards": 221
+    },
+    {
+      "bunkerCount": 2,
+      "fairwayArea": 28101.446379342546,
+      "greenArea": 1134.5359740931417,
+      "par": 4,
+      "route": [
+        [
+          280,
+          40
+        ],
+        [
+          220.67234165375862,
+          356.0509047509478
+        ],
+        [
+          110.2228422712076,
+          422.8528625120123
+        ]
+      ],
+      "simulatedShotsToGreen": 2,
+      "teeAdvancingOptions": 16,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 5,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 56,
+      "teeShotSamples": 216,
+      "type": "doglegLeft",
+      "waterArea": 20671.71928453004,
+      "yards": 447
+    }
+  ],
+  "review": {
+    "candidate": 34,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 34 passes as supplied. In the numbered preview, Hole 1 is a long narrow-corridor par 4 with a substantial lake to the left/front; only 3 of 9 tee-dispersion probes finish safely, but 6 remain playable, so it offers a demanding line without making every miss punitive. Hole 2 is a dry 221-yard par 3, a distinct target shot with 9 of 9 probes playable. Hole 3 is a dogleg-left par 4 with substantial water right/front, contrasting Hole 1\u2019s route and hazard side; all 9 probes are playable and 5 are safe. The par-4/3/4 sequence is familiar from recent rounds, but the opposing water-side choices, narrow opening corridor, and turning finish give this set sufficient distinction. The current geometry balances challenge with recoverable misses; no edits are needed.",
+    "edits": []
+  },
+  "playingProfile": {
+    "routingFamilies": [
+      "placement",
+      "target",
+      "turning"
+    ],
+    "teeClubs": [
+      "driver"
+    ],
+    "greenSizes": [
+      "large",
+      "small"
+    ],
+    "regulationHoles": 3,
+    "underRegulationHoles": 0
+  },
+  "artworkStatus": "approved",
+  "artworkReview": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 34,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration preserves the mapped three-hole layout, property silhouette, water extents, fairway directions, and mapped hazards. All tees and greens are visible, fairway sections have readable curved stripes, and the greens read as continuous natural putting surfaces. No cart paths or unmapped water crossings are shown.",
+    "issues": []
+  }
+}

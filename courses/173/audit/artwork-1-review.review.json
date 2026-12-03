@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_034e39f3374a04ea016b113f666b2c87d19b7fe502be9e2574",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8558,
+    "input_tokens_details": {
+      "cache_write_tokens": 7247,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7247
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3228,
+    "output_tokens_details": {
+      "reasoning_tokens": 3106
+    },
+    "total_tokens": 11786
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 34,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration follows the mapped tee-to-green routing, property silhouette, lakes, fairways, greens, and bunkers. All three greens read as continuous putting surfaces, and the fairways show visible alternating stripes, including the short central patch. No unmapped paths or crossings are drawn, and the framing is usable.",
+    "issues": []
+  }
+}

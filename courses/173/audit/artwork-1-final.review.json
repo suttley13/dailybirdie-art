@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_071b33c5f8b8319a016b113f82309c87d18f4a8b1d70b8e9f7",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8558,
+    "input_tokens_details": {
+      "cache_write_tokens": 7247,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7247
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2549,
+    "output_tokens_details": {
+      "reasoning_tokens": 2430
+    },
+    "total_tokens": 11107
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 34,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration preserves the mapped three-hole layout, property silhouette, water extents, fairway directions, and mapped hazards. All tees and greens are visible, fairway sections have readable curved stripes, and the greens read as continuous natural putting surfaces. No cart paths or unmapped water crossings are shown.",
+    "issues": []
+  }
+}

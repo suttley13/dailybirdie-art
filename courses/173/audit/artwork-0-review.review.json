@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_01c1b0470c61e885016b113f1483a487d1b479ef7243a9b808",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8557,
+    "input_tokens_details": {
+      "cache_write_tokens": 7246,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7246
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+      "reasoning_tokens": 2937
+    },
+    "total_tokens": 11624
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 34,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the mapped property silhouette, hole directions, tees, greens, water and bunkers. All three putting greens read as continuous surfaces, and the fairway sections have visible crosswise mowing stripes. The wooded rendering is consistent with the supplied style reference, with no drawn paths or clearly obstructed tee-to-landing or fairway-to-green corridors.",
+    "issues": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_0d607fca74e3591b016b113edc63c487d1aefb702291e68858",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 73348,
+    "input_tokens_details": {
+      "cache_write_tokens": 73345,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 73345
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3384,
+    "output_tokens_details": {
+      "reasoning_tokens": 3152
+    },
+    "total_tokens": 76732
+  },
+  "review": {
+    "candidate": 34,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 34 passes as supplied. In the numbered preview, Hole 1 is a long narrow-corridor par 4 with a substantial lake to the left/front; only 3 of 9 tee-dispersion probes finish safely, but 6 remain playable, so it offers a demanding line without making every miss punitive. Hole 2 is a dry 221-yard par 3, a distinct target shot with 9 of 9 probes playable. Hole 3 is a dogleg-left par 4 with substantial water right/front, contrasting Hole 1\u2019s route and hazard side; all 9 probes are playable and 5 are safe. The par-4/3/4 sequence is familiar from recent rounds, but the opposing water-side choices, narrow opening corridor, and turning finish give this set sufficient distinction. The current geometry balances challenge with recoverable misses; no edits are needed.",
+    "edits": []
+  }
+}

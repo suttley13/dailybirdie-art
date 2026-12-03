@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_01ab924f24f47903016b113f2db91887d19b61aeccb100e662",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8557,
+    "input_tokens_details": {
+      "cache_write_tokens": 7246,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7246
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 4248,
+    "output_tokens_details": {
+      "reasoning_tokens": 4050
+    },
+    "total_tokens": 12805
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 34,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The mapped layout, water, hazards, tees and continuous natural greens are broadly represented, but Hole 2\u2019s small fairway does not have clearly readable edge-to-edge mowing stripes at thumbnail scale. Added tree crowns also crowd or overlap that short-cut fairway.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 2,
+        "detail": "The central Hole 2 fairway section has indistinct alternating stripes, and tree crowns encroach on its short-cut turf.",
+        "consequence": "At overview scale, the fairway is difficult to distinguish as striped short grass and appears cluttered by vegetation.",
+        "region": {
+          "x": 0.43,
+          "y": 0.36,
+          "width": 0.13,
+          "height": 0.15
+        }
+      }
+    ]
+  }
+}

@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796292304,
+  "generatedAt": 1796292504,
   "runs": [
+    {
+      "file": "1796292308-course-173-published.json",
+      "course": 173,
+      "outcome": "published",
+      "error": null,
+      "startedAt": 1796292308,
+      "seconds": 196.45,
+      "reviewModel": "gpt-6-luna",
+      "reviewEffort": "medium",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "artworkStatus": "approved",
+      "artworkFailure": null,
+      "callCount": 7,
+      "totals": {
+        "review": {
+          "calls": 5,
+          "tokens": {
+            "input_tokens": 107578,
+            "input_cache_write_tokens": 102331,
+            "input_cached_tokens": 5232,
+            "output_tokens": 16476,
+            "output_reasoning_tokens": 15675,
+            "total_tokens": 124054
+          },
+          "unreported": 0
+        },
+        "image": {
+          "calls": 2,
+          "tokens": {
+            "input_tokens": 10699,
+            "input_image_tokens": 7226,
+            "input_text_tokens": 3473,
+            "output_tokens": 686,
+            "output_image_tokens": 686,
+            "output_text_tokens": 0,
+            "total_tokens": 11385
+          },
+          "unreported": 0
+        }
+      }
+    },
     {
       "file": "1796292105-course-172-published.json",
       "course": 172,
