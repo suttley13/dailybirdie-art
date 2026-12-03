@@ -1,16 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1796292654,
+  "checkedAt": 1796330062,
   "currentCourse": 171,
   "minimumFutureCourses": 3,
   "readyFutureCourses": 2,
   "unavailableCourse": null,
   "status": "warning",
   "courses": [
-    {
-      "course": 169,
-      "status": "ready"
-    },
     {
       "course": 170,
       "status": "ready",
