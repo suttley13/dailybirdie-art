@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_072fefd7f59194f9016b113e9d908087d1abbcfbef5403cd63",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8401,
+    "input_tokens_details": {
+      "cache_write_tokens": 7090,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7090
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3388,
+    "output_tokens_details": {
+      "reasoning_tokens": 3268
+    },
+    "total_tokens": 11789
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 23,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 5,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the mapped property silhouette, hole routing, fairway patches, greens, water and bunkers. All mapped tees are visible, fairways have clear contour-following stripes, and the greens read as continuous putting surfaces with only narrow edge transitions. No paths or unmapped water crossings are present.",
+    "issues": []
+  }
+}

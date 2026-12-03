@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0e290832e5ea2b2e016b113e607d8087d186600691b5aaad99",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8402,
+    "input_tokens_details": {
+      "cache_write_tokens": 7091,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7091
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3257,
+    "output_tokens_details": {
+      "reasoning_tokens": 3068
+    },
+    "total_tokens": 11659
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 23,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, mapped hazards, continuous natural greens, and striped fairways are generally clear and faithful. Trees visibly intrude into Hole 2\u2019s tee-to-first-fairway corridor, making the overview misleading about that line of play.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 2,
+        "detail": "Added tree crowns occupy the corridor from the tee at the lower right toward the first fairway landing area above-left.",
+        "consequence": "The overview makes the tee-to-landing line appear obstructed and obscures the intended corridor.",
+        "region": {
+          "x": 0.82,
+          "y": 0.45,
+          "width": 0.07,
+          "height": 0.09
+        }
+      }
+    ]
+  }
+}

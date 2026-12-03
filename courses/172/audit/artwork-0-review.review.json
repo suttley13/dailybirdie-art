@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0f6d7569cbbc8a02016b113e3fbcd887d18b9c9b0e02e606b4",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8402,
+    "input_tokens_details": {
+      "cache_write_tokens": 8399,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8399
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 4151,
+    "output_tokens_details": {
+      "reasoning_tokens": 4035
+    },
+    "total_tokens": 12553
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 23,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 5,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the mapped course silhouette, fairway routing, greens, water and bunkers. All three tee areas are visible, and the fairway sections have clear, appropriately oriented alternating stripes. The putting surfaces read as continuous natural greens, with no drawn paths or obstructing vegetation.",
+    "issues": []
+  }
+}

@@ -1,0 +1,920 @@
+[
+  {
+    "candidate": 3,
+    "metrics": [
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 23181.923543069526,
+        "greenArea": 4090.900656808488,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            129.40272337731267,
+            407.4553717285897
+          ],
+          [
+            195.69305805555865,
+            505.8012626262703
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 17,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 4,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 52,
+        "teeShotSamples": 216,
+        "type": "doubleDogleg",
+        "waterArea": 0,
+        "yards": 392
+      },
+      {
+        "bunkerCount": 2,
+        "fairwayArea": 82054.74087326402,
+        "greenArea": 2215.1516850530097,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            246.91698565070436,
+            401.50832525684575
+          ],
+          [
+            209.80114405852282,
+            551.0565382649347
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 42,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 154,
+        "teeShotSamples": 216,
+        "type": "splitFairway",
+        "waterArea": 0,
+        "yards": 419
+      },
+      {
+        "bunkerCount": 2,
+        "fairwayArea": 4070.318590535474,
+        "greenArea": 1544.6684594895014,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            222.0382291133686,
+            272.7935511650576
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 1,
+        "teeClub": "3wood",
+        "teeDispersionPlayable": 6,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 26,
+        "teeShotSamples": 216,
+        "type": "islandGreen",
+        "waterArea": 19916.46618393957,
+        "yards": 204
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "placement",
+        "turning",
+        "water-carry"
+      ],
+      "teeClubs": [
+        "3wood",
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "medium",
+        "small"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 16.030098689893748
+  },
+  {
+    "candidate": 41,
+    "metrics": [
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 23595.86169122201,
+        "greenArea": 2686.729233432983,
+        "par": 5,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            206.47844196578075,
+            411.2590104343239
+          ],
+          [
+            213.11833251516373,
+            682.8789277407296
+          ],
+          [
+            214.35904532003318,
+            724.1214431297988
+          ]
+        ],
+        "simulatedShotsToGreen": 3,
+        "teeAdvancingOptions": 11,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 39,
+        "teeShotSamples": 216,
+        "type": "straight",
+        "waterArea": 0,
+        "yards": 570
+      },
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 11444.658549455235,
+        "greenArea": 3857.4036443437653,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            190.34631691759645,
+            326.98986412255243
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 17,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 8,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 50,
+        "teeShotSamples": 216,
+        "type": "longPar3",
+        "waterArea": 0,
+        "yards": 223
+      },
+      {
+        "bunkerCount": 0,
+        "fairwayArea": 2929.844181186434,
+        "greenArea": 1735.9120926279465,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            221.97580729808757,
+            232.8763040272552
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 5,
+        "teeClub": "3wood",
+        "teeDispersionPlayable": 6,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 27,
+        "teeShotSamples": 216,
+        "type": "islandGreen",
+        "waterArea": 11690.328364709614,
+        "yards": 164
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "open",
+        "target",
+        "water-carry"
+      ],
+      "teeClubs": [
+        "3wood",
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "medium",
+        "small"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 15.751010739011104
+  },
+  {
+    "candidate": 23,
+    "metrics": [
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 7272.395323707957,
+        "greenArea": 1841.5569845486607,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            217.67855578157486,
+            399.3343669428403
+          ],
+          [
+            197.4839459790665,
+            449.53503558912234
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 9,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 0,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 24,
+        "teeShotSamples": 216,
+        "type": "narrowCorridor",
+        "waterArea": 19223.309993190356,
+        "yards": 338
+      },
+      {
+        "bunkerCount": 4,
+        "fairwayArea": 8234.424418614206,
+        "greenArea": 3100.6390459165923,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            197.61661383693485,
+            264.6549638088279
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 15,
+        "teeClub": "3wood",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 59,
+        "teeShotSamples": 216,
+        "type": "punchbowlGreen",
+        "waterArea": 0,
+        "yards": 188
+      },
+      {
+        "bunkerCount": 4,
+        "fairwayArea": 38818.113075699395,
+        "greenArea": 1307.7485249021483,
+        "par": 5,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            195.9412632991406,
+            373.8159037134878
+          ],
+          [
+            192.52101250059036,
+            617.3923110451802
+          ],
+          [
+            187.32344962053918,
+            739.662831240993
+          ]
+        ],
+        "simulatedShotsToGreen": 3,
+        "teeAdvancingOptions": 17,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 55,
+        "teeShotSamples": 216,
+        "type": "threeShotPar5",
+        "waterArea": 11080.156086140792,
+        "yards": 578
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "long-game",
+        "placement",
+        "target"
+      ],
+      "teeClubs": [
+        "3wood",
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "medium",
+        "small"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 15.249406745335829
+  },
+  {
+    "candidate": 48,
+    "metrics": [
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 45224.5202887781,
+        "greenArea": 2432.3455031914564,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            189.60700486882757,
+            383.562780787648
+          ],
+          [
+            189.3700207349739,
+            524.9222035640827
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 27,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 8,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 107,
+        "teeShotSamples": 216,
+        "type": "splitFairway",
+        "waterArea": 25843.58847299612,
+        "yards": 406
+      },
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 20803.365011298094,
+        "greenArea": 3397.27459188192,
+        "par": 4,
+        "route": [
+          [
+            120,
+            40
+          ],
+          [
+            226.05550527701232,
+            356.64439897530474
+          ],
+          [
+            344.1469250341225,
+            397.05024396094603
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 12,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 8,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 47,
+        "teeShotSamples": 216,
+        "type": "doglegRight",
+        "waterArea": 0,
+        "yards": 427
+      },
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 39927.43907115082,
+        "greenArea": 3449.473869006375,
+        "par": 5,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            188.62063525859793,
+            400.335372981893
+          ],
+          [
+            188.16638057445087,
+            665.9382721894158
+          ],
+          [
+            199.07880274736135,
+            733.3775110542161
+          ]
+        ],
+        "simulatedShotsToGreen": 3,
+        "teeAdvancingOptions": 23,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 6,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 63,
+        "teeShotSamples": 216,
+        "type": "uphillGrinder",
+        "waterArea": 8869.50535223967,
+        "yards": 577
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "long-game",
+        "placement",
+        "turning"
+      ],
+      "teeClubs": [
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "medium"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 14.971054550936739
+  },
+  {
+    "candidate": 31,
+    "metrics": [
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 25230.115837636964,
+        "greenArea": 5085.098927876781,
+        "par": 5,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            153.48844461283468,
+            370.579361448591
+          ],
+          [
+            204.9525296371797,
+            615.3489877398345
+          ],
+          [
+            183.96678546387733,
+            732.9492557996463
+          ]
+        ],
+        "simulatedShotsToGreen": 3,
+        "teeAdvancingOptions": 14,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 36,
+        "teeShotSamples": 216,
+        "type": "threeShotPar5",
+        "waterArea": 0,
+        "yards": 585
+      },
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 6516.66733945462,
+        "greenArea": 1491.1677843097132,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            206.7675010384873,
+            293.6658296433346
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 9,
+        "teeClub": "3wood",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 33,
+        "teeShotSamples": 216,
+        "type": "longPar3",
+        "waterArea": 0,
+        "yards": 212
+      },
+      {
+        "bunkerCount": 8,
+        "fairwayArea": 21653.550300226867,
+        "greenArea": 3493.469698122579,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            162.57301273608206,
+            406.98935459412706
+          ],
+          [
+            167.0947568789554,
+            502.369441745633
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 17,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 55,
+        "teeShotSamples": 216,
+        "type": "capeHole",
+        "waterArea": 16257.903052456688,
+        "yards": 383
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "long-game",
+        "target",
+        "water-carry"
+      ],
+      "teeClubs": [
+        "3wood",
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "small"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 15.0749041870593
+  },
+  {
+    "candidate": 33,
+    "metrics": [
+      {
+        "bunkerCount": 0,
+        "fairwayArea": 3741.230139182171,
+        "greenArea": 3376.5089642825405,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            193.77326039456736,
+            213.87562148884572
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 13,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 6,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 36,
+        "teeShotSamples": 216,
+        "type": "islandGreen",
+        "waterArea": 19984.730562411973,
+        "yards": 142
+      },
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 32296.87421402879,
+        "greenArea": 2547.0535532298964,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            167.5131587465205,
+            382.6213591580873
+          ],
+          [
+            194.56972854548033,
+            571.1460871735004
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 19,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 64,
+        "teeShotSamples": 216,
+        "type": "doubleDogleg",
+        "waterArea": 0,
+        "yards": 441
+      },
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 6558.682585820323,
+        "greenArea": 3550.1453772401364,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            216.135763965665,
+            300.4010444589268
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 12,
+        "teeClub": "3wood",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 38,
+        "teeShotSamples": 216,
+        "type": "longPar3",
+        "waterArea": 15803.0989058468,
+        "yards": 219
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "target",
+        "turning",
+        "water-carry"
+      ],
+      "teeClubs": [
+        "3wood",
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "medium"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 15.32960380486635
+  },
+  {
+    "candidate": 36,
+    "metrics": [
+      {
+        "bunkerCount": 7,
+        "fairwayArea": 18560.878474329158,
+        "greenArea": 1753.3332529969266,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            178.6239422170019,
+            377.31723195715784
+          ],
+          [
+            172.36816828989024,
+            455.28630686772414
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 19,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 8,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 52,
+        "teeShotSamples": 216,
+        "type": "capeHole",
+        "waterArea": 24548.317416664646,
+        "yards": 346
+      },
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 8291.897248658497,
+        "greenArea": 1972.8888173469204,
+        "par": 3,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            213.25217424459106,
+            290.03201502402214
+          ]
+        ],
+        "simulatedShotsToGreen": 1,
+        "teeAdvancingOptions": 11,
+        "teeClub": "3wood",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 43,
+        "teeShotSamples": 216,
+        "type": "longPar3",
+        "waterArea": 12352.48429792214,
+        "yards": 209
+      },
+      {
+        "bunkerCount": 4,
+        "fairwayArea": 32815.9050043432,
+        "greenArea": 3624.3932986361615,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            228.10729084323847,
+            408.9145563849682
+          ],
+          [
+            217.8803765640221,
+            501.92808452398697
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 29,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 9,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 80,
+        "teeShotSamples": 216,
+        "type": "doubleDogleg",
+        "waterArea": 19744.27866393627,
+        "yards": 387
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "target",
+        "turning",
+        "water-carry"
+      ],
+      "teeClubs": [
+        "3wood",
+        "driver"
+      ],
+      "greenSizes": [
+        "large",
+        "medium",
+        "small"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 14.929222934898524
+  },
+  {
+    "candidate": 25,
+    "metrics": [
+      {
+        "bunkerCount": 7,
+        "fairwayArea": 29999.69800968894,
+        "greenArea": 1528.5070144926285,
+        "par": 5,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            156.1001100056559,
+            383.2934989797445
+          ],
+          [
+            210.55643340710523,
+            638.998836952036
+          ],
+          [
+            202.3528305229134,
+            733.5937786737628
+          ]
+        ],
+        "simulatedShotsToGreen": 3,
+        "teeAdvancingOptions": 17,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 7,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 46,
+        "teeShotSamples": 216,
+        "type": "uphillGrinder",
+        "waterArea": 0,
+        "yards": 569
+      },
+      {
+        "bunkerCount": 5,
+        "fairwayArea": 15631.019629792638,
+        "greenArea": 1693.23813701373,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            186.49924665852163,
+            397.5345266077392
+          ],
+          [
+            193.48564083571284,
+            477.0966539079209
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 15,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 9,
+        "teeDispersionSafe": 5,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 45,
+        "teeShotSamples": 216,
+        "type": "doubleDogleg",
+        "waterArea": 0,
+        "yards": 355
+      },
+      {
+        "bunkerCount": 3,
+        "fairwayArea": 25305.991411172196,
+        "greenArea": 2490.4369864177133,
+        "par": 4,
+        "route": [
+          [
+            200,
+            40
+          ],
+          [
+            192.96756939298902,
+            399.06066155361884
+          ],
+          [
+            169.90109569787685,
+            477.97571876069776
+          ]
+        ],
+        "simulatedShotsToGreen": 2,
+        "teeAdvancingOptions": 20,
+        "teeClub": "driver",
+        "teeDispersionPlayable": 8,
+        "teeDispersionSafe": 6,
+        "teeDispersionSamples": 9,
+        "teeSafeOptions": 65,
+        "teeShotSamples": 216,
+        "type": "capeHole",
+        "waterArea": 22660.746060675916,
+        "yards": 368
+      }
+    ],
+    "playingProfile": {
+      "routingFamilies": [
+        "long-game",
+        "turning",
+        "water-carry"
+      ],
+      "teeClubs": [
+        "driver"
+      ],
+      "greenSizes": [
+        "medium",
+        "small"
+      ],
+      "regulationHoles": 3,
+      "underRegulationHoles": 0
+    },
+    "qualityScore": 14.24671575252426
+  }
+]

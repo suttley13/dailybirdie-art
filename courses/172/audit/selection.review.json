@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_026f3aaa452e8b96016b113e14780087d1a6b2b8fda0bad917",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 72976,
+    "input_tokens_details": {
+      "cache_write_tokens": 72973,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 72973
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2690,
+    "output_tokens_details": {
+      "reasoning_tokens": 2427
+    },
+    "total_tokens": 75666
+  },
+  "review": {
+    "candidate": 23,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 5,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 23 passes as supplied. Hole 1 is a 338-yard par 4 with a narrow, bending fairway and a substantial lake to the left/front. Tee dispersion is challenging\u2014none of the nine probes finish safely\u2014but all remain playable, so the risk comes with recoverable misses. Hole 2 is a dry 188-yard punchbowl par 3, a more forgiving target that contrasts with the opener. Hole 3 is a 578-yard three-shot par 5 with a substantial shoreline hazard to the right/front of play; it offers a staged long-game finish, with six of nine tee probes safe and all playable. The par-4/3/5 sequence and shift from constrained placement to a target shot to long staged play give the round strong variety. The par sequence and familiar punchbowl/water elements appear in recent rounds, but the narrow shoreline opener and this specific mix of routes distinguish the set. The geometry and dispersion evidence support a challenging round without making any hole an exact-shot trap. No edits are needed.",
+    "edits": []
+  }
+}
