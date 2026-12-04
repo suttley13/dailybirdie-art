@@ -1,0 +1,387 @@
+{
+  "course": 173,
+  "date": "2026-12-06",
+  "name": "Holes from courses 139 and 154",
+  "studioJob": "c617bb48-aaaf-46ec-a91c-a758183a69cd",
+  "draftFingerprint": "7de3b40bb45fe63794a141a4ec18144ce0faa7900de921abbd57cc0be5bb832e",
+  "approval": {
+    "approvedAt": "2026-12-04T22:12:43.655Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 173,
+        "artworkSHA256": "d4d8d638b404db85ba615c0140b13b8e68748d421469c42c3a1447adea1b6d3c",
+        "schemaVersion": 1,
+        "geometrySHA256": "c046855ac67ef106ccc84ab1295480b727dde2e485625c24a0bd5a22bdf70618",
+        "artRulesVersion": "fairway-stripes-v4"
+      },
+      "pairMatchupID": null
+    },
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The overall layout is recognizable and the greens read as natural surfaces, but the illustration adds a crossing over mapped water and leaves detached mapped fairway patches without clear mowing stripes. The overall layout and course silhouette are recognizable, but the illustration adds unmapped crossings and a path, and the small Hole 2 fairway lacks clear mowing stripes. The greens also read as layered inset discs rather than single continuous putting surfaces.",
+        "review": {
+          "issues": [
+            {
+              "code": "invented-connection",
+              "hole": 3,
+              "detail": "A tan bridge crosses the narrow water channel between the detached upper-left fairway patches and the main upper fairway; the diagram maps no bridge.",
+              "region": {
+                "x": 0.405,
+                "y": 0.27,
+                "width": 0.03,
+                "height": 0.055
+              },
+              "consequence": "The overview misleadingly suggests a dry crossing where the approved diagram shows water."
+            },
+            {
+              "code": "style",
+              "hole": 3,
+              "detail": "The detached fairway patches near G3 lack clearly visible alternating mowing stripes at thumbnail scale.",
+              "region": {
+                "x": 0.27,
+                "y": 0.23,
+                "width": 0.15,
+                "height": 0.12
+              },
+              "consequence": "Those mapped fairway areas read as uncut turf or putting surfaces rather than striped fairway."
+            },
+            {
+              "code": "invented-connection",
+              "hole": 3,
+              "detail": "A tan bridge is drawn across the upper stream, although no bridge is mapped.",
+              "region": {
+                "x": 0.402,
+                "y": 0.286,
+                "width": 0.023,
+                "height": 0.035
+              },
+              "consequence": "The overview suggests a crossing and connection that are not part of the approved layout."
+            },
+            {
+              "code": "invented-connection",
+              "hole": 2,
+              "detail": "A tan bridge is drawn across the right-side waterway, although no bridge is mapped.",
+              "region": {
+                "x": 0.767,
+                "y": 0.398,
+                "width": 0.02,
+                "height": 0.03
+              },
+              "consequence": "The overview suggests an unmapped crossing across the water."
+            },
+            {
+              "code": "style",
+              "hole": 0,
+              "detail": "A long tan path runs from the right-side green toward the property edge; no cart or walking paths are mapped.",
+              "region": {
+                "x": 0.76,
+                "y": 0.36,
+                "width": 0.22,
+                "height": 0.34
+              },
+              "consequence": "It depicts an unapproved route across the course and can mislead viewers about the mapped layout."
+            },
+            {
+              "code": "style",
+              "hole": 2,
+              "detail": "The short fairway patch near the right-side green has no clearly visible alternating mowing stripes at thumbnail scale.",
+              "region": {
+                "x": 0.684,
+                "y": 0.33,
+                "width": 0.08,
+                "height": 0.08
+              },
+              "consequence": "The mapped fairway is difficult to distinguish from surrounding turf in the overview."
+            },
+            {
+              "code": "green-treatment",
+              "hole": 2,
+              "detail": "The putting surface reads as a bright inset disc surrounded by a broad, contrasting ring rather than one continuous natural green.",
+              "region": {
+                "x": 0.747,
+                "y": 0.316,
+                "width": 0.048,
+                "height": 0.06
+              },
+              "consequence": "The green appears layered or bullseye-like, obscuring the intended single putting surface."
+            }
+          ],
+          "reason": "The overall layout is recognizable and the greens read as natural surfaces, but the illustration adds a crossing over mapped water and leaves detached mapped fairway patches without clear mowing stripes. The overall layout and course silhouette are recognizable, but the illustration adds unmapped crossings and a path, and the small Hole 2 fairway lacks clear mowing stripes. The greens also read as layered inset discs rather than single continuous putting surfaces.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "invented-connection",
+                    "hole": 3,
+                    "detail": "A tan bridge crosses the narrow water channel between the detached upper-left fairway patches and the main upper fairway; the diagram maps no bridge.",
+                    "region": {
+                      "x": 0.405,
+                      "y": 0.27,
+                      "width": 0.03,
+                      "height": 0.055
+                    },
+                    "consequence": "The overview misleadingly suggests a dry crossing where the approved diagram shows water."
+                  },
+                  {
+                    "code": "style",
+                    "hole": 3,
+                    "detail": "The detached fairway patches near G3 lack clearly visible alternating mowing stripes at thumbnail scale.",
+                    "region": {
+                      "x": 0.27,
+                      "y": 0.23,
+                      "width": 0.15,
+                      "height": 0.12
+                    },
+                    "consequence": "Those mapped fairway areas read as uncut turf or putting surfaces rather than striped fairway."
+                  }
+                ],
+                "reason": "The overall layout is recognizable and the greens read as natural surfaces, but the illustration adds a crossing over mapped water and leaves detached mapped fairway patches without clear mowing stripes.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 4,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_023d3a6db7390cde016b133a9b6b1887d2a4982e5650d04760"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "invented-connection",
+                    "hole": 3,
+                    "detail": "A tan bridge is drawn across the upper stream, although no bridge is mapped.",
+                    "region": {
+                      "x": 0.402,
+                      "y": 0.286,
+                      "width": 0.023,
+                      "height": 0.035
+                    },
+                    "consequence": "The overview suggests a crossing and connection that are not part of the approved layout."
+                  },
+                  {
+                    "code": "invented-connection",
+                    "hole": 2,
+                    "detail": "A tan bridge is drawn across the right-side waterway, although no bridge is mapped.",
+                    "region": {
+                      "x": 0.767,
+                      "y": 0.398,
+                      "width": 0.02,
+                      "height": 0.03
+                    },
+                    "consequence": "The overview suggests an unmapped crossing across the water."
+                  },
+                  {
+                    "code": "style",
+                    "hole": 0,
+                    "detail": "A long tan path runs from the right-side green toward the property edge; no cart or walking paths are mapped.",
+                    "region": {
+                      "x": 0.76,
+                      "y": 0.36,
+                      "width": 0.22,
+                      "height": 0.34
+                    },
+                    "consequence": "It depicts an unapproved route across the course and can mislead viewers about the mapped layout."
+                  },
+                  {
+                    "code": "style",
+                    "hole": 2,
+                    "detail": "The short fairway patch near the right-side green has no clearly visible alternating mowing stripes at thumbnail scale.",
+                    "region": {
+                      "x": 0.684,
+                      "y": 0.33,
+                      "width": 0.08,
+                      "height": 0.08
+                    },
+                    "consequence": "The mapped fairway is difficult to distinguish from surrounding turf in the overview."
+                  },
+                  {
+                    "code": "green-treatment",
+                    "hole": 2,
+                    "detail": "The putting surface reads as a bright inset disc surrounded by a broad, contrasting ring rather than one continuous natural green.",
+                    "region": {
+                      "x": 0.747,
+                      "y": 0.316,
+                      "width": 0.048,
+                      "height": 0.06
+                    },
+                    "consequence": "The green appears layered or bullseye-like, obscuring the intended single putting surface."
+                  }
+                ],
+                "reason": "The overall layout and course silhouette are recognizable, but the illustration adds unmapped crossings and a path, and the small Hole 2 fairway lacks clear mowing stripes. The greens also read as layered inset discs rather than single continuous putting surfaces.",
+                "scores": {
+                  "naturalGreens": 3,
+                  "visualClarity": 4,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 2
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0725deb95d9e911d016b133a9b60ec87d2bbab282442c42fa7"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308",
+          "artworkSHA256": "54f8710b3b5fe1d5b8acc454d6b4d124f9d4de6791932d54edadfc0f23a86c74",
+          "geometrySHA256": "9b5a6c4887967a69c9c738988b019cc77ad2b3d989cd87ab652d46ec7a94deeb",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308",
+        "artworkSHA256": "54f8710b3b5fe1d5b8acc454d6b4d124f9d4de6791932d54edadfc0f23a86c74",
+        "geometrySHA256": "9b5a6c4887967a69c9c738988b019cc77ad2b3d989cd87ab652d46ec7a94deeb",
+        "acceptedFindings": [
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:0",
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:1",
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:2",
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:3",
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:4",
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:5",
+          "0c16d27aa0e7484dda52a67d89e61bee13363090447206c8f38c74a074f01308:6"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "ac8944f8dda52dde9c91ba25fc53d56d17319af37179e751ecf6f176a4194dd9",
+  "artworkSHA256": "9ca1bff088dc0976fc561fc49c8cb7647e4cb3271652d2842697a1756cc12aa3",
+  "artworkReview": {
+    "issues": [],
+    "reason": "The illustration preserves the numbered tee-to-green layout, mapped fairways, water, bunkers and bridges. Fairway sections have visible diagonal stripes, the greens read as continuous natural surfaces, and no paths or obstructing added vegetation are apparent. The illustration preserves the mapped property silhouette, fairways, water, hazards, tees, greens and all three plank bridges. Fairway sections have visible diagonal stripes, greens read as continuous natural surfaces, and the woodland leaves the tee-to-landing and fairway-to-green corridors clear. No paths or unmapped crossings are shown.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the numbered tee-to-green layout, mapped fairways, water, bunkers and bridges. Fairway sections have visible diagonal stripes, the greens read as continuous natural surfaces, and no paths or obstructing added vegetation are apparent.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 4,
+            "styleConsistency": 5
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0fc808facdafbf75016b133a9a76bc87d284681c8b6ceb4d3b"
+      },
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property silhouette, fairways, water, hazards, tees, greens and all three plank bridges. Fairway sections have visible diagonal stripes, greens read as continuous natural surfaces, and the woodland leaves the tee-to-landing and fairway-to-green corridors clear. No paths or unmapped crossings are shown.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 5
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_03a10925ab624fd1016b133a9a7b8887d2a8c179ef3833084e"
+      }
+    ],
+    "approved": true,
+    "artworkSHA256": "9ca1bff088dc0976fc561fc49c8cb7647e4cb3271652d2842697a1756cc12aa3",
+    "geometrySHA256": "ad72952f5d8e9f0fadd57b5e0d402533ca6756d83ec752bfee8de7a3c9be5cf4",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "82081e24e1f84d9c594eef0d4095b2e1b654f63164818d6c3e7619b80373e86f"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 4.624402551376584,
+        "addedFairwayPercent": 0.03939339818606216,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                191.998447871667,
+                508.7294634855487
+              ],
+              [
+                192.3440335793962,
+                504.4443922958643
+              ],
+              [
+                192.3415304048015,
+                504.42537879714155
+              ],
+              [
+                192.34947794382984,
+                504.3650112448809
+              ],
+              [
+                193.84652630664337,
+                504.48574634940223
+              ],
+              [
+                193.84405446800776,
+                504.5045218278847
+              ],
+              [
+                193.4838265108701,
+                508.97114879284845
+              ]
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 5,
+      "lengthYards": 485,
+      "type": "straight"
+    },
+    {
+      "par": 3,
+      "lengthYards": 137,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 407,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 173,
+      "artworkSHA256": "d4d8d638b404db85ba615c0140b13b8e68748d421469c42c3a1447adea1b6d3c",
+      "schemaVersion": 1,
+      "geometrySHA256": "c046855ac67ef106ccc84ab1295480b727dde2e485625c24a0bd5a22bdf70618",
+      "artRulesVersion": "fairway-stripes-v4"
+    },
+    "pairMatchupID": null
+  }
+}
