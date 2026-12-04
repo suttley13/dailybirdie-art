@@ -1,0 +1,127 @@
+{
+  "course": 172,
+  "date": "2026-12-05",
+  "name": "Granite Heath",
+  "studioJob": "7675780a-5aae-409b-9e98-7708dad01e94",
+  "draftFingerprint": "f98214d4f03c70f6b6ce5f5943185fed3cfd07f0bbd0715b7428755003dfe4c8",
+  "approval": {
+    "approvedAt": "2026-12-04T12:50:13.233Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 172,
+        "artworkSHA256": "35103bb1cfafb5a9590c0945edfa5e3b42061e747ec9bb61823b2e258b15973a",
+        "schemaVersion": 1,
+        "geometrySHA256": "a15966a2898c7a38cd338e0279477359a426ffe079ca0ac15ad467c0f360594c",
+        "artRulesVersion": "fairway-stripes-v4"
+      },
+      "pairMatchupID": null
+    },
+    "liveReplacement": {
+      "closesAt": "2026-12-06T12:00:00.000Z",
+      "roundsPlayed": 1
+    },
+    "artworkOverrides": [],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "8a99be87b46f4efba24cd5ac159028480ef1f9d06991b66c0775aa812c3d9ff0",
+  "artworkSHA256": "10ec92de27170946ed9f5afc09ffc0fd54f261f1f8f36152aed42686cdb52863",
+  "artworkReview": {
+    "issues": [],
+    "reason": "The numbered tee-to-green layouts, fairway footprints, water, bunkers, property silhouette, and visible tees match the diagram. Greens read as continuous natural surfaces, and all fairway sections show lengthwise mowing stripes. The woodland is clearly rendered and does not visibly obstruct the mapped carries or approaches. The illustration preserves the mapped property outline, tees, fairways, greens, water and bunkers. Fairway stripes are visible and follow the play directions, the greens read as continuous natural surfaces, and the overview remains clear and consistent with the supplied style.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [],
+          "reason": "The numbered tee-to-green layouts, fairway footprints, water, bunkers, property silhouette, and visible tees match the diagram. Greens read as continuous natural surfaces, and all fairway sections show lengthwise mowing stripes. The woodland is clearly rendered and does not visibly obstruct the mapped carries or approaches.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 4
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_07194779e0af21a4016b12339f235087d2bc7846a960df585f"
+      },
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property outline, tees, fairways, greens, water and bunkers. Fairway stripes are visible and follow the play directions, the greens read as continuous natural surfaces, and the overview remains clear and consistent with the supplied style.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 5,
+            "styleConsistency": 4
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0c9ed94548467504016b12339f25c487d2ac462df1b408e232"
+      }
+    ],
+    "approved": true,
+    "artworkSHA256": "10ec92de27170946ed9f5afc09ffc0fd54f261f1f8f36152aed42686cdb52863",
+    "geometrySHA256": "72690dd4090df7f4509b8abf5bc3844e2bc1658bad0c4728e35f8a15af528dbb",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "3a4ed5cb9c2a23e039eb6dfb7560a297d84fad818ef521f25dd7eeb1699d5598"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 4,
+      "lengthYards": 438,
+      "type": "straight"
+    },
+    {
+      "par": 3,
+      "lengthYards": 229,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 556,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 172,
+      "artworkSHA256": "35103bb1cfafb5a9590c0945edfa5e3b42061e747ec9bb61823b2e258b15973a",
+      "schemaVersion": 1,
+      "geometrySHA256": "a15966a2898c7a38cd338e0279477359a426ffe079ca0ac15ad467c0f360594c",
+      "artRulesVersion": "fairway-stripes-v4"
+    },
+    "pairMatchupID": null
+  }
+}
