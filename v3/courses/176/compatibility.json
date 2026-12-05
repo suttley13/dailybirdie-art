@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "course": 176,
+  "date": "2026-12-09",
+  "matchupID": "studio-pair-v1-176-b1bca3eb8f14da3afe35f2c270289cdda14c02481300c91f4e6d7bc966e219da",
+  "members": {
+    "legacy": {
+      "schemaVersion": 1,
+      "course": 176,
+      "geometrySHA256": "38912476cf76d7db977d51565b4398c182c39647781b19be4691f471ccfd5b7b",
+      "artworkSHA256": "c40363de5e66187b69cb55ac1e44e3f99bb26262a76923d6b0fbeb530632802d",
+      "artRulesVersion": "studio-compatible-artwork-1"
+    },
+    "custom": {
+      "schemaVersion": 3,
+      "course": 176,
+      "gameplayRules": "studio-v1",
+      "geometrySHA256": "f0705dee854fd274e6a2fa2bbaf50b4e627d5fb4031fe1e9da7b42025495f0e0",
+      "artworkSHA256": "63039db2dcfb832e61fca218bee797ff02c8fea780e4218417a6ccffc5e00ad0",
+      "artRulesVersion": "course-studio-artwork-1",
+      "minimumAppVersion": "1.8",
+      "forest": "northwoods"
+    }
+  },
+  "correspondence": {
+    "policy": "studio-compatible-v1",
+    "validator": "studio-compatible-1",
+    "legacyGeometrySHA256": "38912476cf76d7db977d51565b4398c182c39647781b19be4691f471ccfd5b7b",
+    "customGeometrySHA256": "f0705dee854fd274e6a2fa2bbaf50b4e627d5fb4031fe1e9da7b42025495f0e0"
+  },
+  "approval": {
+    "generated": {
+      "run": "4fee776e-9eae-442a-bd4e-a6be67b4aa56",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-6",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2026-12-05T21:08:38.453Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "decisionKey": "8071f5fd302069f8d9498b3f6a3fb58dc1899b35ae7d01b32a924f79713b5825",
+        "artworkSHA256": "63039db2dcfb832e61fca218bee797ff02c8fea780e4218417a6ccffc5e00ad0",
+        "geometrySHA256": "5a8fac2a503c8fd3cac0f4fdc2280ca5c01df98ea1d590ecc1c883410ce6c643",
+        "acceptedFindings": [
+          "8071f5fd302069f8d9498b3f6a3fb58dc1899b35ae7d01b32a924f79713b5825:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "decisionKey": "14f7705be05a89447ebd32f3ecd76fdea022e1e2d09bccd4f67ad61f2d41c547",
+        "artworkSHA256": "c40363de5e66187b69cb55ac1e44e3f99bb26262a76923d6b0fbeb530632802d",
+        "geometrySHA256": "af51510ec3b0ddfaadd472f5183cb61115b3fecfe9b1c2523a4aa192fcc21163",
+        "acceptedFindings": [
+          "14f7705be05a89447ebd32f3ecd76fdea022e1e2d09bccd4f67ad61f2d41c547:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  }
+}
