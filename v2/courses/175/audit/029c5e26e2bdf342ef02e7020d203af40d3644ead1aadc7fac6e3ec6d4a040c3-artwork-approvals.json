@@ -1,0 +1,291 @@
+{
+  "geometrySHA256": "e6bc1b8cd23afbac5d39ec19642f9f9c058afde5e7d662dd3426b5e9c993d35f",
+  "artworkSHA256": "029c5e26e2bdf342ef02e7020d203af40d3644ead1aadc7fac6e3ec6d4a040c3",
+  "humanApproved": true,
+  "reviews": [
+    {
+      "review": {
+        "issues": [
+          {
+            "code": "style",
+            "hole": 3,
+            "detail": "The top fairway stripes lean the opposite way from the lighter diagonal stripe marks in the geometry reference. Reorient the stripes to match those marks while keeping them parallel within the fairway.",
+            "region": {
+              "x": 0.38,
+              "y": 0.25,
+              "width": 0.38,
+              "height": 0.17
+            },
+            "consequence": "At overview scale, the top fairway reads as having a different mowing direction from the mapped one."
+          },
+          {
+            "code": "geometry-mismatch",
+            "hole": 0,
+            "detail": "The illustration has a much fuller distribution of large palms and prominent crowns than the sparse desert planting shown in the diagram, especially around the central rough and near fairway margins. Reduce the added-looking vegetation while retaining mapped trees and low scrub.",
+            "region": {
+              "x": 0.35,
+              "y": 0.39,
+              "width": 0.39,
+              "height": 0.35
+            },
+            "consequence": "The course reads as more densely planted than the mapped Palm Springs landscape, and the additional crowns visually clutter the open corridors."
+          }
+        ],
+        "reason": "The overall layout, mapped water and bridges, tees, greens, and fairway footprints are recognizable. The illustration needs a fairway-stripe direction correction and a sparser desert planting treatment before approval.",
+        "scores": {
+          "naturalGreens": 4,
+          "visualClarity": 4,
+          "geometryFidelity": 4,
+          "styleConsistency": 3,
+          "environmentFidelity": 3
+        },
+        "approved": false,
+        "candidate": 0,
+        "reviewKind": "artwork-environment-v2",
+        "environment": "palmSprings"
+      },
+      "responseID": "resp_0171758f4300b66a016b147e949d8087d180e5984d358e4c57"
+    },
+    {
+      "review": {
+        "issues": [
+          {
+            "code": "geometry-mismatch",
+            "hole": 3,
+            "detail": "The northern fairway, its lakes, G3, and T3 sit noticeably higher than their positions in the diagram; the parcel's northern silhouette is also raised and enlarged.",
+            "region": {
+              "x": 0.2,
+              "y": 0.07,
+              "width": 0.68,
+              "height": 0.38
+            },
+            "consequence": "The overview gives a misleading impression of Hole 3's feature locations and the parcel outline."
+          },
+          {
+            "code": "geometry-mismatch",
+            "hole": 2,
+            "detail": "The central water feature and the upper edge of the lake around G2 are shifted north relative to the diagram; T2 is also higher, changing the depicted spacing between the tee, fairway, and green.",
+            "region": {
+              "x": 0.21,
+              "y": 0.38,
+              "width": 0.69,
+              "height": 0.25
+            },
+            "consequence": "The overview misrepresents the mapped positions and separation of Hole 2's features."
+          },
+          {
+            "code": "style",
+            "hole": 0,
+            "detail": "Palms and other planting are much denser across the desert interior than the mapped sparse distribution, especially around the northern and central fairways.",
+            "region": {
+              "x": 0.16,
+              "y": 0.1,
+              "width": 0.72,
+              "height": 0.56
+            },
+            "consequence": "The landscape reads as more heavily planted than the mapped Palm Springs course and makes its broad open waste areas less apparent."
+          }
+        ],
+        "reason": "The overview is clear and the greens, fairway stripes, and mapped bridges read well. However, the northern layout and parts of Hole 2 are displaced from the numbered diagram, and the planting is substantially denser than the mapped sparse desert distribution.",
+        "scores": {
+          "naturalGreens": 4,
+          "visualClarity": 5,
+          "geometryFidelity": 3,
+          "styleConsistency": 4,
+          "environmentFidelity": 3
+        },
+        "approved": false,
+        "candidate": 0,
+        "reviewKind": "artwork-environment-v2",
+        "environment": "palmSprings"
+      },
+      "responseID": "resp_0f1d15df36694d33016b147e94b3c087d1a8c77d99a9909fbc"
+    }
+  ],
+  "humanArtworkAcceptance": {
+    "policy": "studio-human-artwork-v1",
+    "reason": "The overall layout, mapped water and bridges, tees, greens, and fairway footprints are recognizable. The illustration needs a fairway-stripe direction correction and a sparser desert planting treatment before approval. The overview is clear and the greens, fairway stripes, and mapped bridges read well. However, the northern layout and parts of Hole 2 are displaced from the numbered diagram, and the planting is substantially denser than the mapped sparse desert distribution.",
+    "review": {
+      "issues": [
+        {
+          "code": "style",
+          "hole": 3,
+          "detail": "The top fairway stripes lean the opposite way from the lighter diagonal stripe marks in the geometry reference. Reorient the stripes to match those marks while keeping them parallel within the fairway.",
+          "region": {
+            "x": 0.38,
+            "y": 0.25,
+            "width": 0.38,
+            "height": 0.17
+          },
+          "consequence": "At overview scale, the top fairway reads as having a different mowing direction from the mapped one."
+        },
+        {
+          "code": "geometry-mismatch",
+          "hole": 0,
+          "detail": "The illustration has a much fuller distribution of large palms and prominent crowns than the sparse desert planting shown in the diagram, especially around the central rough and near fairway margins. Reduce the added-looking vegetation while retaining mapped trees and low scrub.",
+          "region": {
+            "x": 0.35,
+            "y": 0.39,
+            "width": 0.39,
+            "height": 0.35
+          },
+          "consequence": "The course reads as more densely planted than the mapped Palm Springs landscape, and the additional crowns visually clutter the open corridors."
+        },
+        {
+          "code": "geometry-mismatch",
+          "hole": 3,
+          "detail": "The northern fairway, its lakes, G3, and T3 sit noticeably higher than their positions in the diagram; the parcel's northern silhouette is also raised and enlarged.",
+          "region": {
+            "x": 0.2,
+            "y": 0.07,
+            "width": 0.68,
+            "height": 0.38
+          },
+          "consequence": "The overview gives a misleading impression of Hole 3's feature locations and the parcel outline."
+        },
+        {
+          "code": "geometry-mismatch",
+          "hole": 2,
+          "detail": "The central water feature and the upper edge of the lake around G2 are shifted north relative to the diagram; T2 is also higher, changing the depicted spacing between the tee, fairway, and green.",
+          "region": {
+            "x": 0.21,
+            "y": 0.38,
+            "width": 0.69,
+            "height": 0.25
+          },
+          "consequence": "The overview misrepresents the mapped positions and separation of Hole 2's features."
+        },
+        {
+          "code": "style",
+          "hole": 0,
+          "detail": "Palms and other planting are much denser across the desert interior than the mapped sparse distribution, especially around the northern and central fairways.",
+          "region": {
+            "x": 0.16,
+            "y": 0.1,
+            "width": 0.72,
+            "height": 0.56
+          },
+          "consequence": "The landscape reads as more heavily planted than the mapped Palm Springs course and makes its broad open waste areas less apparent."
+        }
+      ],
+      "reason": "The overall layout, mapped water and bridges, tees, greens, and fairway footprints are recognizable. The illustration needs a fairway-stripe direction correction and a sparser desert planting treatment before approval. The overview is clear and the greens, fairway stripes, and mapped bridges read well. However, the northern layout and parts of Hole 2 are displaced from the numbered diagram, and the planting is substantially denser than the mapped sparse desert distribution.",
+      "reviews": [
+        {
+          "review": {
+            "issues": [
+              {
+                "code": "style",
+                "hole": 3,
+                "detail": "The top fairway stripes lean the opposite way from the lighter diagonal stripe marks in the geometry reference. Reorient the stripes to match those marks while keeping them parallel within the fairway.",
+                "region": {
+                  "x": 0.38,
+                  "y": 0.25,
+                  "width": 0.38,
+                  "height": 0.17
+                },
+                "consequence": "At overview scale, the top fairway reads as having a different mowing direction from the mapped one."
+              },
+              {
+                "code": "geometry-mismatch",
+                "hole": 0,
+                "detail": "The illustration has a much fuller distribution of large palms and prominent crowns than the sparse desert planting shown in the diagram, especially around the central rough and near fairway margins. Reduce the added-looking vegetation while retaining mapped trees and low scrub.",
+                "region": {
+                  "x": 0.35,
+                  "y": 0.39,
+                  "width": 0.39,
+                  "height": 0.35
+                },
+                "consequence": "The course reads as more densely planted than the mapped Palm Springs landscape, and the additional crowns visually clutter the open corridors."
+              }
+            ],
+            "reason": "The overall layout, mapped water and bridges, tees, greens, and fairway footprints are recognizable. The illustration needs a fairway-stripe direction correction and a sparser desert planting treatment before approval.",
+            "scores": {
+              "naturalGreens": 4,
+              "visualClarity": 4,
+              "geometryFidelity": 4,
+              "styleConsistency": 3,
+              "environmentFidelity": 3
+            },
+            "approved": false,
+            "candidate": 0,
+            "reviewKind": "artwork-environment-v2",
+            "environment": "palmSprings"
+          },
+          "responseID": "resp_0171758f4300b66a016b147e949d8087d180e5984d358e4c57"
+        },
+        {
+          "review": {
+            "issues": [
+              {
+                "code": "geometry-mismatch",
+                "hole": 3,
+                "detail": "The northern fairway, its lakes, G3, and T3 sit noticeably higher than their positions in the diagram; the parcel's northern silhouette is also raised and enlarged.",
+                "region": {
+                  "x": 0.2,
+                  "y": 0.07,
+                  "width": 0.68,
+                  "height": 0.38
+                },
+                "consequence": "The overview gives a misleading impression of Hole 3's feature locations and the parcel outline."
+              },
+              {
+                "code": "geometry-mismatch",
+                "hole": 2,
+                "detail": "The central water feature and the upper edge of the lake around G2 are shifted north relative to the diagram; T2 is also higher, changing the depicted spacing between the tee, fairway, and green.",
+                "region": {
+                  "x": 0.21,
+                  "y": 0.38,
+                  "width": 0.69,
+                  "height": 0.25
+                },
+                "consequence": "The overview misrepresents the mapped positions and separation of Hole 2's features."
+              },
+              {
+                "code": "style",
+                "hole": 0,
+                "detail": "Palms and other planting are much denser across the desert interior than the mapped sparse distribution, especially around the northern and central fairways.",
+                "region": {
+                  "x": 0.16,
+                  "y": 0.1,
+                  "width": 0.72,
+                  "height": 0.56
+                },
+                "consequence": "The landscape reads as more heavily planted than the mapped Palm Springs course and makes its broad open waste areas less apparent."
+              }
+            ],
+            "reason": "The overview is clear and the greens, fairway stripes, and mapped bridges read well. However, the northern layout and parts of Hole 2 are displaced from the numbered diagram, and the planting is substantially denser than the mapped sparse desert distribution.",
+            "scores": {
+              "naturalGreens": 4,
+              "visualClarity": 5,
+              "geometryFidelity": 3,
+              "styleConsistency": 4,
+              "environmentFidelity": 3
+            },
+            "approved": false,
+            "candidate": 0,
+            "reviewKind": "artwork-environment-v2",
+            "environment": "palmSprings"
+          },
+          "responseID": "resp_0f1d15df36694d33016b147e94b3c087d1a8c77d99a9909fbc"
+        }
+      ],
+      "approved": false,
+      "decisionKey": "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917",
+      "artworkSHA256": "029c5e26e2bdf342ef02e7020d203af40d3644ead1aadc7fac6e3ec6d4a040c3",
+      "geometrySHA256": "6a76672a38846d11152fe6951f2285749a0339edca9be36e273a3661674e311f",
+      "geometryEncoding": "studio-stable-json-v1"
+    },
+    "decisionKey": "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917",
+    "artworkSHA256": "029c5e26e2bdf342ef02e7020d203af40d3644ead1aadc7fac6e3ec6d4a040c3",
+    "geometrySHA256": "e6bc1b8cd23afbac5d39ec19642f9f9c058afde5e7d662dd3426b5e9c993d35f",
+    "acceptedFindings": [
+      "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917:0",
+      "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917:1",
+      "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917:2",
+      "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917:3",
+      "97be74fe429a783fe0f1ecdf02fa7da10779d17900bff9fbb22893c0255a2917:4"
+    ],
+    "sourceGeometrySHA256": "6a76672a38846d11152fe6951f2285749a0339edca9be36e273a3661674e311f",
+    "approvedAt": "2026-12-05T21:25:07.652Z"
+  }
+}

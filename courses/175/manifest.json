@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "course": 175,
-  "geometrySHA256": "fc12d904dbfa213f9a953ee71d09293166b4e4c4e1cf108da130b2329379b73b",
-  "artworkSHA256": "d10bbf5c1ae9cf99ac86375e2b5ab63ff47d26d682112f71e4620e96f0982ea9",
+  "geometrySHA256": "a308b44fc81a07cba449343043a2d901e5d60d951678940b7838efe84468e5de",
+  "artworkSHA256": "7c017f8146d8844e7cbd856a57262c079fcea14db232906d8285aabc3c8d6037",
   "artRulesVersion": "fairway-stripes-v4"
 }

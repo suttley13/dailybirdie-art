@@ -1,0 +1,39 @@
+{
+  "geometrySHA256": "a308b44fc81a07cba449343043a2d901e5d60d951678940b7838efe84468e5de",
+  "artworkSHA256": "7c017f8146d8844e7cbd856a57262c079fcea14db232906d8285aabc3c8d6037",
+  "humanApproved": true,
+  "reviews": [
+    {
+      "review": {
+        "issues": [],
+        "reason": "The illustration preserves the mapped property outline, hole layouts, hazards, tees and greens. All fairway sections show visible stripes, the greens read as continuous putting surfaces, and the wooded painterly treatment is consistent with the reference.",
+        "scores": {
+          "naturalGreens": 4,
+          "visualClarity": 5,
+          "geometryFidelity": 5,
+          "styleConsistency": 4
+        },
+        "approved": true,
+        "candidate": 0,
+        "reviewKind": "artwork-only-v1"
+      },
+      "responseID": "resp_099d894711851dd1016b147e94f53487d1ac9586694ab6ac84"
+    },
+    {
+      "review": {
+        "issues": [],
+        "reason": "The illustration preserves the numbered tee-to-green layouts, mapped fairways, water, bunker, island greens, and property shape. Fairway stripes are clearly visible, the greens read as continuous natural putting surfaces, and no unmapped paths or crossings are apparent.",
+        "scores": {
+          "naturalGreens": 4,
+          "visualClarity": 5,
+          "geometryFidelity": 4,
+          "styleConsistency": 5
+        },
+        "approved": true,
+        "candidate": 0,
+        "reviewKind": "artwork-only-v1"
+      },
+      "responseID": "resp_09be6bac044c8d66016b147e95056c87d1b91435184b6b5a34"
+    }
+  ]
+}
