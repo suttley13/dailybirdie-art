@@ -1,0 +1,70 @@
+{
+  "responseID": "resp_03db0024974a187c016b1442a5878487d18e62701889a66af5",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8178,
+    "input_tokens_details": {
+      "cache_write_tokens": 8175,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8175
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2810,
+    "output_tokens_details": {
+      "reasoning_tokens": 2436
+    },
+    "total_tokens": 10988
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 42,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The layout, mapped water, tees, greens, bunkers, and property silhouette are broadly faithful. The fairway treatments do not meet the required clear, transverse mowing-stripe style: the two main fairways read as checkerboard patches, and a mapped small fairway patch is unstriped.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "The small detached fairway patch near the lower-left/center is uniformly colored, with no visible alternating stripes.",
+        "consequence": "At overview scale it reads as a separate green or an unmarked turf patch rather than a striped fairway.",
+        "region": {
+          "x": 0.25,
+          "y": 0.59,
+          "width": 0.06,
+          "height": 0.09
+        }
+      },
+      {
+        "code": "style",
+        "hole": 2,
+        "detail": "The long upper fairway uses a checkerboard-like pattern instead of clearly defined alternating bands crossing the fairway edge-to-edge, perpendicular to its local direction.",
+        "consequence": "The mowing treatment reads as a grid rather than the required fairway striping.",
+        "region": {
+          "x": 0.22,
+          "y": 0.14,
+          "width": 0.57,
+          "height": 0.22
+        }
+      },
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "The curved diagonal fairway also reads as checkerboard patches rather than transverse bands that rotate and fan with the bend.",
+        "consequence": "The fairway\u2019s mowing pattern appears inconsistent with its curved shape and is not clearly striped at thumbnail scale.",
+        "region": {
+          "x": 0.5,
+          "y": 0.37,
+          "width": 0.32,
+          "height": 0.31
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_05ee2e6aca7cb8d0016b14427dd06487d1816c2f05f895e552",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 70710,
+    "input_tokens_details": {
+      "cache_write_tokens": 70707,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 70707
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2996,
+    "output_tokens_details": {
+      "reasoning_tokens": 2723
+    },
+    "total_tokens": 73706
+  },
+  "review": {
+    "candidate": 42,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 5,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 42 passes as supplied. Hole 1 is a 154-yard island-green par 3: the extensive surrounding lake makes the 3-wood carry consequential, and only 5 of 9 dispersion probes remain playable, so it is a demanding but contained opening test. Hole 2 is a 573-yard three-shot par 5 with a substantial lake to the right and front. Its broad staged route and 9 of 9 safe tee probes provide a more forgiving long-game contrast, while the shoreline offers a positional risk-reward choice. Hole 3 is a 376-yard narrow-corridor par 4 with water left and front; just 3 of 9 probes are safe, but all remain playable, making it a challenging finish with recoverable outcomes. The par-3/5/4 sequence, island carry, staged par 5, and tighter corridor create strong variety in strategy and difficulty. Water appears on all three holes, which is a familiar recent-course motif, but the distinct hazard placements and changing hole demands keep the round sufficiently fresh. No geometry edits are needed.",
+    "edits": []
+  }
+}

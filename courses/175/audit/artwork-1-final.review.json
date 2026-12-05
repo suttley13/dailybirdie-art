@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0578039392f9d673016b1442dec9c887d1bfc2d41e6a24ff8e",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8178,
+    "input_tokens_details": {
+      "cache_write_tokens": 6867,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6867
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 1787,
+    "output_tokens_details": {
+      "reasoning_tokens": 1655
+    },
+    "total_tokens": 9965
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 42,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the mapped property, tees, green locations, fairway directions, lakes, and bunkers. All fairway sections, including the small detached patch, have clearly visible transverse stripes; the greens read as single natural putting surfaces. The wooded rendering is clear and consistent with the reference, with no drawn paths or apparent obstruction of the mapped carries and approaches.",
+    "issues": []
+  }
+}
