@@ -1,16 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1796712380,
-  "currentCourse": 175,
+  "checkedAt": 1796761478,
+  "currentCourse": 176,
   "minimumFutureCourses": 3,
-  "readyFutureCourses": 2,
+  "readyFutureCourses": 3,
   "unavailableCourse": null,
-  "status": "warning",
+  "status": "healthy",
   "courses": [
-    {
-      "course": 174,
-      "status": "ready"
-    },
     {
       "course": 175,
       "status": "ready",
@@ -27,11 +23,16 @@
     },
     {
       "course": 178,
-      "status": "missing",
-      "error": "No published manifest"
+      "status": "ready",
+      "paired": true,
+      "matchupID": "daily-pair-v1-178-068ebad5915530b587eca8500458e39cc665fef8d4f164cf6dc6e11d5004647d"
     },
     {
       "course": 179,
+      "status": "ready"
+    },
+    {
+      "course": 180,
       "status": "missing",
       "error": "No published manifest"
     }
@@ -39,22 +40,22 @@
   "authoring": {
     "available": true,
     "latest": {
-      "runID": 47924218833,
-      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/47924218833",
+      "runID": 48150083813,
+      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/48150083813",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "event": "schedule",
-      "failedStep": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
-      "startedAt": 1796679202
+      "failedStep": null,
+      "startedAt": 1796760447
     },
     "lastCompleted": {
-      "runID": 47924218833,
-      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/47924218833",
+      "runID": 48150083813,
+      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/48150083813",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "event": "schedule",
-      "failedStep": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
-      "startedAt": 1796679202
+      "failedStep": null,
+      "startedAt": 1796760447
     }
   }
 }
