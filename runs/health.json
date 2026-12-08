@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1796681392,
+  "checkedAt": 1796712380,
   "currentCourse": 175,
   "minimumFutureCourses": 3,
-  "readyFutureCourses": 1,
+  "readyFutureCourses": 2,
   "unavailableCourse": null,
   "status": "warning",
   "courses": [
@@ -23,8 +23,7 @@
     },
     {
       "course": 177,
-      "status": "missing",
-      "error": "No published manifest"
+      "status": "ready"
     },
     {
       "course": 178,
@@ -45,7 +44,7 @@
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
-      "failedStep": null,
+      "failedStep": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
       "startedAt": 1796679202
     },
     "lastCompleted": {
@@ -54,7 +53,7 @@
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
-      "failedStep": null,
+      "failedStep": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
       "startedAt": 1796679202
     }
   }
