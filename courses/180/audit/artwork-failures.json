@@ -1,0 +1,14 @@
+{
+  "failures": [
+    "The mapped property, fairways, water, bunkers, and continuous natural-looking greens are generally represented, and the fairways have visible crosswise mowing bands. However, added tree crowns clutter and intrude into tee-to-fairway and fairway-to-green sight corridors, most notably on holes 1 and 3. This makes the overview less clear and departs from the required clear shot corridors.",
+    "The mapped fairways, water, greens, and bunkers are generally recognizable, with continuous natural-looking putting surfaces and clear stripes. However, added trees obstruct Hole 3\u2019s tee-to-fairway corridor, making the intended route harder to read.",
+    "The overall course layout, mapped water and striped fairways are represented clearly, and the greens read as continuous putting surfaces. However, added trees crowd and intrude into Hole 1\u2019s tee-to-fairway corridor.",
+    "The mapped layout, water, fairways, greens, and visible tees are generally faithful, and the fairway stripes read clearly. Added trees appear to obstruct Hole 3\u2019s approach from the end of its fairway to G3.",
+    "Repeated style without improvement (3 reviews)"
+  ],
+  "attempts": 4,
+  "maxAttempts": 5,
+  "repeatedIssueLimit": 3,
+  "bestFile": "artwork-1.jpg",
+  "stopReason": "Repeated style without improvement (3 reviews)"
+}

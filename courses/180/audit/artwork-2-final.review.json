@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_000ff0d5e0371d7a016b1b5091259487d19a7d9ef95081dfcf",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8472,
+    "input_tokens_details": {
+      "cache_write_tokens": 7161,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7161
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3648,
+    "output_tokens_details": {
+      "reasoning_tokens": 3461
+    },
+    "total_tokens": 12120
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 10,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The overall course layout, mapped water and striped fairways are represented clearly, and the greens read as continuous putting surfaces. However, added trees crowd and intrude into Hole 1\u2019s tee-to-fairway corridor.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "Added tree crowns crowd the space between the T1 area and the short fairway patch, intruding into the broad tee-to-landing corridor.",
+        "consequence": "The overview makes Hole 1\u2019s tee shot appear obstructed by trees.",
+        "region": {
+          "x": 0.44,
+          "y": 0.7,
+          "width": 0.12,
+          "height": 0.14
+        }
+      }
+    ]
+  }
+}

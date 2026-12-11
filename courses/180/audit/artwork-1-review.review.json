@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0fe546170f60ad8a016b1b5048564487d1a0985e43a3a9d211",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8470,
+    "input_tokens_details": {
+      "cache_write_tokens": 7159,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7159
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3543,
+    "output_tokens_details": {
+      "reasoning_tokens": 3344
+    },
+    "total_tokens": 12013
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 10,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The mapped fairways, water, greens, and bunkers are generally recognizable, with continuous natural-looking putting surfaces and clear stripes. However, added trees obstruct Hole 3\u2019s tee-to-fairway corridor, making the intended route harder to read.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "Tree crowns and shadows crowd the corridor from T3 toward Hole 3\u2019s first fairway landing area; thin or remove the obstructing trees in this corridor.",
+        "consequence": "The overview makes the opening route from T3 to its fairway appear blocked or unclear.",
+        "region": {
+          "x": 0.43,
+          "y": 0.1,
+          "width": 0.13,
+          "height": 0.17
+        }
+      }
+    ]
+  }
+}

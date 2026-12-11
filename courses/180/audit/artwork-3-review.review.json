@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0bc19e03eba6b38f016b1b50c6ad5487d1b14b52db166aeda4",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8475,
+    "input_tokens_details": {
+      "cache_write_tokens": 7164,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7164
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3491,
+    "output_tokens_details": {
+      "reasoning_tokens": 3303
+    },
+    "total_tokens": 11966
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 10,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The mapped layout, water, fairways, greens, and visible tees are generally faithful, and the fairway stripes read clearly. Added trees appear to obstruct Hole 3\u2019s approach from the end of its fairway to G3.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "Tree crowns and shadows sit in the approach corridor between the lower-left end of Hole 3\u2019s fairway and G3.",
+        "consequence": "The overview depicts the approach as blocked, making the route to the green visually misleading.",
+        "region": {
+          "x": 0.234,
+          "y": 0.684,
+          "width": 0.04,
+          "height": 0.06
+        }
+      }
+    ]
+  }
+}

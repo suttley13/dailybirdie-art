@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_012a66949c813328016b1b4fecbbf087d1a58fdb4da398c1f8",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 71858,
+    "input_tokens_details": {
+      "cache_write_tokens": 71855,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 71855
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2788,
+    "output_tokens_details": {
+      "reasoning_tokens": 2502
+    },
+    "total_tokens": 74646
+  },
+  "review": {
+    "candidate": 10,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 10 passes with the supplied geometry. Hole 1 is a 209-yard, 3-wood par 3 with a substantial lake to the left/front and bunkers around the target. All nine tee-dispersion probes are playable and safe, so it is a demanding-looking target shot with room for error. Hole 2 is a dry 341-yard double-dogleg par 4: all nine probes are playable but only four are safe, making placement and the two turns meaningful. Hole 3 is a 444-yard cape par 4 with substantial left/front water; six of nine tee probes remain playable, giving the shoreline real consequence without making the hole an exact-shot trap. The target opener, dry turning middle hole, and wet cape finish create distinct decisions. Par-3/4/4 sequences and water-influenced target holes recur in recent rounds, but this combination of routes and hazard exposure is sufficiently fresh. The mix of a forgiving opener and a more demanding finish gives the round fair, club-golf difficulty. Geometry facts confirm water on Holes 1 and 3 and none on Hole 2; no edits are needed.",
+    "edits": []
+  }
+}

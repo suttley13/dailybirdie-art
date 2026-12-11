@@ -1,0 +1,58 @@
+{
+  "responseID": "resp_02299f1c78552994016b1b501530b087d1afc4d14123ef6d7b",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8477,
+    "input_tokens_details": {
+      "cache_write_tokens": 8474,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8474
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3479,
+    "output_tokens_details": {
+      "reasoning_tokens": 3161
+    },
+    "total_tokens": 11956
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 10,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 5,
+      "visualClarity": 3,
+      "styleConsistency": 3
+    },
+    "reason": "The mapped property, fairways, water, bunkers, and continuous natural-looking greens are generally represented, and the fairways have visible crosswise mowing bands. However, added tree crowns clutter and intrude into tee-to-fairway and fairway-to-green sight corridors, most notably on holes 1 and 3. This makes the overview less clear and departs from the required clear shot corridors.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "Added tree crowns crowd the corridor from T3 toward the upper end of its left-side fairway, with trees intruding around the tee and landing-area approach.",
+        "consequence": "The overview makes the tee-to-landing corridor appear obstructed and obscures the intended route.",
+        "region": {
+          "x": 0.46,
+          "y": 0.1,
+          "width": 0.14,
+          "height": 0.22
+        }
+      },
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "Dense added trees crowd the short fairway patch between T1 and G1 and extend into the approach corridor from that patch toward the green.",
+        "consequence": "The overview suggests a tree-obstructed approach and makes the intended hole routing harder to read.",
+        "region": {
+          "x": 0.42,
+          "y": 0.66,
+          "width": 0.24,
+          "height": 0.17
+        }
+      }
+    ]
+  }
+}

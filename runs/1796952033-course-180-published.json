@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "course": 180,
+  "outcome": "published",
+  "error": null,
+  "startedAt": 1796952033,
+  "seconds": 258.68,
+  "reviewModel": "gpt-6-luna",
+  "reviewEffort": "medium",
+  "imageModel": "gpt-image-2.5-sunburst",
+  "candidatesRequested": 50,
+  "calls": [
+    {
+      "phase": "selection",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_012a66949c813328016b1b4fecbbf087d1a58fdb4da398c1f8",
+      "usage": {
+        "input_tokens": 71858,
+        "input_tokens_details": {
+          "cache_write_tokens": 71855,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 71855
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2788,
+        "output_tokens_details": {
+          "reasoning_tokens": 2502
+        },
+        "total_tokens": 74646
+      },
+      "seconds": 23.28,
+      "imageCount": 8,
+      "approved": true,
+      "reviewKind": "course-design",
+      "reason": "Candidate 10 passes with the supplied geometry. Hole 1 is a 209-yard, 3-wood par 3 with a substantial lake to the left/front and bunkers around the target. All nine tee-dispersion probes are playable and safe, so it is a demanding-looking target shot with room for error. Hole 2 is a dry 341-yard double-dogleg par 4: all nine probes are playable but only four are safe, making placement and the two turns meaningful. Hole 3 is a 444-yard cape par 4 with substantial left/front water; six of nine tee probes remain playable, giving the shoreline real consequence without making the hole an exact-shot trap. The target opener, dry turning middle hole, and wet cape finish create distinct decisions. Par-3/4/4 sequences and water-influenced target holes recur in recent rounds, but this combination of routes and hazard exposure is sufficiently fresh. The mix of a forgiving opener and a more demanding finish gives the round fair, club-golf difficulty. Geometry facts confirm water on Holes 1 and 3 and none on Hole 2; no edits are needed.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "strategy": 4,
+        "withinRoundVariety": 4,
+        "acrossDaysVariety": 4,
+        "fairDifficulty": 4
+      }
+    },
+    {
+      "phase": "artwork-0",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 4448,
+        "input_tokens_details": {
+          "image_tokens": 2863,
+          "text_tokens": 1585
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 4791
+      },
+      "seconds": 18.57
+    },
+    {
+      "phase": "artwork-0-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_02299f1c78552994016b1b501530b087d1afc4d14123ef6d7b",
+      "usage": {
+        "input_tokens": 8477,
+        "input_tokens_details": {
+          "cache_write_tokens": 8474,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8474
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 3479,
+        "output_tokens_details": {
+          "reasoning_tokens": 3161
+        },
+        "total_tokens": 11956
+      },
+      "seconds": 29.64,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped property, fairways, water, bunkers, and continuous natural-looking greens are generally represented, and the fairways have visible crosswise mowing bands. However, added tree crowns clutter and intrude into tee-to-fairway and fairway-to-green sight corridors, most notably on holes 1 and 3. This makes the overview less clear and departs from the required clear shot corridors.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 3,
+          "detail": "Added tree crowns crowd the corridor from T3 toward the upper end of its left-side fairway, with trees intruding around the tee and landing-area approach.",
+          "consequence": "The overview makes the tee-to-landing corridor appear obstructed and obscures the intended route.",
+          "region": {
+            "x": 0.46,
+            "y": 0.1,
+            "width": 0.14,
+            "height": 0.22
+          }
+        },
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "Dense added trees crowd the short fairway patch between T1 and G1 and extend into the approach corridor from that patch toward the green.",
+          "consequence": "The overview suggests a tree-obstructed approach and makes the intended hole routing harder to read.",
+          "region": {
+            "x": 0.42,
+            "y": 0.66,
+            "width": 0.24,
+            "height": 0.17
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 5,
+        "visualClarity": 3,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-1",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6357,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1994
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6700
+      },
+      "seconds": 20.94
+    },
+    {
+      "phase": "artwork-1-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0fe546170f60ad8a016b1b5048564487d1a0985e43a3a9d211",
+      "usage": {
+        "input_tokens": 8470,
+        "input_tokens_details": {
+          "cache_write_tokens": 7159,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7159
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 3543,
+        "output_tokens_details": {
+          "reasoning_tokens": 3344
+        },
+        "total_tokens": 12013
+      },
+      "seconds": 31.83,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped fairways, water, greens, and bunkers are generally recognizable, with continuous natural-looking putting surfaces and clear stripes. However, added trees obstruct Hole 3\u2019s tee-to-fairway corridor, making the intended route harder to read.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 3,
+          "detail": "Tree crowns and shadows crowd the corridor from T3 toward Hole 3\u2019s first fairway landing area; thin or remove the obstructing trees in this corridor.",
+          "consequence": "The overview makes the opening route from T3 to its fairway appear blocked or unclear.",
+          "region": {
+            "x": 0.43,
+            "y": 0.1,
+            "width": 0.13,
+            "height": 0.17
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 5,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-2",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6222,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1859
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6565
+      },
+      "seconds": 20.37
+    },
+    {
+      "phase": "artwork-2-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0f36d69e38f185ef016b1b507cfa1c87d188f69d4a8b0c0d3d",
+      "usage": {
+        "input_tokens": 8472,
+        "input_tokens_details": {
+          "cache_write_tokens": 7161,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7161
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2242,
+        "output_tokens_details": {
+          "reasoning_tokens": 2112
+        },
+        "total_tokens": 10714
+      },
+      "seconds": 19.72,
+      "imageCount": 3,
+      "approved": true,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The illustration preserves the numbered tee-to-green directions, mapped fairways, water, bunkers, and property silhouette. All mapped tees are visible; the fairways have clear, appropriately oriented stripes, and each green reads as one continuous natural putting surface. Wooded styling is consistent with the reference, with no drawn paths or visible obstruction of the playable corridors.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 5,
+        "visualClarity": 4,
+        "styleConsistency": 5
+      }
+    },
+    {
+      "phase": "artwork-2-final",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_000ff0d5e0371d7a016b1b5091259487d19a7d9ef95081dfcf",
+      "usage": {
+        "input_tokens": 8472,
+        "input_tokens_details": {
+          "cache_write_tokens": 7161,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7161
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 3648,
+        "output_tokens_details": {
+          "reasoning_tokens": 3461
+        },
+        "total_tokens": 12120
+      },
+      "seconds": 32.04,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The overall course layout, mapped water and striped fairways are represented clearly, and the greens read as continuous putting surfaces. However, added trees crowd and intrude into Hole 1\u2019s tee-to-fairway corridor.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "Added tree crowns crowd the space between the T1 area and the short fairway patch, intruding into the broad tee-to-landing corridor.",
+          "consequence": "The overview makes Hole 1\u2019s tee shot appear obstructed by trees.",
+          "region": {
+            "x": 0.44,
+            "y": 0.7,
+            "width": 0.12,
+            "height": 0.14
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-3",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6222,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1859
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6565
+      },
+      "seconds": 20.9
+    },
+    {
+      "phase": "artwork-3-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0bc19e03eba6b38f016b1b50c6ad5487d1b14b52db166aeda4",
+      "usage": {
+        "input_tokens": 8475,
+        "input_tokens_details": {
+          "cache_write_tokens": 7164,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7164
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 3491,
+        "output_tokens_details": {
+          "reasoning_tokens": 3303
+        },
+        "total_tokens": 11966
+      },
+      "seconds": 29.52,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped layout, water, fairways, greens, and visible tees are generally faithful, and the fairway stripes read clearly. Added trees appear to obstruct Hole 3\u2019s approach from the end of its fairway to G3.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 3,
+          "detail": "Tree crowns and shadows sit in the approach corridor between the lower-left end of Hole 3\u2019s fairway and G3.",
+          "consequence": "The overview depicts the approach as blocked, making the route to the green visually misleading.",
+          "region": {
+            "x": 0.234,
+            "y": 0.684,
+            "width": 0.04,
+            "height": 0.06
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    }
+  ],
+  "artworkStatus": "geometry-preview",
+  "artworkFailure": "The mapped layout, water, fairways, greens, and visible tees are generally faithful, and the fairway stripes read clearly. Added trees appear to obstruct Hole 3\u2019s approach from the end of its fairway to G3.; Repeated style without improvement (3 reviews)"
+}

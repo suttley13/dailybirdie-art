@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796489966,
+  "generatedAt": 1796952292,
   "runs": [
+    {
+      "file": "1796952033-course-180-published.json",
+      "course": 180,
+      "outcome": "published",
+      "error": null,
+      "startedAt": 1796952033,
+      "seconds": 258.68,
+      "reviewModel": "gpt-6-luna",
+      "reviewEffort": "medium",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "artworkStatus": "geometry-preview",
+      "artworkFailure": "The mapped layout, water, fairways, greens, and visible tees are generally faithful, and the fairway stripes read clearly. Added trees appear to obstruct Hole 3\u2019s approach from the end of its fairway to G3.; Repeated style without improvement (3 reviews)",
+      "callCount": 10,
+      "totals": {
+        "review": {
+          "calls": 6,
+          "tokens": {
+            "input_tokens": 114224,
+            "input_cache_write_tokens": 108974,
+            "input_cached_tokens": 5232,
+            "output_tokens": 19191,
+            "output_reasoning_tokens": 17883,
+            "total_tokens": 133415
+          },
+          "unreported": 0
+        },
+        "image": {
+          "calls": 4,
+          "tokens": {
+            "input_tokens": 23249,
+            "input_image_tokens": 15952,
+            "input_text_tokens": 7297,
+            "output_tokens": 1372,
+            "output_image_tokens": 1372,
+            "output_text_tokens": 0,
+            "total_tokens": 24621
+          },
+          "unreported": 0
+        }
+      }
+    },
     {
       "file": "1796489844-course-175-published.json",
       "course": 175,
