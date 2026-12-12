@@ -1,0 +1,15 @@
+{
+  "failures": [
+    "The course layout, greens, hazards, and main striped fairways are generally faithful, but the mapped tees are not visible and Hole 3's small mapped fairway patch lacks clear mowing stripes.",
+    "The overall property, mapped water, greens, and larger fairways closely follow the numbered diagram. The short Hole 3 fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+    "The fairway footprints, mapped water, and putting greens are generally represented clearly, and the greens read as continuous surfaces. However, none of the three mapped tees is visible.",
+    "The illustration has clear striped fairways and continuous natural-looking greens, but it omits all three mapped tees and adds short-cut turf patches not shown in the diagram.",
+    "The lake, island green, fairways, and overall property silhouette are largely faithful, and the putting surfaces read as continuous natural greens. However, the mapped tees are not clearly identifiable: the small square turf pads lack tee markers and read as stray patches rather than the three tee locations.",
+    "Repeated geometry-mismatch without improvement (3 reviews)"
+  ],
+  "attempts": 5,
+  "maxAttempts": 5,
+  "repeatedIssueLimit": 3,
+  "bestFile": "artwork-1.jpg",
+  "stopReason": "Repeated geometry-mismatch without improvement (3 reviews)"
+}

@@ -1,0 +1,30 @@
+{
+  "geometrySHA256": "7ceefdf01cb810fa0fb5531695c68139fe8b4f1aa4090c5bc7fd272635871fec",
+  "artworkSHA256": "de870444c62e6d99a373c7d1f0f6d273ef3de7fb17a2f50acc97bcef8f2856d6",
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The overall property, mapped water, greens, and larger fairways closely follow the numbered diagram. The short Hole 3 fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "The mapped short fairway patch between T3 and the island green appears largely uniform rather than striped edge-to-edge.",
+        "consequence": "The patch may read as rough or an extra green instead of a distinct fairway section in the overview.",
+        "region": {
+          "x": 0.7,
+          "y": 0.407,
+          "width": 0.073,
+          "height": 0.097
+        }
+      }
+    ]
+  }
+}

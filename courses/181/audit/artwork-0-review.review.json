@@ -1,0 +1,82 @@
+{
+  "responseID": "resp_063f91f38740d84d016b1ca455689887d1949f513f4f272c2b",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8182,
+    "input_tokens_details": {
+      "cache_write_tokens": 8179,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8179
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2763,
+    "output_tokens_details": {
+      "reasoning_tokens": 2210
+    },
+    "total_tokens": 10945
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 3,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, greens, hazards, and main striped fairways are generally faithful, but the mapped tees are not visible and Hole 3's small mapped fairway patch lacks clear mowing stripes.",
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 1,
+        "detail": "The mapped T1 tee is not visibly marked.",
+        "consequence": "The overview omits Hole 1's starting point, making its routing harder to follow.",
+        "region": {
+          "x": 0.52,
+          "y": 0.67,
+          "width": 0.04,
+          "height": 0.05
+        }
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 2,
+        "detail": "The mapped T2 tee is not visibly marked.",
+        "consequence": "The overview omits Hole 2's starting point, making its routing harder to follow.",
+        "region": {
+          "x": 0.19,
+          "y": 0.48,
+          "width": 0.04,
+          "height": 0.05
+        }
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 3,
+        "detail": "The mapped T3 tee is not visibly marked.",
+        "consequence": "The overview omits Hole 3's starting point, making its routing harder to follow.",
+        "region": {
+          "x": 0.77,
+          "y": 0.3,
+          "width": 0.04,
+          "height": 0.05
+        }
+      },
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "The small detached fairway patch to the right of the central fairway has no clearly visible alternating mowing stripes.",
+        "consequence": "At overview scale, the patch reads as uniform rough or an extra green-like area rather than a fairway.",
+        "region": {
+          "x": 0.76,
+          "y": 0.31,
+          "width": 0.04,
+          "height": 0.05
+        }
+      }
+    ]
+  }
+}

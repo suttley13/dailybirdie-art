@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_050c32c016c52391016b1ca4a0e6b887d1b857f4cccc38f28c",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8181,
+    "input_tokens_details": {
+      "cache_write_tokens": 6870,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6870
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3976,
+    "output_tokens_details": {
+      "reasoning_tokens": 3796
+    },
+    "total_tokens": 12157
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The overall property, mapped water, greens, and larger fairways closely follow the numbered diagram. The short Hole 3 fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "The mapped short fairway patch between T3 and the island green appears largely uniform rather than striped edge-to-edge.",
+        "consequence": "The patch may read as rough or an extra green instead of a distinct fairway section in the overview.",
+        "region": {
+          "x": 0.7,
+          "y": 0.407,
+          "width": 0.073,
+          "height": 0.097
+        }
+      }
+    ]
+  }
+}

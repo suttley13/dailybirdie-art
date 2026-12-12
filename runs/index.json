@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796952292,
+  "generatedAt": 1797039459,
   "runs": [
+    {
+      "file": "1797039132-course-181-published.json",
+      "course": 181,
+      "outcome": "published",
+      "error": null,
+      "startedAt": 1797039132,
+      "seconds": 326.71,
+      "reviewModel": "gpt-6-luna",
+      "reviewEffort": "medium",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "artworkStatus": "geometry-preview",
+      "artworkFailure": "The lake, island green, fairways, and overall property silhouette are largely faithful, and the putting surfaces read as continuous natural greens. However, the mapped tees are not clearly identifiable: the small square turf pads lack tee markers and read as stray patches rather than the three tee locations.; Repeated geometry-mismatch without improvement (3 reviews)",
+      "callCount": 13,
+      "totals": {
+        "review": {
+          "calls": 8,
+          "tokens": {
+            "input_tokens": 128773,
+            "input_cache_write_tokens": 120901,
+            "input_cached_tokens": 7848,
+            "output_tokens": 26334,
+            "output_reasoning_tokens": 24151,
+            "total_tokens": 155107
+          },
+          "unreported": 0
+        },
+        "image": {
+          "calls": 5,
+          "tokens": {
+            "input_tokens": 29390,
+            "input_image_tokens": 20315,
+            "input_text_tokens": 9075,
+            "output_tokens": 1715,
+            "output_image_tokens": 1715,
+            "output_text_tokens": 0,
+            "total_tokens": 31105
+          },
+          "unreported": 0
+        }
+      }
+    },
     {
       "file": "1796952033-course-180-published.json",
       "course": 180,

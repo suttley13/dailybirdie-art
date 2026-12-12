@@ -1,0 +1,41 @@
+{
+  "responseID": "resp_05d13e57c2e56fae016b1ca4d2dae487d19289a8efeb545098",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8171,
+    "input_tokens_details": {
+      "cache_write_tokens": 6860,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6860
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2217,
+    "output_tokens_details": {
+      "reasoning_tokens": 2018
+    },
+    "total_tokens": 10388
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 3,
+      "naturalGreens": 4,
+      "visualClarity": 3,
+      "styleConsistency": 4
+    },
+    "reason": "The fairway footprints, mapped water, and putting greens are generally represented clearly, and the greens read as continuous surfaces. However, none of the three mapped tees is visible.",
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 0,
+        "detail": "The mapped tee markers T1, T2, and T3 are all missing.",
+        "consequence": "Viewers cannot identify the approved starting points or follow the numbered tee-to-green routes reliably.",
+        "region": null
+      }
+    ]
+  }
+}

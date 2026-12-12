@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0070487aae487409016b1ca47ffcc887d19118f3546387b11b",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8181,
+    "input_tokens_details": {
+      "cache_write_tokens": 6870,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6870
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3892,
+    "output_tokens_details": {
+      "reasoning_tokens": 3775
+    },
+    "total_tokens": 12073
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the mapped property silhouette, fairways, water and island green, and all three tee locations are represented. Fairway sections show clear, appropriately oriented mowing stripes. The greens read as continuous putting surfaces with ordinary edge transitions, and the wooded rendering is consistent with the style reference.",
+    "issues": []
+  }
+}

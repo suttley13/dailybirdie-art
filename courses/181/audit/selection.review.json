@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_057a0ed48072a39e016b1ca42d7f2487d1be7dbbad0cb76847",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 71529,
+    "input_tokens_details": {
+      "cache_write_tokens": 71526,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 71526
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2959,
+    "output_tokens_details": {
+      "reasoning_tokens": 2645
+    },
+    "total_tokens": 74488
+  },
+  "review": {
+    "candidate": 44,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 44 passes as supplied. Hole 1 is a dry 206-yard par 3 played with a 3-wood; its bunkers shape the target, while all nine tee-dispersion probes are safe. Hole 2 is a 334-yard par 4 with a substantial lake left/front of the route. None of the nine tee probes are safe, but all remain playable, making placement consequential without turning misses into automatic penalties. Hole 3 is a 139-yard island-green par 3 with a small target and substantial surrounding water; six of nine probes are playable, so it is a demanding but credible closing carry. The two par 3s differ in length, club, and hazard exposure, and the lake-side par 4 provides a distinct positional test. Recent rounds include island targets and par-3/4 combinations, so the ingredients are familiar, but this particular long-par-3 / shoreline-par-4 / short-island-par-3 progression is sufficiently fresh. The contrast between a forgiving opener, a demanding but recoverable tee shot, and a precise final carry gives the round fair difficulty without routine scoring holes or repeated automatic eagle chances. Geometry facts confirm no water on Hole 1 and substantial water on Holes 2 and 3. No geometry edits are needed.",
+    "edits": []
+  }
+}

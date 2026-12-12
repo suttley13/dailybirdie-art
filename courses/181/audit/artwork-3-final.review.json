@@ -1,0 +1,70 @@
+{
+  "responseID": "resp_0f41bbe92db1b1ef016b1ca51bed0087d18916b812851789ea",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8174,
+    "input_tokens_details": {
+      "cache_write_tokens": 6863,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6863
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3037,
+    "output_tokens_details": {
+      "reasoning_tokens": 2523
+    },
+    "total_tokens": 11211
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 2,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration has clear striped fairways and continuous natural-looking greens, but it omits all three mapped tees and adds short-cut turf patches not shown in the diagram.",
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 1,
+        "detail": "The mapped T1 tee is not visible near the lower-center approach. There is also an extra small light-green patch in the left-middle rough, beside Hole 1's fairway and green.",
+        "consequence": "Viewers cannot identify Hole 1's starting point, and the extra patch makes the overview suggest an unmapped fairway section.",
+        "region": {
+          "x": 0.2,
+          "y": 0.44,
+          "width": 0.1,
+          "height": 0.13
+        }
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 2,
+        "detail": "The mapped T2 tee is not visible at the left-side start of the route to G2.",
+        "consequence": "The illustrated starting point for Hole 2 is unclear compared with the numbered diagram.",
+        "region": {
+          "x": 0.18,
+          "y": 0.5,
+          "width": 0.08,
+          "height": 0.1
+        }
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 3,
+        "detail": "The mapped T3 tee is not visible near the upper-right start of the route to G3. Two small light-green turf patches\u2014one upper-right and one lower-middle/right\u2014also have no matching patches in the diagram.",
+        "consequence": "Hole 3's starting point is unclear, while the extra turf patches suggest unmapped fairway sections.",
+        "region": {
+          "x": 0.5,
+          "y": 0.32,
+          "width": 0.29,
+          "height": 0.4
+        }
+      }
+    ]
+  }
+}

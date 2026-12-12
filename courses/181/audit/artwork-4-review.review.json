@@ -1,0 +1,41 @@
+{
+  "responseID": "resp_098f2fde8cf1da6b016b1ca54629dc87d1a367d8c94bc9a9ce",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8181,
+    "input_tokens_details": {
+      "cache_write_tokens": 6870,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6870
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3301,
+    "output_tokens_details": {
+      "reasoning_tokens": 3106
+    },
+    "total_tokens": 11482
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 44,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 3,
+      "naturalGreens": 4,
+      "visualClarity": 3,
+      "styleConsistency": 4
+    },
+    "reason": "The lake, island green, fairways, and overall property silhouette are largely faithful, and the putting surfaces read as continuous natural greens. However, the mapped tees are not clearly identifiable: the small square turf pads lack tee markers and read as stray patches rather than the three tee locations.",
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 0,
+        "detail": "T1, T2, and T3 are not clearly shown. The small square turf pads near their mapped locations have no visible tee markers and do not read unambiguously as tees.",
+        "consequence": "Viewers may not be able to identify the starting point or intended routing for any of the three holes.",
+        "region": null
+      }
+    ]
+  }
+}
