@@ -1,0 +1,13 @@
+{
+  "reviewKind": "artwork-only-v1",
+  "candidate": 0,
+  "approved": true,
+  "scores": {
+    "geometryFidelity": 5,
+    "naturalGreens": 5,
+    "visualClarity": 4,
+    "styleConsistency": 5
+  },
+  "reason": "The illustration preserves the numbered tee-to-green routing, mapped fairway footprints, water and bunker placement, and property silhouette. All three tees and greens are visible; each fairway section has clear crosswise mowing stripes, and the greens read as continuous natural putting surfaces. The wooded painterly treatment is consistent with the reference, with no drawn paths or apparent vegetation blocking the mapped carries or approaches.",
+  "issues": []
+}
