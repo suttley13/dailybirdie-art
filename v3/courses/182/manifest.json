@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 3,
+  "course": 182,
+  "gameplayRules": "studio-v1",
+  "geometrySHA256": "70f33851f472b1f8a4a99397c82f97693099f2da6fe111cd4650cd10077c8f64",
+  "artworkSHA256": "670baaafdce7d1e60bdded03e68f9b6fecfec350371235b4f45e0402a6142d77",
+  "artRulesVersion": "course-studio-artwork-1",
+  "minimumAppVersion": "1.8",
+  "mowing": "diagonal",
+  "forest": "birchAspen"
+}

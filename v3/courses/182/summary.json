@@ -1,0 +1,597 @@
+{
+  "course": 182,
+  "date": "2026-12-15",
+  "name": "Island Time",
+  "studioJob": "69b65559-b4da-4841-b742-af2285bbd29b",
+  "draftFingerprint": "13dde0e510435a4de70836c413c22cae3ab71105425b70877cd9528e0d98ee1a",
+  "approval": {
+    "approvedAt": "2026-12-12T00:57:36.093Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The illustration is clear and the fairway sections are visibly striped, but it adds a second plank crossing at hole 2's island where the diagram maps only one bridge. The overview is otherwise clear and preserves the mapped fairways, greens, and property silhouette, but it shows an extra bridge at hole 2.",
+        "review": {
+          "issues": [
+            {
+              "code": "invented-connection",
+              "hole": 2,
+              "detail": "A second plank bridge connects the island to the southeast bank; the diagram maps only the single bridge on the island's north side.",
+              "region": {
+                "x": 0.63,
+                "y": 0.63,
+                "width": 0.06,
+                "height": 0.05
+              },
+              "consequence": "The overview would imply an extra water crossing that is not part of the approved geometry."
+            },
+            {
+              "code": "invented-connection",
+              "hole": 2,
+              "detail": "A second plank bridge runs diagonally southeast from the island green to the shore. The diagram maps only the short bridge from the island toward the north shore.",
+              "region": {
+                "x": 0.62,
+                "y": 0.61,
+                "width": 0.05,
+                "height": 0.08
+              },
+              "consequence": "Viewers may read this as an additional mapped crossing and overestimate the island\u2019s connections."
+            }
+          ],
+          "reason": "The illustration is clear and the fairway sections are visibly striped, but it adds a second plank crossing at hole 2's island where the diagram maps only one bridge. The overview is otherwise clear and preserves the mapped fairways, greens, and property silhouette, but it shows an extra bridge at hole 2.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "invented-connection",
+                    "hole": 2,
+                    "detail": "A second plank bridge connects the island to the southeast bank; the diagram maps only the single bridge on the island's north side.",
+                    "region": {
+                      "x": 0.63,
+                      "y": 0.63,
+                      "width": 0.06,
+                      "height": 0.05
+                    },
+                    "consequence": "The overview would imply an extra water crossing that is not part of the approved geometry."
+                  }
+                ],
+                "reason": "The illustration is clear and the fairway sections are visibly striped, but it adds a second plank crossing at hole 2's island where the diagram maps only one bridge.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 4,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 4
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0a176059e21080c7016b1c9bc6af1c87d2b090bd7308133c54"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "invented-connection",
+                    "hole": 2,
+                    "detail": "A second plank bridge runs diagonally southeast from the island green to the shore. The diagram maps only the short bridge from the island toward the north shore.",
+                    "region": {
+                      "x": 0.62,
+                      "y": 0.61,
+                      "width": 0.05,
+                      "height": 0.08
+                    },
+                    "consequence": "Viewers may read this as an additional mapped crossing and overestimate the island\u2019s connections."
+                  }
+                ],
+                "reason": "The overview is otherwise clear and preserves the mapped fairways, greens, and property silhouette, but it shows an extra bridge at hole 2.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 4,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 4
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_06544eef9084fb2d016b1c9bc6c38887d2a90b89ce1e90d494"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "2af5d03c34c81d4d4f19cc642d2260e129c040b6cdea3ddb377811d09fa3d3a7",
+          "artworkSHA256": "670baaafdce7d1e60bdded03e68f9b6fecfec350371235b4f45e0402a6142d77",
+          "geometrySHA256": "24636312eada2a94a7c926beaad0c423c7fd246b36be57b5ee02dbe8953ee58a",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "2af5d03c34c81d4d4f19cc642d2260e129c040b6cdea3ddb377811d09fa3d3a7",
+        "artworkSHA256": "670baaafdce7d1e60bdded03e68f9b6fecfec350371235b4f45e0402a6142d77",
+        "geometrySHA256": "24636312eada2a94a7c926beaad0c423c7fd246b36be57b5ee02dbe8953ee58a",
+        "acceptedFindings": [
+          "2af5d03c34c81d4d4f19cc642d2260e129c040b6cdea3ddb377811d09fa3d3a7:0",
+          "2af5d03c34c81d4d4f19cc642d2260e129c040b6cdea3ddb377811d09fa3d3a7:1"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The mapped layout and continuous natural-looking greens are well represented, but a mapped fairway section lacks clearly visible mowing stripes at thumbnail scale. The illustration preserves the mapped property silhouette, tee-to-green layout, water extents, fairway footprints, and mapped grass causeways. The greens read as continuous natural putting surfaces, and the mapped fairways have visible alternating stripes. The wooded illustration style is consistent with the reference, with no identifiable added path or blocking vegetation issue.",
+        "review": {
+          "issues": [
+            {
+              "code": "style",
+              "hole": 3,
+              "detail": "The broad fairway patch between the upper-left green and the central bunker appears uniformly cut, without clearly visible alternating stripes. Add edge-to-edge bands across the patch, perpendicular to its local direction of play, while keeping them within its mapped outline.",
+              "region": {
+                "x": 0.32,
+                "y": 0.36,
+                "width": 0.09,
+                "height": 0.16
+              },
+              "consequence": "The overview may make this mapped fairway section read as common grass rather than fairway."
+            }
+          ],
+          "reason": "The mapped layout and continuous natural-looking greens are well represented, but a mapped fairway section lacks clearly visible mowing stripes at thumbnail scale. The illustration preserves the mapped property silhouette, tee-to-green layout, water extents, fairway footprints, and mapped grass causeways. The greens read as continuous natural putting surfaces, and the mapped fairways have visible alternating stripes. The wooded illustration style is consistent with the reference, with no identifiable added path or blocking vegetation issue.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "style",
+                    "hole": 3,
+                    "detail": "The broad fairway patch between the upper-left green and the central bunker appears uniformly cut, without clearly visible alternating stripes. Add edge-to-edge bands across the patch, perpendicular to its local direction of play, while keeping them within its mapped outline.",
+                    "region": {
+                      "x": 0.32,
+                      "y": 0.36,
+                      "width": 0.09,
+                      "height": 0.16
+                    },
+                    "consequence": "The overview may make this mapped fairway section read as common grass rather than fairway."
+                  }
+                ],
+                "reason": "The mapped layout and continuous natural-looking greens are well represented, but a mapped fairway section lacks clearly visible mowing stripes at thumbnail scale.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 4,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_026a3531e9f720bd016b1c9bc1bda887d2a548259222d06f8d"
+            },
+            {
+              "review": {
+                "issues": [],
+                "reason": "The illustration preserves the mapped property silhouette, tee-to-green layout, water extents, fairway footprints, and mapped grass causeways. The greens read as continuous natural putting surfaces, and the mapped fairways have visible alternating stripes. The wooded illustration style is consistent with the reference, with no identifiable added path or blocking vegetation issue.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 4,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 4
+                },
+                "approved": true,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0543d8d6f20f5aaa016b1c9bc1c4c487d2b9104198ab9911b6"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "8354a10aede6a94f9ff7f949370b33ed1d1a0306bb017aceb8aaf2300daf009f",
+          "artworkSHA256": "c34b2a879d39d006ee45f8a6fa9fe99ae689d1f6c656520530bcc3ff6708956c",
+          "geometrySHA256": "8099796a1089e2d26e8b6bb8e2304c986edd597ed87fdff0ca89599ac1bc549d",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "8354a10aede6a94f9ff7f949370b33ed1d1a0306bb017aceb8aaf2300daf009f",
+        "artworkSHA256": "c34b2a879d39d006ee45f8a6fa9fe99ae689d1f6c656520530bcc3ff6708956c",
+        "geometrySHA256": "8099796a1089e2d26e8b6bb8e2304c986edd597ed87fdff0ca89599ac1bc549d",
+        "acceptedFindings": [
+          "8354a10aede6a94f9ff7f949370b33ed1d1a0306bb017aceb8aaf2300daf009f:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "70f33851f472b1f8a4a99397c82f97693099f2da6fe111cd4650cd10077c8f64",
+  "artworkSHA256": "670baaafdce7d1e60bdded03e68f9b6fecfec350371235b4f45e0402a6142d77",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "invented-connection",
+        "hole": 2,
+        "detail": "A second plank bridge connects the island to the southeast bank; the diagram maps only the single bridge on the island's north side.",
+        "region": {
+          "x": 0.63,
+          "y": 0.63,
+          "width": 0.06,
+          "height": 0.05
+        },
+        "consequence": "The overview would imply an extra water crossing that is not part of the approved geometry."
+      },
+      {
+        "code": "invented-connection",
+        "hole": 2,
+        "detail": "A second plank bridge runs diagonally southeast from the island green to the shore. The diagram maps only the short bridge from the island toward the north shore.",
+        "region": {
+          "x": 0.62,
+          "y": 0.61,
+          "width": 0.05,
+          "height": 0.08
+        },
+        "consequence": "Viewers may read this as an additional mapped crossing and overestimate the island\u2019s connections."
+      }
+    ],
+    "reason": "The illustration is clear and the fairway sections are visibly striped, but it adds a second plank crossing at hole 2's island where the diagram maps only one bridge. The overview is otherwise clear and preserves the mapped fairways, greens, and property silhouette, but it shows an extra bridge at hole 2.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "invented-connection",
+              "hole": 2,
+              "detail": "A second plank bridge connects the island to the southeast bank; the diagram maps only the single bridge on the island's north side.",
+              "region": {
+                "x": 0.63,
+                "y": 0.63,
+                "width": 0.06,
+                "height": 0.05
+              },
+              "consequence": "The overview would imply an extra water crossing that is not part of the approved geometry."
+            }
+          ],
+          "reason": "The illustration is clear and the fairway sections are visibly striped, but it adds a second plank crossing at hole 2's island where the diagram maps only one bridge.",
+          "scores": {
+            "naturalGreens": 4,
+            "visualClarity": 4,
+            "geometryFidelity": 3,
+            "styleConsistency": 4
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0a176059e21080c7016b1c9bc6af1c87d2b090bd7308133c54"
+      },
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "invented-connection",
+              "hole": 2,
+              "detail": "A second plank bridge runs diagonally southeast from the island green to the shore. The diagram maps only the short bridge from the island toward the north shore.",
+              "region": {
+                "x": 0.62,
+                "y": 0.61,
+                "width": 0.05,
+                "height": 0.08
+              },
+              "consequence": "Viewers may read this as an additional mapped crossing and overestimate the island\u2019s connections."
+            }
+          ],
+          "reason": "The overview is otherwise clear and preserves the mapped fairways, greens, and property silhouette, but it shows an extra bridge at hole 2.",
+          "scores": {
+            "naturalGreens": 4,
+            "visualClarity": 4,
+            "geometryFidelity": 3,
+            "styleConsistency": 4
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_06544eef9084fb2d016b1c9bc6c38887d2a90b89ce1e90d494"
+      }
+    ],
+    "approved": false,
+    "artworkSHA256": "670baaafdce7d1e60bdded03e68f9b6fecfec350371235b4f45e0402a6142d77",
+    "geometrySHA256": "24636312eada2a94a7c926beaad0c423c7fd246b36be57b5ee02dbe8953ee58a",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "2af5d03c34c81d4d4f19cc642d2260e129c040b6cdea3ddb377811d09fa3d3a7"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": true,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 10.839232234856253,
+        "addedFairwayPercent": 0.061770652615944804,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                234.47384960805556,
+                367.07856552750667
+              ],
+              [
+                234.632,
+                366.3429147011655
+              ],
+              [
+                234.56596734122587,
+                365.5951363451804
+              ],
+              [
+                234.632,
+                365.5864429807304
+              ],
+              [
+                234.82778928833008,
+                365.61221912953994
+              ],
+              [
+                234.8439670881783,
+                365.61892019364643
+              ],
+              [
+                240.40870150703955,
+                366.61389485086715
+              ],
+              [
+                240.12607753823525,
+                367.6686618618816
+              ],
+              [
+                240.03944100452554,
+                368.0716595201946
+              ],
+              [
+                234.51698850063002,
+                367.08424487045727
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                266.5321060845806,
+                372.80854871791576
+              ],
+              [
+                266.76552996030534,
+                371.3264964562246
+              ],
+              [
+                271.31202506187617,
+                372.1394098973241
+              ],
+              [
+                271.39280285083635,
+                372.15004449499025
+              ],
+              [
+                271.45623895682036,
+                372.17632059043297
+              ],
+              [
+                271.19701356250624,
+                372.88074006661583
+              ],
+              [
+                271.15250235590423,
+                373.63135177553113
+              ],
+              [
+                271.00122427417614,
+                373.6114356382414
+              ],
+              [
+                270.98504647432793,
+                373.6047345741349
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "sections": 3,
+        "addedFairwayYards": 86.94793076273173,
+        "addedFairwayPercent": 0.6248279802813139,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                159.50932596411639,
+                294.0148981069733
+              ],
+              [
+                159.9603308524192,
+                293.4156120189708
+              ],
+              [
+                160.26586824066175,
+                292.73037559877366
+              ],
+              [
+                160.33856671263675,
+                292.7604882918295
+              ],
+              [
+                160.3895726507786,
+                292.79962652471295
+              ],
+              [
+                185.07036148680479,
+                308.3663003386245
+              ],
+              [
+                185.053,
+                308.40500000000003
+              ],
+              [
+                184.55489750627726,
+                309.81462075229433
+              ],
+              [
+                159.61427761523126,
+                294.0840662250437
+              ],
+              [
+                159.58209499220163,
+                294.0707357461121
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                189.12157050499584,
+                532.4327641837548
+              ],
+              [
+                189.1273044283744,
+                532.38921071167
+              ],
+              [
+                189.20287627285867,
+                532.2067641397825
+              ],
+              [
+                189.22237463815472,
+                532.1813533753998
+              ],
+              [
+                208.88577577980047,
+                494.1400157394325
+              ],
+              [
+                208.92600000000002,
+                494.17900000000003
+              ],
+              [
+                209.8674823397553,
+                495.5074688111301
+              ],
+              [
+                190.5387943350791,
+                532.9012615303798
+              ],
+              [
+                190.51312372714133,
+                532.9632358602175
+              ],
+              [
+                190.503680571257,
+                532.9755424205657
+              ],
+              [
+                189.858,
+                532.585
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                230.03665565208289,
+                453.2209622794909
+              ],
+              [
+                232.63520566492068,
+                448.1937384696207
+              ],
+              [
+                232.66087627285867,
+                448.13176413978243
+              ],
+              [
+                232.69183714679954,
+                448.09141514329735
+              ],
+              [
+                233.316,
+                448.51
+              ],
+              [
+                234.05388528638602,
+                448.6511779828693
+              ],
+              [
+                234.0466955716256,
+                448.7057892883301
+              ],
+              [
+                233.97112372714133,
+                448.88823586021755
+              ],
+              [
+                233.95162536184512,
+                448.91364662460046
+              ],
+              [
+                231.4018927807097,
+                453.8464269356815
+              ],
+              [
+                230.39134479034152,
+                453.5756514177495
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                238.00529901023455,
+                343.526872453917
+              ],
+              [
+                238.80550956948625,
+                342.2581474794398
+              ],
+              [
+                243.53032159757902,
+                345.23818220045354
+              ],
+              [
+                243.56250422060864,
+                345.25151267938514
+              ],
+              [
+                243.5860653338582,
+                345.2695917574483
+              ],
+              [
+                242.78247138692396,
+                346.5436810556045
+              ],
+              [
+                242.75502656203167,
+                346.5226219007843
+              ]
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 166,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 579,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 496,
+      "type": "straight"
+    }
+  ]
+}
