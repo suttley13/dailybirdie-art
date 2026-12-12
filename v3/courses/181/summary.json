@@ -1,0 +1,209 @@
+{
+  "course": 181,
+  "date": "2026-12-14",
+  "name": "Tideclock",
+  "studioJob": "9baeca16-0a28-44da-9f0b-062e07736974",
+  "draftFingerprint": "863a05468d9ae9c92041d7f55438c1b328df5cd1f08ac425327046ba9e54046a",
+  "approval": {
+    "approvedAt": "2026-12-12T02:56:24.582Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 181,
+        "artworkSHA256": "fae2c35e56add0fb0020c57deed9c8d8f81b772c17f6df464bc30de2e5d79279",
+        "schemaVersion": 1,
+        "geometrySHA256": "7ceefdf01cb810fa0fb5531695c68139fe8b4f1aa4090c5bc7fd272635871fec",
+        "artRulesVersion": "geometry-preview"
+      },
+      "pairMatchupID": null
+    },
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The illustration preserves the mapped property shape, tee-to-green layout, fairway footprints, hazards, and timber bridge. Fairways have clearly visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the overview is clear and consistent with the supplied style. The fairways, greens, mapped water and timber bridge are clearly represented, with natural continuous putting surfaces and visible diagonal fairway stripes. The three mapped green target markers are not visibly preserved as flags.",
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 0,
+              "detail": "Add a visible flag at each mapped green target for holes 1, 2 and 3; none is clearly visible on the putting surfaces.",
+              "region": null,
+              "consequence": "The overview omits the mapped target markers, making the exact green locations less explicit."
+            }
+          ],
+          "reason": "The illustration preserves the mapped property shape, tee-to-green layout, fairway footprints, hazards, and timber bridge. Fairways have clearly visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the overview is clear and consistent with the supplied style. The fairways, greens, mapped water and timber bridge are clearly represented, with natural continuous putting surfaces and visible diagonal fairway stripes. The three mapped green target markers are not visibly preserved as flags.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [],
+                "reason": "The illustration preserves the mapped property shape, tee-to-green layout, fairway footprints, hazards, and timber bridge. Fairways have clearly visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the overview is clear and consistent with the supplied style.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 4,
+                  "styleConsistency": 5
+                },
+                "approved": true,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_00b0f26869e4cec5016b1cb7576fa887d2a014d48c4780e90b"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 0,
+                    "detail": "Add a visible flag at each mapped green target for holes 1, 2 and 3; none is clearly visible on the putting surfaces.",
+                    "region": null,
+                    "consequence": "The overview omits the mapped target markers, making the exact green locations less explicit."
+                  }
+                ],
+                "reason": "The fairways, greens, mapped water and timber bridge are clearly represented, with natural continuous putting surfaces and visible diagonal fairway stripes. The three mapped green target markers are not visibly preserved as flags.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 5
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0e04b12f43c2aa57016b1cb75757d887d28acb99968d7f6378"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "ef1b8ae7e14abd1ba0b5fa6efa8ff32c0688890879001f15ff92560234a24fbd",
+          "artworkSHA256": "d234ac4411e5dd9c57c6f30ccd8337c9a6c3ba9364d80adbf7de5b6041f7d745",
+          "geometrySHA256": "9fc5271059259c497ae877114b492c7dfbce9ca15039770ce0e1412c4773fee0",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "ef1b8ae7e14abd1ba0b5fa6efa8ff32c0688890879001f15ff92560234a24fbd",
+        "artworkSHA256": "d234ac4411e5dd9c57c6f30ccd8337c9a6c3ba9364d80adbf7de5b6041f7d745",
+        "geometrySHA256": "9fc5271059259c497ae877114b492c7dfbce9ca15039770ce0e1412c4773fee0",
+        "acceptedFindings": [
+          "ef1b8ae7e14abd1ba0b5fa6efa8ff32c0688890879001f15ff92560234a24fbd:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "0eff9da3a38bfef2e564ed6260340387d5590d6111593d66067ce634c1937812",
+  "artworkSHA256": "d234ac4411e5dd9c57c6f30ccd8337c9a6c3ba9364d80adbf7de5b6041f7d745",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 0,
+        "detail": "Add a visible flag at each mapped green target for holes 1, 2 and 3; none is clearly visible on the putting surfaces.",
+        "region": null,
+        "consequence": "The overview omits the mapped target markers, making the exact green locations less explicit."
+      }
+    ],
+    "reason": "The illustration preserves the mapped property shape, tee-to-green layout, fairway footprints, hazards, and timber bridge. Fairways have clearly visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the overview is clear and consistent with the supplied style. The fairways, greens, mapped water and timber bridge are clearly represented, with natural continuous putting surfaces and visible diagonal fairway stripes. The three mapped green target markers are not visibly preserved as flags.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property shape, tee-to-green layout, fairway footprints, hazards, and timber bridge. Fairways have clearly visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the overview is clear and consistent with the supplied style.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 4,
+            "styleConsistency": 5
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_00b0f26869e4cec5016b1cb7576fa887d2a014d48c4780e90b"
+      },
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 0,
+              "detail": "Add a visible flag at each mapped green target for holes 1, 2 and 3; none is clearly visible on the putting surfaces.",
+              "region": null,
+              "consequence": "The overview omits the mapped target markers, making the exact green locations less explicit."
+            }
+          ],
+          "reason": "The fairways, greens, mapped water and timber bridge are clearly represented, with natural continuous putting surfaces and visible diagonal fairway stripes. The three mapped green target markers are not visibly preserved as flags.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 3,
+            "styleConsistency": 5
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0e04b12f43c2aa57016b1cb75757d887d28acb99968d7f6378"
+      }
+    ],
+    "approved": false,
+    "artworkSHA256": "d234ac4411e5dd9c57c6f30ccd8337c9a6c3ba9364d80adbf7de5b6041f7d745",
+    "geometrySHA256": "9fc5271059259c497ae877114b492c7dfbce9ca15039770ce0e1412c4773fee0",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "ef1b8ae7e14abd1ba0b5fa6efa8ff32c0688890879001f15ff92560234a24fbd"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": true,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 234,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 434,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 312,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 181,
+      "artworkSHA256": "fae2c35e56add0fb0020c57deed9c8d8f81b772c17f6df464bc30de2e5d79279",
+      "schemaVersion": 1,
+      "geometrySHA256": "7ceefdf01cb810fa0fb5531695c68139fe8b4f1aa4090c5bc7fd272635871fec",
+      "artRulesVersion": "geometry-preview"
+    },
+    "pairMatchupID": null
+  }
+}
