@@ -1,0 +1,470 @@
+{
+  "course": 180,
+  "date": "2026-12-13",
+  "name": "Needle Drop Remix",
+  "studioJob": "9e188925-44b3-463a-b619-da9709af7da6",
+  "draftFingerprint": "d7ea0171949c709b7da9b68103e0d1e5f2143c877f95e48f6b5e4c08a11f32cc",
+  "approval": {
+    "approvedAt": "2026-12-12T01:15:49.594Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 180,
+        "artworkSHA256": "75ec3689cb11a78d4e3419ecac4046991c6f6ab4cc4898cce5d37c894c5e69c8",
+        "schemaVersion": 1,
+        "geometrySHA256": "76a6864422adf2b4657e06799a2c64a718ea274363594832d8d122660e75191b",
+        "artRulesVersion": "geometry-preview"
+      },
+      "pairMatchupID": null
+    },
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The course layout and natural green surfaces are otherwise clear, but an unmapped path is drawn beside hole 3's green. The illustration preserves the mapped property silhouette, hole features, water, and fairway footprints. Greens read as single natural putting surfaces, and the fairway sections have visible diagonal mowing stripes. The woodland treatment and overall rendering are consistent with the supplied style.",
+        "review": {
+          "issues": [
+            {
+              "code": "style",
+              "hole": 3,
+              "detail": "A pale path runs from beside the green toward the lower-right property edge; no cart or walking path is mapped.",
+              "region": {
+                "x": 0.86,
+                "y": 0.41,
+                "width": 0.12,
+                "height": 0.29
+              },
+              "consequence": "Viewers may read it as a mapped route through the course."
+            }
+          ],
+          "reason": "The course layout and natural green surfaces are otherwise clear, but an unmapped path is drawn beside hole 3's green. The illustration preserves the mapped property silhouette, hole features, water, and fairway footprints. Greens read as single natural putting surfaces, and the fairway sections have visible diagonal mowing stripes. The woodland treatment and overall rendering are consistent with the supplied style.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "style",
+                    "hole": 3,
+                    "detail": "A pale path runs from beside the green toward the lower-right property edge; no cart or walking path is mapped.",
+                    "region": {
+                      "x": 0.86,
+                      "y": 0.41,
+                      "width": 0.12,
+                      "height": 0.29
+                    },
+                    "consequence": "Viewers may read it as a mapped route through the course."
+                  }
+                ],
+                "reason": "The course layout and natural green surfaces are otherwise clear, but an unmapped path is drawn beside hole 3's green.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 5,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_032d2c9f0c058ee6016b1c9f1157f887d2a641292e98537373"
+            },
+            {
+              "review": {
+                "issues": [],
+                "reason": "The illustration preserves the mapped property silhouette, hole features, water, and fairway footprints. Greens read as single natural putting surfaces, and the fairway sections have visible diagonal mowing stripes. The woodland treatment and overall rendering are consistent with the supplied style.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 5,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 4
+                },
+                "approved": true,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_04f0a1d736687a55016b1c9f11587087d289a807b70eb96d77"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "5fac118d35c0fddf028524c8e7e636d248dca2e856c3f9653091b8cf3fa7f525",
+          "artworkSHA256": "6cea71e5aa9ff711917604c7f40bca8f4d0863173b1807fac072c435edc688a7",
+          "geometrySHA256": "ba0c4f28d5dc86b0400b106dc2cd293cec5fee3c829175a97c6237f03b6cd890",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "5fac118d35c0fddf028524c8e7e636d248dca2e856c3f9653091b8cf3fa7f525",
+        "artworkSHA256": "6cea71e5aa9ff711917604c7f40bca8f4d0863173b1807fac072c435edc688a7",
+        "geometrySHA256": "ba0c4f28d5dc86b0400b106dc2cd293cec5fee3c829175a97c6237f03b6cd890",
+        "acceptedFindings": [
+          "5fac118d35c0fddf028524c8e7e636d248dca2e856c3f9653091b8cf3fa7f525:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The illustration is clear and its greens read as natural putting surfaces, but Hole 1\u2019s fairway layout does not match the mapped footprint and its mowing bands are not clearly correct at thumbnail scale. The illustration has a clear, natural-looking overall treatment, but Hole 1\u2019s lower fairway does not preserve the mapped footprint, an unmapped path is drawn beside Hole 3\u2019s green, and Hole 2\u2019s small fairway patch lacks clearly visible mowing stripes.",
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The mapped Hole 1 fairway runs from the lower-central area northwest toward G1. The illustration instead shows a long, nearly horizontal fairway extending from near T1 across the lower-right, with no matching continuous route to G1.",
+              "region": {
+                "x": 0.23,
+                "y": 0.48,
+                "width": 0.7,
+                "height": 0.27
+              },
+              "consequence": "The overview gives a misleading impression of Hole 1\u2019s fairway footprint and T1-to-G1 direction."
+            },
+            {
+              "code": "style",
+              "hole": 1,
+              "detail": "The broad lower fairway\u2019s alternating bands read mainly as lengthwise stripes rather than edge-to-edge bands perpendicular to play; the short detached fairway section near G1 also lacks clearly visible alternating stripes.",
+              "region": {
+                "x": 0.17,
+                "y": 0.37,
+                "width": 0.76,
+                "height": 0.35
+              },
+              "consequence": "At thumbnail scale, these areas do not read as properly striped fairway, reducing the visual distinction between fairway and surrounding turf."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The lower fairway is rendered as a long, nearly horizontal strip extending toward the right edge. The diagram maps this fairway as a shorter diagonal corridor across the lower-left and center, on the T1-to-G1 line.",
+              "region": {
+                "x": 0.24,
+                "y": 0.57,
+                "width": 0.7,
+                "height": 0.2
+              },
+              "consequence": "The overview gives a misleading impression of Hole 1\u2019s fairway footprint and direction."
+            },
+            {
+              "code": "style",
+              "hole": 3,
+              "detail": "A narrow tan path runs from the right-side green toward the property edge; no cart or walking path is mapped.",
+              "region": {
+                "x": 0.81,
+                "y": 0.39,
+                "width": 0.17,
+                "height": 0.3
+              },
+              "consequence": "The overview depicts an unmapped route beside the green."
+            },
+            {
+              "code": "style",
+              "hole": 2,
+              "detail": "The small fairway patch between T2 and G2 does not show clearly distinguishable alternating mowing stripes at thumbnail scale.",
+              "region": {
+                "x": 0.27,
+                "y": 0.21,
+                "width": 0.13,
+                "height": 0.14
+              },
+              "consequence": "This mapped fairway section reads as mostly uniform turf rather than striped fairway."
+            }
+          ],
+          "reason": "The illustration is clear and its greens read as natural putting surfaces, but Hole 1\u2019s fairway layout does not match the mapped footprint and its mowing bands are not clearly correct at thumbnail scale. The illustration has a clear, natural-looking overall treatment, but Hole 1\u2019s lower fairway does not preserve the mapped footprint, an unmapped path is drawn beside Hole 3\u2019s green, and Hole 2\u2019s small fairway patch lacks clearly visible mowing stripes.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 1,
+                    "detail": "The mapped Hole 1 fairway runs from the lower-central area northwest toward G1. The illustration instead shows a long, nearly horizontal fairway extending from near T1 across the lower-right, with no matching continuous route to G1.",
+                    "region": {
+                      "x": 0.23,
+                      "y": 0.48,
+                      "width": 0.7,
+                      "height": 0.27
+                    },
+                    "consequence": "The overview gives a misleading impression of Hole 1\u2019s fairway footprint and T1-to-G1 direction."
+                  },
+                  {
+                    "code": "style",
+                    "hole": 1,
+                    "detail": "The broad lower fairway\u2019s alternating bands read mainly as lengthwise stripes rather than edge-to-edge bands perpendicular to play; the short detached fairway section near G1 also lacks clearly visible alternating stripes.",
+                    "region": {
+                      "x": 0.17,
+                      "y": 0.37,
+                      "width": 0.76,
+                      "height": 0.35
+                    },
+                    "consequence": "At thumbnail scale, these areas do not read as properly striped fairway, reducing the visual distinction between fairway and surrounding turf."
+                  }
+                ],
+                "reason": "The illustration is clear and its greens read as natural putting surfaces, but Hole 1\u2019s fairway layout does not match the mapped footprint and its mowing bands are not clearly correct at thumbnail scale.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 4,
+                  "geometryFidelity": 2,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_044e27f092d5d450016b1c9f0e180c87d2972052636f16a359"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 1,
+                    "detail": "The lower fairway is rendered as a long, nearly horizontal strip extending toward the right edge. The diagram maps this fairway as a shorter diagonal corridor across the lower-left and center, on the T1-to-G1 line.",
+                    "region": {
+                      "x": 0.24,
+                      "y": 0.57,
+                      "width": 0.7,
+                      "height": 0.2
+                    },
+                    "consequence": "The overview gives a misleading impression of Hole 1\u2019s fairway footprint and direction."
+                  },
+                  {
+                    "code": "style",
+                    "hole": 3,
+                    "detail": "A narrow tan path runs from the right-side green toward the property edge; no cart or walking path is mapped.",
+                    "region": {
+                      "x": 0.81,
+                      "y": 0.39,
+                      "width": 0.17,
+                      "height": 0.3
+                    },
+                    "consequence": "The overview depicts an unmapped route beside the green."
+                  },
+                  {
+                    "code": "style",
+                    "hole": 2,
+                    "detail": "The small fairway patch between T2 and G2 does not show clearly distinguishable alternating mowing stripes at thumbnail scale.",
+                    "region": {
+                      "x": 0.27,
+                      "y": 0.21,
+                      "width": 0.13,
+                      "height": 0.14
+                    },
+                    "consequence": "This mapped fairway section reads as mostly uniform turf rather than striped fairway."
+                  }
+                ],
+                "reason": "The illustration has a clear, natural-looking overall treatment, but Hole 1\u2019s lower fairway does not preserve the mapped footprint, an unmapped path is drawn beside Hole 3\u2019s green, and Hole 2\u2019s small fairway patch lacks clearly visible mowing stripes.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 4,
+                  "geometryFidelity": 2,
+                  "styleConsistency": 2
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0f444cd290edc974016b1c9f0e330487d2b10b6d1d31c1af70"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40",
+          "artworkSHA256": "0998191734603851ff0afe42d63772db4b3f41fee4cebf296a9186ca2cd0cf26",
+          "geometrySHA256": "8df63e33a01ac843d9ad3a67d525eaaad6d7d00289d4f216f835f64e4993ebb2",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40",
+        "artworkSHA256": "0998191734603851ff0afe42d63772db4b3f41fee4cebf296a9186ca2cd0cf26",
+        "geometrySHA256": "8df63e33a01ac843d9ad3a67d525eaaad6d7d00289d4f216f835f64e4993ebb2",
+        "acceptedFindings": [
+          "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40:0",
+          "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40:1",
+          "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40:2",
+          "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40:3",
+          "b985f79deece3b9a8493c513f2f887e00f55e3a6279f0e40847eadf758f76e40:4"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "e96e0b416730e4306211d3223c4ec0f2902e3e4c12aa37748ccc7f750ff69bce",
+  "artworkSHA256": "6cea71e5aa9ff711917604c7f40bca8f4d0863173b1807fac072c435edc688a7",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "A pale path runs from beside the green toward the lower-right property edge; no cart or walking path is mapped.",
+        "region": {
+          "x": 0.86,
+          "y": 0.41,
+          "width": 0.12,
+          "height": 0.29
+        },
+        "consequence": "Viewers may read it as a mapped route through the course."
+      }
+    ],
+    "reason": "The course layout and natural green surfaces are otherwise clear, but an unmapped path is drawn beside hole 3's green. The illustration preserves the mapped property silhouette, hole features, water, and fairway footprints. Greens read as single natural putting surfaces, and the fairway sections have visible diagonal mowing stripes. The woodland treatment and overall rendering are consistent with the supplied style.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "style",
+              "hole": 3,
+              "detail": "A pale path runs from beside the green toward the lower-right property edge; no cart or walking path is mapped.",
+              "region": {
+                "x": 0.86,
+                "y": 0.41,
+                "width": 0.12,
+                "height": 0.29
+              },
+              "consequence": "Viewers may read it as a mapped route through the course."
+            }
+          ],
+          "reason": "The course layout and natural green surfaces are otherwise clear, but an unmapped path is drawn beside hole 3's green.",
+          "scores": {
+            "naturalGreens": 4,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 3
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_032d2c9f0c058ee6016b1c9f1157f887d2a641292e98537373"
+      },
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property silhouette, hole features, water, and fairway footprints. Greens read as single natural putting surfaces, and the fairway sections have visible diagonal mowing stripes. The woodland treatment and overall rendering are consistent with the supplied style.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 4
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_04f0a1d736687a55016b1c9f11587087d289a807b70eb96d77"
+      }
+    ],
+    "approved": false,
+    "artworkSHA256": "6cea71e5aa9ff711917604c7f40bca8f4d0863173b1807fac072c435edc688a7",
+    "geometrySHA256": "ba0c4f28d5dc86b0400b106dc2cd293cec5fee3c829175a97c6237f03b6cd890",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "5fac118d35c0fddf028524c8e7e636d248dca2e856c3f9653091b8cf3fa7f525"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 2,
+        "addedFairwayYards": 38.37157903986079,
+        "addedFairwayPercent": 0.24483389729897534,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                133.3779732460984,
+                441.2919880324196
+              ],
+              [
+                133.44324683036763,
+                441.2069218412237
+              ],
+              [
+                133.48766737813273,
+                441.1728367561027
+              ],
+              [
+                159.85050484648943,
+                415.6928083024969
+              ],
+              [
+                159.8767823503404,
+                415.6585627927434
+              ],
+              [
+                159.89088264995112,
+                415.6477432523135
+              ],
+              [
+                160.41168863363592,
+                416.1934690760389
+              ],
+              [
+                161.04092663611155,
+                416.6054398694352
+              ],
+              [
+                160.94659491693145,
+                416.72837535933445
+              ],
+              [
+                160.90217436916635,
+                416.7624604444554
+              ],
+              [
+                134.53933690080964,
+                442.2424888980612
+              ],
+              [
+                134.51305939695868,
+                442.27673440781473
+              ],
+              [
+                134.49963099789372,
+                442.2870383808226
+              ],
+              [
+                133.97815311366315,
+                441.7418281245192
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 5,
+      "lengthYards": 618,
+      "type": "straight"
+    },
+    {
+      "par": 3,
+      "lengthYards": 199,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 459,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 180,
+      "artworkSHA256": "75ec3689cb11a78d4e3419ecac4046991c6f6ab4cc4898cce5d37c894c5e69c8",
+      "schemaVersion": 1,
+      "geometrySHA256": "76a6864422adf2b4657e06799a2c64a718ea274363594832d8d122660e75191b",
+      "artRulesVersion": "geometry-preview"
+    },
+    "pairMatchupID": null
+  }
+}
