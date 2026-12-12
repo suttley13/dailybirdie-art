@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1797039666,
-  "currentCourse": 179,
+  "checkedAt": 1797071556,
+  "currentCourse": 180,
   "minimumFutureCourses": 3,
-  "readyFutureCourses": 1,
+  "readyFutureCourses": 2,
   "unavailableCourse": null,
   "status": "warning",
   "courses": [
@@ -23,8 +23,7 @@
     },
     {
       "course": 181,
-      "status": "missing",
-      "error": "No published manifest"
+      "status": "ready"
     },
     {
       "course": 182,
@@ -32,6 +31,11 @@
     },
     {
       "course": 183,
+      "status": "missing",
+      "error": "No published manifest"
+    },
+    {
+      "course": 184,
       "status": "missing",
       "error": "No published manifest"
     }
