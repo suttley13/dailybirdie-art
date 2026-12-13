@@ -1,0 +1,13 @@
+{
+  "reviewKind": "artwork-only-v1",
+  "candidate": 0,
+  "approved": true,
+  "scores": {
+    "geometryFidelity": 4,
+    "naturalGreens": 4,
+    "visualClarity": 4,
+    "styleConsistency": 4
+  },
+  "reason": "The illustration preserves the approved property silhouette, mapped water and island green, fairway layout, bunkers, and visible tee locations. The fairways have clear transverse stripes, including the curved corridor. Greens read as continuous putting surfaces with narrow edge transitions, and the wooded treatment is consistent with the reference. No actionable artwork issue is evident.",
+  "issues": []
+}

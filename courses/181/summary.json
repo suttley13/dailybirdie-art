@@ -1,7 +1,7 @@
 {
   "course": 181,
   "geometrySHA256": "7ceefdf01cb810fa0fb5531695c68139fe8b4f1aa4090c5bc7fd272635871fec",
-  "artworkSHA256": "fae2c35e56add0fb0020c57deed9c8d8f81b772c17f6df464bc30de2e5d79279",
+  "artworkSHA256": "4ad31ed4f9582169de47d8df90399e2b82f410aa920b780cf09af48fefa33b7c",
   "holes": [
     {
       "bunkerCount": 5,
@@ -118,6 +118,19 @@
     "regulationHoles": 3,
     "underRegulationHoles": 0
   },
-  "artworkStatus": "geometry-preview",
-  "artworkReview": null
+  "artworkStatus": "approved",
+  "artworkReview": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 0,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration preserves the approved property silhouette, mapped water and island green, fairway layout, bunkers, and visible tee locations. The fairways have clear transverse stripes, including the curved corridor. Greens read as continuous putting surfaces with narrow edge transitions, and the wooded treatment is consistent with the reference. No actionable artwork issue is evident.",
+    "issues": []
+  },
+  "artRulesVersion": "fairway-stripes-v4"
 }

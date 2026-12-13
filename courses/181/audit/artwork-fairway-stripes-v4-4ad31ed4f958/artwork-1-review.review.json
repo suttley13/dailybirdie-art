@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0a6281858f5e0068016b1e247d0d2487d19e945484a8518c83",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8176,
+    "input_tokens_details": {
+      "cache_write_tokens": 6865,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6865
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3668,
+    "output_tokens_details": {
+      "reasoning_tokens": 3554
+    },
+    "total_tokens": 11844
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 0,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration preserves the mapped course layout and hazards, shows the three greens and tees, and uses visible alternating stripes on the mapped fairways. The greens read as continuous putting surfaces, and the wooded, textured rendering is consistent with the reference. No actionable artwork issue is apparent.",
+    "issues": []
+  }
+}

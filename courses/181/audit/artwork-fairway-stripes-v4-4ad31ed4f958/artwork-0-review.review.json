@@ -1,0 +1,53 @@
+{
+  "responseID": "resp_0c5e30e470c9b88c016b1e244def0887d19f2a83388161f518",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8181,
+    "input_tokens_details": {
+      "cache_write_tokens": 8178,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8178
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3595,
+    "output_tokens_details": {
+      "reasoning_tokens": 3327
+    },
+    "total_tokens": 11776
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 0,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 3,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The mapped fairways are clearly striped and the greens read as continuous putting surfaces, but the illustration omits all mapped tees and adds several unshown turf patches.",
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 0,
+        "detail": "None of the three mapped tee locations is visibly marked: T1 near the lower-middle fairway, T2 on the left side, and T3 on the upper-right side.",
+        "consequence": "Viewers cannot identify the approved starting locations or readily follow the numbered tee-to-green routing.",
+        "region": null
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 0,
+        "detail": "Three isolated bright-green turf patches appear outside the mapped fairways: one left of center, one in the upper-right rough, and one near the lower middle-right. None is present in the diagram.",
+        "consequence": "These patches can be mistaken for additional fairway or green features, making the overview misrepresent the mapped course.",
+        "region": {
+          "x": 0.22,
+          "y": 0.3,
+          "width": 0.56,
+          "height": 0.34
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0c5ab6b8329639cf016b1e249afa3487d19fb021d16c6e3ccf",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8176,
+    "input_tokens_details": {
+      "cache_write_tokens": 6865,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6865
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 4414,
+    "output_tokens_details": {
+      "reasoning_tokens": 4288
+    },
+    "total_tokens": 12590
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 0,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration preserves the approved property silhouette, mapped water and island green, fairway layout, bunkers, and visible tee locations. The fairways have clear transverse stripes, including the curved corridor. Greens read as continuous putting surfaces with narrow edge transitions, and the wooded treatment is consistent with the reference. No actionable artwork issue is evident.",
+    "issues": []
+  }
+}
