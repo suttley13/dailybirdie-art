@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1797206669,
+  "checkedAt": 1797238822,
   "currentCourse": 181,
   "minimumFutureCourses": 3,
   "readyFutureCourses": 1,
@@ -43,7 +43,7 @@
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
-      "failedStep": null,
+      "failedStep": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
       "startedAt": 1797204953
     },
     "lastCompleted": {
@@ -52,7 +52,7 @@
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
-      "failedStep": null,
+      "failedStep": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
       "startedAt": 1797204953
     }
   }
