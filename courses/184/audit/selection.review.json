@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_0b34edf4b15ab933016b20c6264c3887d1a2770272eda19c21",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 78787,
+    "input_tokens_details": {
+      "cache_write_tokens": 78784,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 78784
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2570,
+    "output_tokens_details": {
+      "reasoning_tokens": 2281
+    },
+    "total_tokens": 81357
+  },
+  "review": {
+    "candidate": 48,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 48 passes as supplied. Hole 1 is a dry 442-yard split-fairway par 4. Its two-route landing choice and just 1 of 9 safe tee-dispersion results make placement consequential, while all 9 remain playable. Hole 2 is a 221-yard, 3-wood par 3 with substantial left/front water; all 9 dispersion probes are safe, so the water adds a target challenge without making the carry an exact-shot trap. Hole 3 is a 443-yard double-dogleg par 4 with substantial right/front water, giving the finish a different route and hazard side; all 9 probes remain playable and safe. The two driver par 4s are similar in length, but their split-fairway and turning layouts create distinct positional tasks, and the long par 3 changes the tee-club demand. Recent rounds include many familiar par sequences and water targets, but this dry split-fairway opener followed by a wet long par 3 and a differently routed wet par 4 is sufficiently fresh. The demanding opener is balanced by recoverable misses and a playable target finish. No geometry edits are needed.",
+    "edits": []
+  }
+}

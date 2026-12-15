@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "course": 184,
+  "outcome": "published",
+  "error": null,
+  "startedAt": 1797309981,
+  "seconds": 94.3,
+  "reviewModel": "gpt-6-luna",
+  "reviewEffort": "medium",
+  "imageModel": "gpt-image-2.5-sunburst",
+  "candidatesRequested": 50,
+  "calls": [
+    {
+      "phase": "selection",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0b34edf4b15ab933016b20c6264c3887d1a2770272eda19c21",
+      "usage": {
+        "input_tokens": 78787,
+        "input_tokens_details": {
+          "cache_write_tokens": 78784,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 78784
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2570,
+        "output_tokens_details": {
+          "reasoning_tokens": 2281
+        },
+        "total_tokens": 81357
+      },
+      "seconds": 20.85,
+      "imageCount": 8,
+      "approved": true,
+      "reviewKind": "course-design",
+      "reason": "Candidate 48 passes as supplied. Hole 1 is a dry 442-yard split-fairway par 4. Its two-route landing choice and just 1 of 9 safe tee-dispersion results make placement consequential, while all 9 remain playable. Hole 2 is a 221-yard, 3-wood par 3 with substantial left/front water; all 9 dispersion probes are safe, so the water adds a target challenge without making the carry an exact-shot trap. Hole 3 is a 443-yard double-dogleg par 4 with substantial right/front water, giving the finish a different route and hazard side; all 9 probes remain playable and safe. The two driver par 4s are similar in length, but their split-fairway and turning layouts create distinct positional tasks, and the long par 3 changes the tee-club demand. Recent rounds include many familiar par sequences and water targets, but this dry split-fairway opener followed by a wet long par 3 and a differently routed wet par 4 is sufficiently fresh. The demanding opener is balanced by recoverable misses and a playable target finish. No geometry edits are needed.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "strategy": 4,
+        "withinRoundVariety": 4,
+        "acrossDaysVariety": 4,
+        "fairDifficulty": 4
+      }
+    },
+    {
+      "phase": "artwork-0",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 4409,
+        "input_tokens_details": {
+          "image_tokens": 2863,
+          "text_tokens": 1546
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 4752
+      },
+      "seconds": 19.53
+    },
+    {
+      "phase": "artwork-0-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0032c6f60eeee214016b20c64e9cb487d1810f74ddf1e65cb8",
+      "usage": {
+        "input_tokens": 8094,
+        "input_tokens_details": {
+          "cache_write_tokens": 8091,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8091
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2865,
+        "output_tokens_details": {
+          "reasoning_tokens": 2746
+        },
+        "total_tokens": 10959
+      },
+      "seconds": 24.03,
+      "imageCount": 3,
+      "approved": true,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The numbered greens, tees, fairway corridors and mapped water hazards read consistently with the diagram. All fairway sections have visible, appropriately oriented stripes; the greens read as continuous surfaces with narrow edge transitions. The wooded rendering is consistent with the reference, and no unmapped paths or crossings are visible.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 5
+      }
+    },
+    {
+      "phase": "artwork-0-final",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0cd025d4d3a7debe016b20c66709e487d1bda9f3a17e2b22e4",
+      "usage": {
+        "input_tokens": 8094,
+        "input_tokens_details": {
+          "cache_write_tokens": 6783,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6783
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2180,
+        "output_tokens_details": {
+          "reasoning_tokens": 2064
+        },
+        "total_tokens": 10274
+      },
+      "seconds": 20.37,
+      "imageCount": 3,
+      "approved": true,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The illustration preserves the numbered tee-to-green routing, mapped fairway and hazard footprints, property silhouette, and mapped tees. Greens read as continuous natural putting surfaces, the fairways have visible crosswise stripes, and the wooded rendering is consistent with the reference. No actionable artwork issues found.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 5
+      }
+    }
+  ],
+  "artworkStatus": "approved",
+  "artworkFailure": null
+}

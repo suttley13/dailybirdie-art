@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0cd025d4d3a7debe016b20c66709e487d1bda9f3a17e2b22e4",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8094,
+    "input_tokens_details": {
+      "cache_write_tokens": 6783,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 6783
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2180,
+    "output_tokens_details": {
+      "reasoning_tokens": 2064
+    },
+    "total_tokens": 10274
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 48,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the numbered tee-to-green routing, mapped fairway and hazard footprints, property silhouette, and mapped tees. Greens read as continuous natural putting surfaces, the fairways have visible crosswise stripes, and the wooded rendering is consistent with the reference. No actionable artwork issues found.",
+    "issues": []
+  }
+}

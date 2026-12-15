@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0032c6f60eeee214016b20c64e9cb487d1810f74ddf1e65cb8",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8094,
+    "input_tokens_details": {
+      "cache_write_tokens": 8091,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8091
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2865,
+    "output_tokens_details": {
+      "reasoning_tokens": 2746
+    },
+    "total_tokens": 10959
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 48,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The numbered greens, tees, fairway corridors and mapped water hazards read consistently with the diagram. All fairway sections have visible, appropriately oriented stripes; the greens read as continuous surfaces with narrow edge transitions. The wooded rendering is consistent with the reference, and no unmapped paths or crossings are visible.",
+    "issues": []
+  }
+}
