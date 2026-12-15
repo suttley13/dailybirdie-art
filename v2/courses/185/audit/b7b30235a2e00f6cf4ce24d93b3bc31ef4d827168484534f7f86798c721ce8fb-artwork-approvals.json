@@ -1,0 +1,36 @@
+{
+  "geometrySHA256": "9a88e39c14011b4e3d00ed27d43c791037c062b91fd33fabb1fbcf360d8bac49",
+  "artworkSHA256": "b7b30235a2e00f6cf4ce24d93b3bc31ef4d827168484534f7f86798c721ce8fb",
+  "humanApproved": true,
+  "reviews": [],
+  "humanArtworkAcceptance": {
+    "policy": "studio-human-artwork-v1",
+    "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+    "review": {
+      "issues": [
+        {
+          "code": "review",
+          "hole": 0,
+          "detail": "No automatic artwork check was run on this illustration.",
+          "region": null,
+          "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+        }
+      ],
+      "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+      "reviews": [],
+      "approved": false,
+      "decisionKey": "afa618ab31f88963fd56154dbedd68148aeac366201ed7181a40bf59f3fbb564",
+      "artworkSHA256": "b7b30235a2e00f6cf4ce24d93b3bc31ef4d827168484534f7f86798c721ce8fb",
+      "geometrySHA256": "60c98545cd0556f632d337afea3e8472707a56859ba8717a6062d300f3009190",
+      "geometryEncoding": "studio-stable-json-v1"
+    },
+    "decisionKey": "afa618ab31f88963fd56154dbedd68148aeac366201ed7181a40bf59f3fbb564",
+    "artworkSHA256": "b7b30235a2e00f6cf4ce24d93b3bc31ef4d827168484534f7f86798c721ce8fb",
+    "geometrySHA256": "9a88e39c14011b4e3d00ed27d43c791037c062b91fd33fabb1fbcf360d8bac49",
+    "acceptedFindings": [
+      "afa618ab31f88963fd56154dbedd68148aeac366201ed7181a40bf59f3fbb564:0"
+    ],
+    "sourceGeometrySHA256": "60c98545cd0556f632d337afea3e8472707a56859ba8717a6062d300f3009190",
+    "approvedAt": "2026-12-15T23:37:25.108Z"
+  }
+}
