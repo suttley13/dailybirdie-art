@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "course": 183,
+  "date": "2026-12-16",
+  "matchupID": "studio-pair-v1-183-75a4badf1c9b97489c845d669714700fb18178f52337b9b30c19e82a6c9bdb51",
+  "members": {
+    "legacy": {
+      "schemaVersion": 1,
+      "course": 183,
+      "geometrySHA256": "fde8ceeeeb9981897d3b069e862cf3ce27b826c3258be1551abb63732d9b1081",
+      "artworkSHA256": "97b684fb6adcf6e668bb1122c200db01d61633919ef43261dd235a4138b65f2c",
+      "artRulesVersion": "studio-compatible-artwork-1"
+    },
+    "custom": {
+      "schemaVersion": 3,
+      "course": 183,
+      "gameplayRules": "studio-v1",
+      "geometrySHA256": "d4881ed20974c2d2bb94df509b1b846b813091c936d7c47710f423624ebcae6a",
+      "artworkSHA256": "5c595fef8f1a572961c278b73e1733533a05ca19f7839fd6984d5382546bb4b1",
+      "artRulesVersion": "course-studio-artwork-1",
+      "minimumAppVersion": "1.8"
+    }
+  },
+  "correspondence": {
+    "policy": "studio-compatible-v1",
+    "validator": "studio-compatible-1",
+    "legacyGeometrySHA256": "fde8ceeeeb9981897d3b069e862cf3ce27b826c3258be1551abb63732d9b1081",
+    "customGeometrySHA256": "d4881ed20974c2d2bb94df509b1b846b813091c936d7c47710f423624ebcae6a"
+  },
+  "approval": {
+    "generated": {
+      "run": "7852713d-dd56-4d37-8ceb-4ee1c88ce9d7",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-6",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2026-12-15T03:57:25.919Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "decisionKey": "1a164c430b32aae29c07976d37bffecbd7bf028cc77452eb499ea41901d4f75b",
+        "artworkSHA256": "5c595fef8f1a572961c278b73e1733533a05ca19f7839fd6984d5382546bb4b1",
+        "geometrySHA256": "43fc9ebec8025e0cce936435a28541cf8bd82d07b212e247f3b0b09f01b2d8af",
+        "acceptedFindings": [
+          "1a164c430b32aae29c07976d37bffecbd7bf028cc77452eb499ea41901d4f75b:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "decisionKey": "ac61005e19b7b432c2512a2c745777014ac7d47c4d4f1dce4d27ef55b6525684",
+        "artworkSHA256": "97b684fb6adcf6e668bb1122c200db01d61633919ef43261dd235a4138b65f2c",
+        "geometrySHA256": "9d66de964cacbde607379be1c9dd07c60b5005fd6841e4c53b87db04b8302f0e",
+        "acceptedFindings": [
+          "ac61005e19b7b432c2512a2c745777014ac7d47c4d4f1dce4d27ef55b6525684:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  }
+}

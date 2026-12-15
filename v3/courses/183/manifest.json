@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 3,
+  "course": 183,
+  "gameplayRules": "studio-v1",
+  "geometrySHA256": "d4881ed20974c2d2bb94df509b1b846b813091c936d7c47710f423624ebcae6a",
+  "artworkSHA256": "5c595fef8f1a572961c278b73e1733533a05ca19f7839fd6984d5382546bb4b1",
+  "artRulesVersion": "course-studio-artwork-1",
+  "minimumAppVersion": "1.8"
+}
