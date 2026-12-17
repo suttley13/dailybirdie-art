@@ -1,0 +1,20 @@
+{
+  "course": 187,
+  "geometrySHA256": "ccf4d89e6a729ed33b19e24bafbc1fe0ee72a76568ecad866983d7b56bde0000",
+  "artworkSHA256": "92c197f5df78817e0c1d9874869828f02e5ac33b0041f15ef1ca35d6c4723bc0",
+  "environment": "wooded",
+  "artworkStatus": "approved",
+  "artRulesVersion": "fairway-stripes-v4",
+  "artworkApproval": "human-override",
+  "holes": [
+    {
+      "par": 5
+    },
+    {
+      "par": 4
+    },
+    {
+      "par": 3
+    }
+  ]
+}

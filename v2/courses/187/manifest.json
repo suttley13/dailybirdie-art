@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "course": 187,
+  "geometrySHA256": "43e89210efaea321a96a33d8f5b01fe9f1d825cbd5c4f910fdeb6349621cf237",
+  "artworkSHA256": "0178ced870dc12c47ffa3f4432975353e8f15fd4d7b0b660d13adf458946d6be",
+  "artRulesVersion": "palm-springs-stripes-v2",
+  "gameplayRules": "environments-v1",
+  "environment": "palmSprings",
+  "mowing": "diagonal"
+}
