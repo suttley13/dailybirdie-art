@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0f3c05bf0cb17317016b2965d9c84c87d19bb85f587f23c847",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8774,
+    "input_tokens_details": {
+      "cache_write_tokens": 8771,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8771
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 4396,
+    "output_tokens_details": {
+      "reasoning_tokens": 4276
+    },
+    "total_tokens": 13170
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 21,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The illustration preserves the numbered course layout, mapped water and bunker placement, and the three greens read as continuous natural putting surfaces. Fairway stripes are visible on the main corridors and the small detached fairway section. The wooded rendering is consistent with the reference and no paths or unmapped water crossings are shown.",
+    "issues": []
+  }
+}

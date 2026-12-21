@@ -1,0 +1,143 @@
+{
+  "course": 191,
+  "geometrySHA256": "e04135db71c70c2c974e91c4fa970b686d8125128f441e2452b463fb5f46e4be",
+  "artworkSHA256": "804f10ee847d5afff6d2d56cf8c496049d9de40b009e3d8ddb2ae83f9cf50ef0",
+  "holes": [
+    {
+      "bunkerCount": 6,
+      "fairwayArea": 27287.00545043668,
+      "greenArea": 3311.4734976138498,
+      "par": 5,
+      "route": [
+        [
+          120,
+          40
+        ],
+        [
+          237.25122005898723,
+          395.26698091109796
+        ],
+        [
+          256.49310539452995,
+          445.75106065019304
+        ]
+      ],
+      "simulatedShotsToGreen": 2,
+      "teeAdvancingOptions": 24,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 1,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 70,
+      "teeShotSamples": 216,
+      "type": "doglegRight",
+      "waterArea": 16594.47231401303,
+      "yards": 480
+    },
+    {
+      "bunkerCount": 8,
+      "fairwayArea": 27974.701926810772,
+      "greenArea": 3368.525696833829,
+      "par": 5,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          237.40919674966358,
+          392.1896293383709
+        ],
+        [
+          176.5983927777463,
+          651.2021164729518
+        ],
+        [
+          195.42439649645686,
+          693.9039093277074
+        ]
+      ],
+      "simulatedShotsToGreen": 3,
+      "teeAdvancingOptions": 16,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 6,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 49,
+      "teeShotSamples": 216,
+      "type": "threeShotPar5",
+      "waterArea": 0,
+      "yards": 551
+    },
+    {
+      "bunkerCount": 2,
+      "fairwayArea": 2305.9220523233234,
+      "greenArea": 2266.2737489914653,
+      "par": 3,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          198.54073907810238,
+          224.07192166777503
+        ]
+      ],
+      "simulatedShotsToGreen": 1,
+      "teeAdvancingOptions": 5,
+      "teeClub": "3wood",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 9,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 25,
+      "teeShotSamples": 216,
+      "type": "islandGreen",
+      "waterArea": 14037.24083031626,
+      "yards": 145
+    }
+  ],
+  "review": {
+    "candidate": 21,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 5,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 21 passes as supplied. Hole 1 is a 480-yard dogleg-right par 5 with substantial water left/front of the route. Only 1 of 9 tee-dispersion probes is safe, though all are playable, making the aggressive line consequential while leaving recoverable outcomes. Its two-shot simulation creates a scoring opportunity, not a reason to treat the hole as an automatic eagle. Hole 2 is a dry, staged 551-yard par 5 with a different route and fairway-bunker placement; its three-shot simulation and 6 of 9 safe probes provide a more measured long-game test. Hole 3 is a 145-yard island-green par 3 with substantial surrounding water, contrasting both par 5s with a short target shot; all 9 probes are safe, so the carry remains accessible. The par-5/par-5/par-3 sequence shifts from turning risk-reward to dry staged play to a water carry, giving the round strong internal variety. Island targets, doglegs, and water recur in recent rounds, but this combination and routing are distinct enough for freshness. The demanding first tee shot and staged second hole balance the forgiving finish; the round offers challenge without repeating easy scoring chances. No geometry edits are needed.",
+    "edits": []
+  },
+  "playingProfile": {
+    "routingFamilies": [
+      "long-game",
+      "turning",
+      "water-carry"
+    ],
+    "teeClubs": [
+      "3wood",
+      "driver"
+    ],
+    "greenSizes": [
+      "large",
+      "medium"
+    ],
+    "regulationHoles": 2,
+    "underRegulationHoles": 1
+  },
+  "artworkStatus": "approved",
+  "artworkReview": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 21,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 5,
+      "visualClarity": 5,
+      "styleConsistency": 5
+    },
+    "reason": "The illustration preserves the mapped property silhouette, water, fairways, greens, bunkers, and visible tee areas. Fairway stripes are visible, the greens read as continuous natural surfaces, and no unmapped paths or obstructing vegetation are apparent.",
+    "issues": []
+  }
+}

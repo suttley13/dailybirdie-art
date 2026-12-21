@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_03b8a7f6827cdfc5016b2965acce4887d1bca79ebf463bcb2c",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 72851,
+    "input_tokens_details": {
+      "cache_write_tokens": 72848,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 72848
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3107,
+    "output_tokens_details": {
+      "reasoning_tokens": 2800
+    },
+    "total_tokens": 75958
+  },
+  "review": {
+    "candidate": 21,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 5,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 21 passes as supplied. Hole 1 is a 480-yard dogleg-right par 5 with substantial water left/front of the route. Only 1 of 9 tee-dispersion probes is safe, though all are playable, making the aggressive line consequential while leaving recoverable outcomes. Its two-shot simulation creates a scoring opportunity, not a reason to treat the hole as an automatic eagle. Hole 2 is a dry, staged 551-yard par 5 with a different route and fairway-bunker placement; its three-shot simulation and 6 of 9 safe probes provide a more measured long-game test. Hole 3 is a 145-yard island-green par 3 with substantial surrounding water, contrasting both par 5s with a short target shot; all 9 probes are safe, so the carry remains accessible. The par-5/par-5/par-3 sequence shifts from turning risk-reward to dry staged play to a water carry, giving the round strong internal variety. Island targets, doglegs, and water recur in recent rounds, but this combination and routing are distinct enough for freshness. The demanding first tee shot and staged second hole balance the forgiving finish; the round offers challenge without repeating easy scoring chances. No geometry edits are needed.",
+    "edits": []
+  }
+}
