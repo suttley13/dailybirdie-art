@@ -1,0 +1,14 @@
+{
+  "failures": [
+    "The course layout, mapped hazards, tees, and continuous natural-looking greens are generally represented clearly. The small detached fairway patch is missing the required visible mowing stripes.",
+    "The course layout, mapped hazards, tees, greens, and overall silhouette closely match the authoritative diagram, and the greens read as single natural putting surfaces. However, the mapped short fairway patch for hole 2 is unstriped; all fairway sections must show distinct edge-to-edge mowing bands at thumbnail scale.",
+    "The course silhouette, mapped water and bunkers, green locations, and striped fairways are generally faithful and clear. However, the dense added tree planting crowds and obstructs the illustrated T1-to-G1 carry corridor.",
+    "The course layout, mapped hazards, tees, greens, and overall wooded illustration style are well represented. The detached fairway patch near the center-right lacks clearly visible alternating mowing stripes.",
+    "Repeated style without improvement (3 reviews)"
+  ],
+  "attempts": 4,
+  "maxAttempts": 5,
+  "repeatedIssueLimit": 3,
+  "bestFile": "artwork-1.jpg",
+  "stopReason": "Repeated style without improvement (3 reviews)"
+}

@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_0fded556e0c4a4b0016b2a9b873f1487d18cedc39a8e7f0a44",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 71135,
+    "input_tokens_details": {
+      "cache_write_tokens": 71132,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 71132
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1425,
+    "output_tokens_details": {
+      "reasoning_tokens": 1148
+    },
+    "total_tokens": 72560
+  },
+  "review": {
+    "candidate": 33,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 33 passes with its current geometry. Hole 1 is a 204-yard island-green par 3: the substantial surrounding water makes the 3-wood target consequential, while 6 of 9 tee-dispersion probes remain playable and safe. Hole 2 is a dry 351-yard double dogleg par 4, with a changing route and greenside bunkers; all 9 probes are playable, but only 4 are safe, supporting a meaningful positional test. Hole 3 is a 574-yard, three-shot par 5 with substantial shoreline water along the route. Its staged play and 7 playable tee probes offer a different long-game challenge without creating an automatic scoring opportunity. The target hole, turning par 4, and long par 5 make a varied round, despite the familiar par-3/4/5 sequence and recent examples of island targets and water hazards. Overall, the choices reward placement and risk management, with recoverable outcomes rather than exact-shot penalties. Geometry facts confirm water on holes 1 and 3, and none on hole 2; no edits are needed.",
+    "edits": []
+  }
+}

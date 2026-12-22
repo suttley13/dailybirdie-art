@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_08a7019e5372ab7d016b2a9c307e9c87d1826bc20462595ed1",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8322,
+    "input_tokens_details": {
+      "cache_write_tokens": 7011,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7011
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3707,
+    "output_tokens_details": {
+      "reasoning_tokens": 3524
+    },
+    "total_tokens": 12029
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 33,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, mapped hazards, tees, greens, and overall wooded illustration style are well represented. The detached fairway patch near the center-right lacks clearly visible alternating mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "The detached fairway patch near the center-right reads as nearly uniform turf rather than showing clear, edge-to-edge alternating mowing bands.",
+        "consequence": "At thumbnail size, this mapped fairway section may be mistaken for common grass or another green-like turf patch.",
+        "region": {
+          "x": 0.57,
+          "y": 0.41,
+          "width": 0.11,
+          "height": 0.13
+        }
+      }
+    ]
+  }
+}

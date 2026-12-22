@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797875225,
+  "generatedAt": 1797954640,
   "runs": [
+    {
+      "file": "1797954427-course-192-published.json",
+      "course": 192,
+      "outcome": "published",
+      "error": null,
+      "startedAt": 1797954427,
+      "seconds": 212.6,
+      "reviewModel": "gpt-6-luna",
+      "reviewEffort": "medium",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "artworkStatus": "geometry-preview",
+      "artworkFailure": "The course layout, mapped hazards, tees, greens, and overall wooded illustration style are well represented. The detached fairway patch near the center-right lacks clearly visible alternating mowing stripes.; Repeated style without improvement (3 reviews)",
+      "callCount": 9,
+      "totals": {
+        "review": {
+          "calls": 5,
+          "tokens": {
+            "input_tokens": 104440,
+            "input_cache_write_tokens": 100501,
+            "input_cached_tokens": 3924,
+            "output_tokens": 13162,
+            "output_reasoning_tokens": 12052,
+            "total_tokens": 117602
+          },
+          "unreported": 0
+        },
+        "image": {
+          "calls": 4,
+          "tokens": {
+            "input_tokens": 23076,
+            "input_image_tokens": 15952,
+            "input_text_tokens": 7124,
+            "output_tokens": 1372,
+            "output_image_tokens": 1372,
+            "output_text_tokens": 0,
+            "total_tokens": 24448
+          },
+          "unreported": 0
+        }
+      }
+    },
     {
       "file": "1797875106-course-191-published.json",
       "course": 191,

@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_055eabad0e7d8c34016b2a9c0303a487d18dfea2b3b4e09627",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8331,
+    "input_tokens_details": {
+      "cache_write_tokens": 7020,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7020
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3058,
+    "output_tokens_details": {
+      "reasoning_tokens": 2799
+    },
+    "total_tokens": 11389
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 33,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course silhouette, mapped water and bunkers, green locations, and striped fairways are generally faithful and clear. However, the dense added tree planting crowds and obstructs the illustrated T1-to-G1 carry corridor.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "Dense tree crowns and shadows intrude into the broad corridor from T1 toward the island green G1. Thin or remove the obstructing decorative trees in this corridor.",
+        "consequence": "The overview makes the tee-to-island route appear blocked and obscures the intended carry.",
+        "region": {
+          "x": 0.61,
+          "y": 0.32,
+          "width": 0.13,
+          "height": 0.2
+        }
+      }
+    ]
+  }
+}
