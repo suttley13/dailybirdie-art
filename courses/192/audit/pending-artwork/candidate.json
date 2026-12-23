@@ -3,24 +3,24 @@
   "artworkSHA256": "0d9c96ddd3727873220359896945a57d430ed2f2caea5d6675597a117c6fd1db",
   "review": {
     "reviewKind": "artwork-only-v1",
-    "candidate": 33,
+    "candidate": 0,
     "approved": false,
     "scores": {
-      "geometryFidelity": 5,
+      "geometryFidelity": 4,
       "naturalGreens": 5,
       "visualClarity": 4,
       "styleConsistency": 3
     },
-    "reason": "The course layout, mapped hazards, tees, greens, and overall silhouette closely match the authoritative diagram, and the greens read as single natural putting surfaces. However, the mapped short fairway patch for hole 2 is unstriped; all fairway sections must show distinct edge-to-edge mowing bands at thumbnail scale.",
+    "reason": "The mapped property, hole directions, greens, water, and bunkers are generally represented faithfully, and the greens read as continuous natural putting surfaces. However, the short detached fairway patch is visibly unstriped, contrary to the required mowing treatment.",
     "issues": [
       {
         "code": "style",
-        "hole": 2,
-        "detail": "The short oval fairway patch between the long upper-right fairway and the lower-right tee/green area has uniform turf instead of clearly visible alternating stripes.",
-        "consequence": "The patch may read as rough or another putting surface rather than as a mapped fairway section.",
+        "hole": 1,
+        "detail": "The short detached fairway patch between the central corridor and the island green has uniform turf rather than clearly visible alternating bands.",
+        "consequence": "At thumbnail size, this mapped fairway section may read as rough or another green-like area instead of a fairway.",
         "region": {
           "x": 0.59,
-          "y": 0.416,
+          "y": 0.42,
           "width": 0.1,
           "height": 0.13
         }

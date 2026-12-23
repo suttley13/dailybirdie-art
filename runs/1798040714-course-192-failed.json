@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "course": 192,
+  "outcome": "failed",
+  "error": "Artwork not approved; previous live artwork preserved. The course layout, mapped hazards, and continuous putting surfaces are generally faithful. The detached Hole 2 fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.; Repeated style without improvement (3 reviews)",
+  "startedAt": 1798040714,
+  "seconds": 124.74,
+  "reviewModel": "gpt-6-luna",
+  "reviewEffort": "medium",
+  "imageModel": "gpt-image-2.5-sunburst",
+  "candidatesRequested": 0,
+  "calls": [
+    {
+      "phase": "artwork-0-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_02eca7f5a06bf4f9016b2bec8adfd087d194c32a7b3a01d25b",
+      "usage": {
+        "input_tokens": 8325,
+        "input_tokens_details": {
+          "cache_write_tokens": 7014,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7014
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2267,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 10592
+      },
+      "seconds": 19.9,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped property, hole directions, greens, water, and bunkers are generally represented faithfully, and the greens read as continuous natural putting surfaces. However, the short detached fairway patch is visibly unstriped, contrary to the required mowing treatment.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "The short detached fairway patch between the central corridor and the island green has uniform turf rather than clearly visible alternating bands.",
+          "consequence": "At thumbnail size, this mapped fairway section may read as rough or another green-like area instead of a fairway.",
+          "region": {
+            "x": 0.59,
+            "y": 0.42,
+            "width": 0.1,
+            "height": 0.13
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 5,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-1",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6209,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1846
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6552
+      },
+      "seconds": 17.85
+    },
+    {
+      "phase": "artwork-1-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_05a500cecb9520d3016b2becb0fd3887d1b90a38f9eebbcc9e",
+      "usage": {
+        "input_tokens": 8331,
+        "input_tokens_details": {
+          "cache_write_tokens": 7020,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7020
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2887,
+        "output_tokens_details": {
+          "reasoning_tokens": 2588
+        },
+        "total_tokens": 11218
+      },
+      "seconds": 26.49,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped layout, hazards, tees and greens are generally represented, and the putting surfaces read as continuous greens. However, a mapped fairway patch lacks the required mowing stripes, and added trees obstruct Hole 1\u2019s tee-to-green corridor.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 0,
+          "detail": "The detached fairway patch at center-right is uniformly green rather than visibly striped edge-to-edge. Add alternating bands that follow the patch\u2019s local direction and stay within its mapped outline.",
+          "consequence": "At thumbnail scale, this mapped fairway section can be mistaken for rough or another green, making the overview less faithful.",
+          "region": {
+            "x": 0.57,
+            "y": 0.41,
+            "width": 0.11,
+            "height": 0.12
+          }
+        },
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "Added trees in the grove between T1 and G1 overlap the broad tee-to-green corridor. Clear the obstructing crowns and shadows from that corridor.",
+          "consequence": "The overview suggests that trees obstruct the direct approach to the island green, which misrepresents the mapped layout.",
+          "region": {
+            "x": 0.61,
+            "y": 0.28,
+            "width": 0.1,
+            "height": 0.16
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 2
+      }
+    },
+    {
+      "phase": "artwork-2",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6209,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1846
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6552
+      },
+      "seconds": 16.68
+    },
+    {
+      "phase": "artwork-2-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_00f75e0d8508f359016b2becddb7e487d1a00bd266b002df96",
+      "usage": {
+        "input_tokens": 8325,
+        "input_tokens_details": {
+          "cache_write_tokens": 7014,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7014
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 4843,
+        "output_tokens_details": {
+          "reasoning_tokens": 4660
+        },
+        "total_tokens": 13168
+      },
+      "seconds": 42.57,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The course layout, mapped hazards, and continuous putting surfaces are generally faithful. The detached Hole 2 fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 2,
+          "detail": "The detached oval fairway patch between the central course area and the right-side fairway reads as nearly uniform turf, without clear alternating stripes.",
+          "consequence": "It may read as an extra putting surface rather than a fairway section, making the mapped course layout less clear.",
+          "region": {
+            "x": 0.59,
+            "y": 0.42,
+            "width": 0.11,
+            "height": 0.13
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    }
+  ],
+  "artworkStatus": null,
+  "artworkFailure": "The course layout, mapped hazards, and continuous putting surfaces are generally faithful. The detached Hole 2 fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.; Repeated style without improvement (3 reviews)"
+}
