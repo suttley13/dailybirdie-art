@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0506daabf382664b016b2bebc4c11087d1babb6dc33d21d5a2",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8478,
+    "input_tokens_details": {
+      "cache_write_tokens": 7167,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7167
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3690,
+    "output_tokens_details": {
+      "reasoning_tokens": 3500
+    },
+    "total_tokens": 12168
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 31,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, mapped hazards, greens, and water are represented clearly, and the greens read as continuous natural putting surfaces. One mapped fairway patch near Hole 1 lacks the required visible mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "The short fairway patch between T1 and G1 is uniformly light green rather than showing alternating edge-to-edge mowing stripes.",
+        "consequence": "At overview scale, this mapped fairway patch can read as rough or another putting surface, making the course layout less clear.",
+        "region": {
+          "x": 0.39,
+          "y": 0.27,
+          "width": 0.1,
+          "height": 0.13
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "failures": [
+    "The course layout, mapped hazards, greens and tees are represented clearly, but Hole 1\u2019s small fairway patch is unstriped. Alternating mowing bands are required on every mapped fairway section, including small patches.",
+    "The course layout, mapped hazards, greens, and water are represented clearly, and the greens read as continuous natural putting surfaces. One mapped fairway patch near Hole 1 lacks the required visible mowing stripes.",
+    "The overall course shape, mapped water and greens are recognizable, but a mapped fairway section lacks the required visible mowing stripes.",
+    "The illustration preserves the course silhouette, mapped lake, greens, and striped fairways, and the greens read as continuous natural surfaces. However, Hole 1's tee is not visible, and trees obscure its tee-to-green corridor.",
+    "The course layout, mapped hazards, tees, greens, and main fairways are represented clearly. The small fairway patch for Hole 1 below and right of G1 lacks clearly visible alternating mowing stripes at thumbnail scale.",
+    "Artwork attempt limit reached (5)"
+  ],
+  "attempts": 5,
+  "maxAttempts": 5,
+  "repeatedIssueLimit": 3,
+  "bestFile": "artwork-1.jpg",
+  "stopReason": "Artwork attempt limit reached (5)"
+}

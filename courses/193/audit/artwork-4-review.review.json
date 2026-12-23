@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0b1207d4b2c397c9016b2bec4a703c87d1b54fce1252d590d8",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8476,
+    "input_tokens_details": {
+      "cache_write_tokens": 7165,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7165
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3231,
+    "output_tokens_details": {
+      "reasoning_tokens": 3106
+    },
+    "total_tokens": 11707
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 31,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 4
+    },
+    "reason": "The three numbered tee-to-green layouts, mapped fairways, pond, and bunkers align with the authoritative diagram. All tees are visible, the greens read as continuous natural putting surfaces, and the fairways show alternating mowing bands. The wooded rendering is clear and consistent with the reference, with no apparent paths or obstructed carries.",
+    "issues": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "responseID": "resp_0e4304d22223faba016b2bec1d77b887d1934b797ef8a2fd0f",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8483,
+    "input_tokens_details": {
+      "cache_write_tokens": 7172,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7172
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 3214,
+    "output_tokens_details": {
+      "reasoning_tokens": 2964
+    },
+    "total_tokens": 11697
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 31,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 3,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The illustration preserves the course silhouette, mapped lake, greens, and striped fairways, and the greens read as continuous natural surfaces. However, Hole 1's tee is not visible, and trees obscure its tee-to-green corridor.",
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 1,
+        "detail": "The mapped T1 tee is not visibly marked; only the T2 and T3 tee areas are apparent.",
+        "consequence": "The overview leaves Hole 1's starting point unclear.",
+        "region": {
+          "x": 0.52,
+          "y": 0.26,
+          "width": 0.08,
+          "height": 0.12
+        }
+      },
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "Added tree crowns occupy the broad corridor from T1 toward G1.",
+        "consequence": "The overview makes Hole 1's intended tee-to-green line difficult to see.",
+        "region": {
+          "x": 0.44,
+          "y": 0.23,
+          "width": 0.17,
+          "height": 0.15
+        }
+      }
+    ]
+  }
+}

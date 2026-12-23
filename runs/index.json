@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797954640,
+  "generatedAt": 1798040710,
   "runs": [
+    {
+      "file": "1798040434-course-193-published.json",
+      "course": 193,
+      "outcome": "published",
+      "error": null,
+      "startedAt": 1798040434,
+      "seconds": 275.96,
+      "reviewModel": "gpt-6-luna",
+      "reviewEffort": "medium",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "artworkStatus": "geometry-preview",
+      "artworkFailure": "The course layout, mapped hazards, tees, greens, and main fairways are represented clearly. The small fairway patch for Hole 1 below and right of G1 lacks clearly visible alternating mowing stripes at thumbnail scale.; Artwork attempt limit reached (5)",
+      "callCount": 12,
+      "totals": {
+        "review": {
+          "calls": 7,
+          "tokens": {
+            "input_tokens": 122799,
+            "input_cache_write_tokens": 116238,
+            "input_cached_tokens": 6540,
+            "output_tokens": 21309,
+            "output_reasoning_tokens": 19859,
+            "total_tokens": 144108
+          },
+          "unreported": 0
+        },
+        "image": {
+          "calls": 5,
+          "tokens": {
+            "input_tokens": 29347,
+            "input_image_tokens": 20315,
+            "input_text_tokens": 9032,
+            "output_tokens": 1715,
+            "output_image_tokens": 1715,
+            "output_text_tokens": 0,
+            "total_tokens": 31062
+          },
+          "unreported": 0
+        }
+      }
+    },
     {
       "file": "1797954427-course-192-published.json",
       "course": 192,

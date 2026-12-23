@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_04413e5c85a4a545016b2beb7b083887d1b5b8d1d1d9833605",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 71930,
+    "input_tokens_details": {
+      "cache_write_tokens": 71927,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 71927
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2454,
+    "output_tokens_details": {
+      "reasoning_tokens": 2130
+    },
+    "total_tokens": 74384
+  },
+  "review": {
+    "candidate": 31,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 31 passes with its current geometry. Hole 1 is a dry 136-yard par 3 played with a 7-iron. Its fairway bunkers and back-right greenside bunkers shape the target, while 9/9 tee-dispersion outcomes remain playable and 8/9 are safe, making this the accessible scoring chance. Hole 2 is a 323-yard risk-reward par 4 with a substantial lake left and forward of the green. Only 3/9 tee probes are safe and 8/9 are playable, supporting a consequential aggressive line with alternatives. Hole 3 is a dry 582-yard uphill par 5 with a long, turning route and fairway bunkers; 3/9 probes are safe, but all are playable, so it supplies the demanding long-game test rather than another routine driver-and-wedge hole. The short iron target, water-influenced par 4, and staged uphill par 5 offer distinct decisions and tee clubs. The par-3/4/5 sequence and water target are familiar from recent rounds, but this particular dry short opener, single-water risk-reward middle hole, and demanding dry grinder finish are sufficiently distinct. Geometry facts confirm water only on Hole 2. The simulation and dispersion samples support challenge with recoverable misses; no edits are needed.",
+    "edits": []
+  }
+}

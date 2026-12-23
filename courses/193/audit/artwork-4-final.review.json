@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0c175a4e0a7a3807016b2bec65024c87d19ecaa0beee643215",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8476,
+    "input_tokens_details": {
+      "cache_write_tokens": 7165,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7165
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 4062,
+    "output_tokens_details": {
+      "reasoning_tokens": 3864
+    },
+    "total_tokens": 12538
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 31,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, mapped hazards, tees, greens, and main fairways are represented clearly. The small fairway patch for Hole 1 below and right of G1 lacks clearly visible alternating mowing stripes at thumbnail scale.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "The small fairway patch below and right of G1 reads mostly as mottled, uniform turf; its alternating edge-to-edge mowing bands are indistinct.",
+        "consequence": "In the overview, the patch may read as rough or as a separate green-like area rather than clearly as fairway.",
+        "region": {
+          "x": 0.43,
+          "y": 0.28,
+          "width": 0.09,
+          "height": 0.12
+        }
+      }
+    ]
+  }
+}

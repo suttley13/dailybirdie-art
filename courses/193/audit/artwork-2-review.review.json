@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0f29c381ab2c1949016b2bebf6d78487d1a2c09aa51b221e26",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8477,
+    "input_tokens_details": {
+      "cache_write_tokens": 7166,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7166
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2343,
+    "output_tokens_details": {
+      "reasoning_tokens": 2177
+    },
+    "total_tokens": 10820
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 31,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The overall course shape, mapped water and greens are recognizable, but a mapped fairway section lacks the required visible mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "The short fairway patch beside the central bunkers is uniformly shaded rather than striped.",
+        "consequence": "At thumbnail scale, this mapped fairway can read as rough or another green-like area instead of clearly reading as fairway.",
+        "region": {
+          "x": 0.43,
+          "y": 0.29,
+          "width": 0.09,
+          "height": 0.15
+        }
+      }
+    ]
+  }
+}

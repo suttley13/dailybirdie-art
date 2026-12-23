@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0fa566b71f07734f016b2beb9f82d887d1b6cf65a286ba1381",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8479,
+    "input_tokens_details": {
+      "cache_write_tokens": 8476,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8476
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2315,
+    "output_tokens_details": {
+      "reasoning_tokens": 2118
+    },
+    "total_tokens": 10794
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 31,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, mapped hazards, greens and tees are represented clearly, but Hole 1\u2019s small fairway patch is unstriped. Alternating mowing bands are required on every mapped fairway section, including small patches.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 1,
+        "detail": "The small light-green fairway patch between the bunkers and the Hole 1 green has no clearly visible alternating mowing stripes.",
+        "consequence": "At overview scale, the patch reads as uniform turf rather than a distinct fairway section, reducing the visual clarity of the mapped playing surface.",
+        "region": {
+          "x": 0.42,
+          "y": 0.27,
+          "width": 0.1,
+          "height": 0.16
+        }
+      }
+    ]
+  }
+}
