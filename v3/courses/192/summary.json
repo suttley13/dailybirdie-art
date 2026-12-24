@@ -1,0 +1,432 @@
+{
+  "course": 192,
+  "date": "2026-12-25",
+  "name": "Whistling Classic",
+  "studioJob": "798d47ec-74e1-4686-a140-6ccab51419ef",
+  "draftFingerprint": "185f9246d93ad8c61c4db051297466202703f4059c7a4c6ba41a1b7abbbbe4ce",
+  "approval": {
+    "approvedAt": "2026-12-24T04:36:20.860Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 192,
+        "artworkSHA256": "f2a8304a888657ac72652260813bbb0d2e63e9da82ba010df126f9153c0d72d7",
+        "schemaVersion": 1,
+        "geometrySHA256": "cf811fcd84f7f7c174eba91e528b064e2a838382272fb9b19a04c8b25442d153",
+        "artRulesVersion": "geometry-preview"
+      },
+      "pairMatchupID": null
+    },
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The course silhouette, mapped water, fairways and natural single-surface greens are well represented, and the fairways have clear diagonal stripes. The mapped flag markers are missing from all three greens. The illustration preserves the mapped property silhouette, water, hazards, tees, greens, and fairway layouts. All three fairway sections have visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the woodland and rendering are consistent with the supplied style and course description.",
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The mapped flag marker is absent from the G1 putting green.",
+              "region": {
+                "x": 0.16,
+                "y": 0.45,
+                "width": 0.05,
+                "height": 0.06
+              },
+              "consequence": "The overview no longer shows the mapped target position on this green."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 2,
+              "detail": "The mapped flag marker is absent from the G2 putting green.",
+              "region": {
+                "x": 0.32,
+                "y": 0.25,
+                "width": 0.05,
+                "height": 0.06
+              },
+              "consequence": "The overview no longer shows the mapped target position on this green."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 3,
+              "detail": "The mapped flag marker is absent from the G3 putting green.",
+              "region": {
+                "x": 0.77,
+                "y": 0.44,
+                "width": 0.05,
+                "height": 0.06
+              },
+              "consequence": "The overview no longer shows the mapped target position on this green."
+            }
+          ],
+          "reason": "The course silhouette, mapped water, fairways and natural single-surface greens are well represented, and the fairways have clear diagonal stripes. The mapped flag markers are missing from all three greens. The illustration preserves the mapped property silhouette, water, hazards, tees, greens, and fairway layouts. All three fairway sections have visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the woodland and rendering are consistent with the supplied style and course description.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 1,
+                    "detail": "The mapped flag marker is absent from the G1 putting green.",
+                    "region": {
+                      "x": 0.16,
+                      "y": 0.45,
+                      "width": 0.05,
+                      "height": 0.06
+                    },
+                    "consequence": "The overview no longer shows the mapped target position on this green."
+                  },
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 2,
+                    "detail": "The mapped flag marker is absent from the G2 putting green.",
+                    "region": {
+                      "x": 0.32,
+                      "y": 0.25,
+                      "width": 0.05,
+                      "height": 0.06
+                    },
+                    "consequence": "The overview no longer shows the mapped target position on this green."
+                  },
+                  {
+                    "code": "geometry-mismatch",
+                    "hole": 3,
+                    "detail": "The mapped flag marker is absent from the G3 putting green.",
+                    "region": {
+                      "x": 0.77,
+                      "y": 0.44,
+                      "width": 0.05,
+                      "height": 0.06
+                    },
+                    "consequence": "The overview no longer shows the mapped target position on this green."
+                  }
+                ],
+                "reason": "The course silhouette, mapped water, fairways and natural single-surface greens are well represented, and the fairways have clear diagonal stripes. The mapped flag markers are missing from all three greens.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 3,
+                  "styleConsistency": 5
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0a3677e905414f99016b2ca0c8d8c487d2a65d931410131cf0"
+            },
+            {
+              "review": {
+                "issues": [],
+                "reason": "The illustration preserves the mapped property silhouette, water, hazards, tees, greens, and fairway layouts. All three fairway sections have visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the woodland and rendering are consistent with the supplied style and course description.",
+                "scores": {
+                  "naturalGreens": 4,
+                  "visualClarity": 5,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 5
+                },
+                "approved": true,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0aa18fe28a9184df016b2ca0c8daec87d2857b41959524ee97"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "06c6e22796ac705c0f1fdb6719202fd5b3c602a59e18e514be9d97eb7af1e133",
+          "artworkSHA256": "6ddbf34afffe4bb616a3bbbaee120d9efd125d15af79c1d14d6ec48024d3b711",
+          "geometrySHA256": "a8dad2a431183f66e681d0d82a32f9d2846ae614b591b8db1502828dbc58ae7f",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "06c6e22796ac705c0f1fdb6719202fd5b3c602a59e18e514be9d97eb7af1e133",
+        "artworkSHA256": "6ddbf34afffe4bb616a3bbbaee120d9efd125d15af79c1d14d6ec48024d3b711",
+        "geometrySHA256": "a8dad2a431183f66e681d0d82a32f9d2846ae614b591b8db1502828dbc58ae7f",
+        "acceptedFindings": [
+          "06c6e22796ac705c0f1fdb6719202fd5b3c602a59e18e514be9d97eb7af1e133:0",
+          "06c6e22796ac705c0f1fdb6719202fd5b3c602a59e18e514be9d97eb7af1e133:1",
+          "06c6e22796ac705c0f1fdb6719202fd5b3c602a59e18e514be9d97eb7af1e133:2"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "The mapped layout, natural green surfaces and overall illustration style are well preserved. Hole 2\u2019s small mapped fairway patch lacks clearly readable alternating mowing stripes at this scale. The course layout, mapped features, and single-surface greens read clearly, but Hole 2\u2019s small mapped fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+        "review": {
+          "issues": [
+            {
+              "code": "style",
+              "hole": 2,
+              "detail": "The small fairway patch between T2 and G2 reads mostly as uniform turf; its alternating stripes are missing or too indistinct.",
+              "region": {
+                "x": 0.253,
+                "y": 0.244,
+                "width": 0.06,
+                "height": 0.061
+              },
+              "consequence": "The mapped fairway patch is difficult to distinguish as striped fairway in the course overview."
+            },
+            {
+              "code": "style",
+              "hole": 2,
+              "detail": "Add edge-to-edge alternating lighter and darker stripes, scaled to fit the small fairway patch; keep them within its mapped footprint.",
+              "region": {
+                "x": 0.27,
+                "y": 0.24,
+                "width": 0.07,
+                "height": 0.05
+              },
+              "consequence": "Without distinct striping, the patch reads more like unmarked turf than fairway in the overview."
+            }
+          ],
+          "reason": "The mapped layout, natural green surfaces and overall illustration style are well preserved. Hole 2\u2019s small mapped fairway patch lacks clearly readable alternating mowing stripes at this scale. The course layout, mapped features, and single-surface greens read clearly, but Hole 2\u2019s small mapped fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+          "reviews": [
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "style",
+                    "hole": 2,
+                    "detail": "The small fairway patch between T2 and G2 reads mostly as uniform turf; its alternating stripes are missing or too indistinct.",
+                    "region": {
+                      "x": 0.253,
+                      "y": 0.244,
+                      "width": 0.06,
+                      "height": 0.061
+                    },
+                    "consequence": "The mapped fairway patch is difficult to distinguish as striped fairway in the course overview."
+                  }
+                ],
+                "reason": "The mapped layout, natural green surfaces and overall illustration style are well preserved. Hole 2\u2019s small mapped fairway patch lacks clearly readable alternating mowing stripes at this scale.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 4,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0e62fb3666187c8e016b2ca0cd178087d2a42f6f65776a6e08"
+            },
+            {
+              "review": {
+                "issues": [
+                  {
+                    "code": "style",
+                    "hole": 2,
+                    "detail": "Add edge-to-edge alternating lighter and darker stripes, scaled to fit the small fairway patch; keep them within its mapped footprint.",
+                    "region": {
+                      "x": 0.27,
+                      "y": 0.24,
+                      "width": 0.07,
+                      "height": 0.05
+                    },
+                    "consequence": "Without distinct striping, the patch reads more like unmarked turf than fairway in the overview."
+                  }
+                ],
+                "reason": "The course layout, mapped features, and single-surface greens read clearly, but Hole 2\u2019s small mapped fairway patch lacks clearly visible alternating mowing stripes at thumbnail scale.",
+                "scores": {
+                  "naturalGreens": 5,
+                  "visualClarity": 5,
+                  "geometryFidelity": 5,
+                  "styleConsistency": 3
+                },
+                "approved": false,
+                "candidate": 0,
+                "reviewKind": "artwork-only-v1"
+              },
+              "responseID": "resp_0c9b04d94730e70e016b2ca0cd2ad487d28432b6c69d4ba4d7"
+            }
+          ],
+          "approved": false,
+          "decisionKey": "8180e60720ca742c277fc21124d76d95af493af76700f9206511231eb96256d8",
+          "artworkSHA256": "4a8b3f7eba75aee0f9bf65c35e28711e558c088d6b17bc304d51047634ca1955",
+          "geometrySHA256": "52fd8f816425e402b8df7c88876b847f63af64ddce4ca5f5c4b1b1f6ab40d5ca",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "8180e60720ca742c277fc21124d76d95af493af76700f9206511231eb96256d8",
+        "artworkSHA256": "4a8b3f7eba75aee0f9bf65c35e28711e558c088d6b17bc304d51047634ca1955",
+        "geometrySHA256": "52fd8f816425e402b8df7c88876b847f63af64ddce4ca5f5c4b1b1f6ab40d5ca",
+        "acceptedFindings": [
+          "8180e60720ca742c277fc21124d76d95af493af76700f9206511231eb96256d8:0",
+          "8180e60720ca742c277fc21124d76d95af493af76700f9206511231eb96256d8:1"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "9afbaecfc42eb99d33b43441988ad3d05a40da7d2cf16409771298685893f7a5",
+  "artworkSHA256": "6ddbf34afffe4bb616a3bbbaee120d9efd125d15af79c1d14d6ec48024d3b711",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "geometry-mismatch",
+        "hole": 1,
+        "detail": "The mapped flag marker is absent from the G1 putting green.",
+        "region": {
+          "x": 0.16,
+          "y": 0.45,
+          "width": 0.05,
+          "height": 0.06
+        },
+        "consequence": "The overview no longer shows the mapped target position on this green."
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 2,
+        "detail": "The mapped flag marker is absent from the G2 putting green.",
+        "region": {
+          "x": 0.32,
+          "y": 0.25,
+          "width": 0.05,
+          "height": 0.06
+        },
+        "consequence": "The overview no longer shows the mapped target position on this green."
+      },
+      {
+        "code": "geometry-mismatch",
+        "hole": 3,
+        "detail": "The mapped flag marker is absent from the G3 putting green.",
+        "region": {
+          "x": 0.77,
+          "y": 0.44,
+          "width": 0.05,
+          "height": 0.06
+        },
+        "consequence": "The overview no longer shows the mapped target position on this green."
+      }
+    ],
+    "reason": "The course silhouette, mapped water, fairways and natural single-surface greens are well represented, and the fairways have clear diagonal stripes. The mapped flag markers are missing from all three greens. The illustration preserves the mapped property silhouette, water, hazards, tees, greens, and fairway layouts. All three fairway sections have visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the woodland and rendering are consistent with the supplied style and course description.",
+    "reviews": [
+      {
+        "review": {
+          "issues": [
+            {
+              "code": "geometry-mismatch",
+              "hole": 1,
+              "detail": "The mapped flag marker is absent from the G1 putting green.",
+              "region": {
+                "x": 0.16,
+                "y": 0.45,
+                "width": 0.05,
+                "height": 0.06
+              },
+              "consequence": "The overview no longer shows the mapped target position on this green."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 2,
+              "detail": "The mapped flag marker is absent from the G2 putting green.",
+              "region": {
+                "x": 0.32,
+                "y": 0.25,
+                "width": 0.05,
+                "height": 0.06
+              },
+              "consequence": "The overview no longer shows the mapped target position on this green."
+            },
+            {
+              "code": "geometry-mismatch",
+              "hole": 3,
+              "detail": "The mapped flag marker is absent from the G3 putting green.",
+              "region": {
+                "x": 0.77,
+                "y": 0.44,
+                "width": 0.05,
+                "height": 0.06
+              },
+              "consequence": "The overview no longer shows the mapped target position on this green."
+            }
+          ],
+          "reason": "The course silhouette, mapped water, fairways and natural single-surface greens are well represented, and the fairways have clear diagonal stripes. The mapped flag markers are missing from all three greens.",
+          "scores": {
+            "naturalGreens": 5,
+            "visualClarity": 4,
+            "geometryFidelity": 3,
+            "styleConsistency": 5
+          },
+          "approved": false,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0a3677e905414f99016b2ca0c8d8c487d2a65d931410131cf0"
+      },
+      {
+        "review": {
+          "issues": [],
+          "reason": "The illustration preserves the mapped property silhouette, water, hazards, tees, greens, and fairway layouts. All three fairway sections have visible diagonal mowing stripes, the greens read as continuous natural putting surfaces, and the woodland and rendering are consistent with the supplied style and course description.",
+          "scores": {
+            "naturalGreens": 4,
+            "visualClarity": 5,
+            "geometryFidelity": 5,
+            "styleConsistency": 5
+          },
+          "approved": true,
+          "candidate": 0,
+          "reviewKind": "artwork-only-v1"
+        },
+        "responseID": "resp_0aa18fe28a9184df016b2ca0c8daec87d2857b41959524ee97"
+      }
+    ],
+    "approved": false,
+    "artworkSHA256": "6ddbf34afffe4bb616a3bbbaee120d9efd125d15af79c1d14d6ec48024d3b711",
+    "geometrySHA256": "a8dad2a431183f66e681d0d82a32f9d2846ae614b591b8db1502828dbc58ae7f",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "06c6e22796ac705c0f1fdb6719202fd5b3c602a59e18e514be9d97eb7af1e133"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 5,
+      "lengthYards": 572,
+      "type": "straight"
+    },
+    {
+      "par": 3,
+      "lengthYards": 143,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 414,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 192,
+      "artworkSHA256": "f2a8304a888657ac72652260813bbb0d2e63e9da82ba010df126f9153c0d72d7",
+      "schemaVersion": 1,
+      "geometrySHA256": "cf811fcd84f7f7c174eba91e528b064e2a838382272fb9b19a04c8b25442d153",
+      "artRulesVersion": "geometry-preview"
+    },
+    "pairMatchupID": null
+  }
+}
