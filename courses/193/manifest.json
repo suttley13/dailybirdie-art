@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "course": 193,
-  "geometrySHA256": "d236428b46f7647d08da479370d53cdc92d10f2f29b0f40814654a8835d5387c",
-  "artworkSHA256": "0048428fc16e6489a364b0e3c5792cfe024e3e3e299ae0d3a0950975a51e531a",
-  "artRulesVersion": "geometry-preview"
+  "geometrySHA256": "d9678e56710b86847b6b4cfa8c59a03dba7ae5b93fa6c2282f58d9807d62e65e",
+  "artworkSHA256": "f0bb319b4c91eac87f8e352c7b499d028ffef4df3626822938c7f4ec32ebaa40",
+  "artRulesVersion": "fairway-stripes-v4"
 }

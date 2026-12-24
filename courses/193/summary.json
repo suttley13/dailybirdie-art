@@ -1,131 +1,20 @@
 {
   "course": 193,
-  "geometrySHA256": "d236428b46f7647d08da479370d53cdc92d10f2f29b0f40814654a8835d5387c",
-  "artworkSHA256": "0048428fc16e6489a364b0e3c5792cfe024e3e3e299ae0d3a0950975a51e531a",
+  "geometrySHA256": "d9678e56710b86847b6b4cfa8c59a03dba7ae5b93fa6c2282f58d9807d62e65e",
+  "artworkSHA256": "f0bb319b4c91eac87f8e352c7b499d028ffef4df3626822938c7f4ec32ebaa40",
+  "environment": "wooded",
+  "artworkStatus": "approved",
+  "artRulesVersion": "fairway-stripes-v4",
+  "artworkApproval": "human-override",
   "holes": [
     {
-      "bunkerCount": 5,
-      "fairwayArea": 3649.3607606319183,
-      "greenArea": 2929.643626813322,
-      "par": 3,
-      "route": [
-        [
-          200,
-          40
-        ],
-        [
-          197.21537405903297,
-          196.9840695968682
-        ]
-      ],
-      "simulatedShotsToGreen": 1,
-      "teeAdvancingOptions": 13,
-      "teeClub": "7iron",
-      "teeDispersionPlayable": 9,
-      "teeDispersionSafe": 8,
-      "teeDispersionSamples": 9,
-      "teeSafeOptions": 40,
-      "teeShotSamples": 216,
-      "type": "punchbowlGreen",
-      "waterArea": 0,
-      "yards": 136
+      "par": 5
     },
     {
-      "bunkerCount": 5,
-      "fairwayArea": 14738.59270791213,
-      "greenArea": 1560.2089885197565,
-      "par": 4,
-      "route": [
-        [
-          200,
-          40
-        ],
-        [
-          338.1540253872899,
-          294.55500412754174
-        ],
-        [
-          364.3130871975386,
-          312.683300674889
-        ]
-      ],
-      "simulatedShotsToGreen": 2,
-      "teeAdvancingOptions": 9,
-      "teeClub": "driver",
-      "teeDispersionPlayable": 8,
-      "teeDispersionSafe": 3,
-      "teeDispersionSamples": 9,
-      "teeSafeOptions": 50,
-      "teeShotSamples": 216,
-      "type": "riskRewardPar4",
-      "waterArea": 11333.41875370672,
-      "yards": 323
+      "par": 3
     },
     {
-      "bunkerCount": 3,
-      "fairwayArea": 25864.000552786154,
-      "greenArea": 2218.351788159707,
-      "par": 5,
-      "route": [
-        [
-          200,
-          40
-        ],
-        [
-          216.2131665280841,
-          398.8505893653205
-        ],
-        [
-          180.2360161675428,
-          600.5958791696794
-        ],
-        [
-          209.45220089276285,
-          736.7707161170007
-        ]
-      ],
-      "simulatedShotsToGreen": 3,
-      "teeAdvancingOptions": 11,
-      "teeClub": "driver",
-      "teeDispersionPlayable": 9,
-      "teeDispersionSafe": 3,
-      "teeDispersionSamples": 9,
-      "teeSafeOptions": 36,
-      "teeShotSamples": 216,
-      "type": "uphillGrinder",
-      "waterArea": 0,
-      "yards": 582
+      "par": 4
     }
-  ],
-  "review": {
-    "candidate": 31,
-    "approved": true,
-    "scores": {
-      "strategy": 4,
-      "withinRoundVariety": 4,
-      "acrossDaysVariety": 4,
-      "fairDifficulty": 4
-    },
-    "reason": "Candidate 31 passes with its current geometry. Hole 1 is a dry 136-yard par 3 played with a 7-iron. Its fairway bunkers and back-right greenside bunkers shape the target, while 9/9 tee-dispersion outcomes remain playable and 8/9 are safe, making this the accessible scoring chance. Hole 2 is a 323-yard risk-reward par 4 with a substantial lake left and forward of the green. Only 3/9 tee probes are safe and 8/9 are playable, supporting a consequential aggressive line with alternatives. Hole 3 is a dry 582-yard uphill par 5 with a long, turning route and fairway bunkers; 3/9 probes are safe, but all are playable, so it supplies the demanding long-game test rather than another routine driver-and-wedge hole. The short iron target, water-influenced par 4, and staged uphill par 5 offer distinct decisions and tee clubs. The par-3/4/5 sequence and water target are familiar from recent rounds, but this particular dry short opener, single-water risk-reward middle hole, and demanding dry grinder finish are sufficiently distinct. Geometry facts confirm water only on Hole 2. The simulation and dispersion samples support challenge with recoverable misses; no edits are needed.",
-    "edits": []
-  },
-  "playingProfile": {
-    "routingFamilies": [
-      "attack-or-lay-up",
-      "long-game",
-      "target"
-    ],
-    "teeClubs": [
-      "7iron",
-      "driver"
-    ],
-    "greenSizes": [
-      "medium",
-      "small"
-    ],
-    "regulationHoles": 3,
-    "underRegulationHoles": 0
-  },
-  "artworkStatus": "geometry-preview",
-  "artworkReview": null
+  ]
 }

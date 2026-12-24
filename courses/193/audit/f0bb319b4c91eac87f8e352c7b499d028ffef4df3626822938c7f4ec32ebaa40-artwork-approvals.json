@@ -1,0 +1,209 @@
+{
+  "geometrySHA256": "d9678e56710b86847b6b4cfa8c59a03dba7ae5b93fa6c2282f58d9807d62e65e",
+  "artworkSHA256": "f0bb319b4c91eac87f8e352c7b499d028ffef4df3626822938c7f4ec32ebaa40",
+  "humanApproved": true,
+  "reviews": [
+    {
+      "review": {
+        "issues": [
+          {
+            "code": "invented-connection",
+            "hole": 2,
+            "detail": "A tan crossing connects the shore to the island containing G2; the diagram shows no bridge or causeway there.",
+            "region": {
+              "x": 0.56,
+              "y": 0.31,
+              "width": 0.06,
+              "height": 0.05
+            },
+            "consequence": "The overview makes the island green appear connected to land when the approved diagram shows it separated by water."
+          }
+        ],
+        "reason": "The illustration is clear and the mapped fairways are visibly striped, but Hole 2 adds an unmapped bridge or causeway from the shore to the island green.",
+        "scores": {
+          "naturalGreens": 4,
+          "visualClarity": 4,
+          "geometryFidelity": 3,
+          "styleConsistency": 4
+        },
+        "approved": false,
+        "candidate": 0,
+        "reviewKind": "artwork-only-v1"
+      },
+      "responseID": "resp_08bcd848ed593251016b2ca2f5a06087d28d6fa75245ce8d8c"
+    },
+    {
+      "review": {
+        "issues": [
+          {
+            "code": "invented-connection",
+            "hole": 2,
+            "detail": "A dry strip connects the island green to the shore across the lake; the diagram shows the island fully surrounded by water and maps no bridge or causeway.",
+            "region": {
+              "x": 0.56,
+              "y": 0.31,
+              "width": 0.07,
+              "height": 0.06
+            },
+            "consequence": "The overview misleadingly depicts dry access from shore to the island green."
+          },
+          {
+            "code": "style",
+            "hole": 1,
+            "detail": "A beige path extends from the right-side green toward the property edge, although no cart or walking path is mapped.",
+            "region": {
+              "x": 0.81,
+              "y": 0.5,
+              "width": 0.17,
+              "height": 0.2
+            },
+            "consequence": "The overview suggests an unmapped route leading away from the green."
+          }
+        ],
+        "reason": "The illustration is clear and its fairway stripes and natural green surfaces read well, but it adds an unmapped land connection to Hole 2\u2019s island green and a visible path from Hole 1\u2019s green. These violate the supplied geometry and path restrictions.",
+        "scores": {
+          "naturalGreens": 4,
+          "visualClarity": 4,
+          "geometryFidelity": 3,
+          "styleConsistency": 2
+        },
+        "approved": false,
+        "candidate": 0,
+        "reviewKind": "artwork-only-v1"
+      },
+      "responseID": "resp_03733ed6790bdd74016b2ca2f5a04c87d284b03e40f26432f6"
+    }
+  ],
+  "humanArtworkAcceptance": {
+    "policy": "studio-human-artwork-v1",
+    "reason": "The illustration is clear and the mapped fairways are visibly striped, but Hole 2 adds an unmapped bridge or causeway from the shore to the island green. The illustration is clear and its fairway stripes and natural green surfaces read well, but it adds an unmapped land connection to Hole 2\u2019s island green and a visible path from Hole 1\u2019s green. These violate the supplied geometry and path restrictions.",
+    "review": {
+      "issues": [
+        {
+          "code": "invented-connection",
+          "hole": 2,
+          "detail": "A tan crossing connects the shore to the island containing G2; the diagram shows no bridge or causeway there.",
+          "region": {
+            "x": 0.56,
+            "y": 0.31,
+            "width": 0.06,
+            "height": 0.05
+          },
+          "consequence": "The overview makes the island green appear connected to land when the approved diagram shows it separated by water."
+        },
+        {
+          "code": "invented-connection",
+          "hole": 2,
+          "detail": "A dry strip connects the island green to the shore across the lake; the diagram shows the island fully surrounded by water and maps no bridge or causeway.",
+          "region": {
+            "x": 0.56,
+            "y": 0.31,
+            "width": 0.07,
+            "height": 0.06
+          },
+          "consequence": "The overview misleadingly depicts dry access from shore to the island green."
+        },
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "A beige path extends from the right-side green toward the property edge, although no cart or walking path is mapped.",
+          "region": {
+            "x": 0.81,
+            "y": 0.5,
+            "width": 0.17,
+            "height": 0.2
+          },
+          "consequence": "The overview suggests an unmapped route leading away from the green."
+        }
+      ],
+      "reason": "The illustration is clear and the mapped fairways are visibly striped, but Hole 2 adds an unmapped bridge or causeway from the shore to the island green. The illustration is clear and its fairway stripes and natural green surfaces read well, but it adds an unmapped land connection to Hole 2\u2019s island green and a visible path from Hole 1\u2019s green. These violate the supplied geometry and path restrictions.",
+      "reviews": [
+        {
+          "review": {
+            "issues": [
+              {
+                "code": "invented-connection",
+                "hole": 2,
+                "detail": "A tan crossing connects the shore to the island containing G2; the diagram shows no bridge or causeway there.",
+                "region": {
+                  "x": 0.56,
+                  "y": 0.31,
+                  "width": 0.06,
+                  "height": 0.05
+                },
+                "consequence": "The overview makes the island green appear connected to land when the approved diagram shows it separated by water."
+              }
+            ],
+            "reason": "The illustration is clear and the mapped fairways are visibly striped, but Hole 2 adds an unmapped bridge or causeway from the shore to the island green.",
+            "scores": {
+              "naturalGreens": 4,
+              "visualClarity": 4,
+              "geometryFidelity": 3,
+              "styleConsistency": 4
+            },
+            "approved": false,
+            "candidate": 0,
+            "reviewKind": "artwork-only-v1"
+          },
+          "responseID": "resp_08bcd848ed593251016b2ca2f5a06087d28d6fa75245ce8d8c"
+        },
+        {
+          "review": {
+            "issues": [
+              {
+                "code": "invented-connection",
+                "hole": 2,
+                "detail": "A dry strip connects the island green to the shore across the lake; the diagram shows the island fully surrounded by water and maps no bridge or causeway.",
+                "region": {
+                  "x": 0.56,
+                  "y": 0.31,
+                  "width": 0.07,
+                  "height": 0.06
+                },
+                "consequence": "The overview misleadingly depicts dry access from shore to the island green."
+              },
+              {
+                "code": "style",
+                "hole": 1,
+                "detail": "A beige path extends from the right-side green toward the property edge, although no cart or walking path is mapped.",
+                "region": {
+                  "x": 0.81,
+                  "y": 0.5,
+                  "width": 0.17,
+                  "height": 0.2
+                },
+                "consequence": "The overview suggests an unmapped route leading away from the green."
+              }
+            ],
+            "reason": "The illustration is clear and its fairway stripes and natural green surfaces read well, but it adds an unmapped land connection to Hole 2\u2019s island green and a visible path from Hole 1\u2019s green. These violate the supplied geometry and path restrictions.",
+            "scores": {
+              "naturalGreens": 4,
+              "visualClarity": 4,
+              "geometryFidelity": 3,
+              "styleConsistency": 2
+            },
+            "approved": false,
+            "candidate": 0,
+            "reviewKind": "artwork-only-v1"
+          },
+          "responseID": "resp_03733ed6790bdd74016b2ca2f5a04c87d284b03e40f26432f6"
+        }
+      ],
+      "approved": false,
+      "decisionKey": "aa3bb804ee118f2c5a615001baa09a92806558ec49a74071a34e6735d9a62185",
+      "artworkSHA256": "f0bb319b4c91eac87f8e352c7b499d028ffef4df3626822938c7f4ec32ebaa40",
+      "geometrySHA256": "04fa890bc2c81d01997f9073f509e013a7fcb40ed8ab6735efa512f1ee207af3",
+      "geometryEncoding": "studio-stable-json-v1"
+    },
+    "decisionKey": "aa3bb804ee118f2c5a615001baa09a92806558ec49a74071a34e6735d9a62185",
+    "artworkSHA256": "f0bb319b4c91eac87f8e352c7b499d028ffef4df3626822938c7f4ec32ebaa40",
+    "geometrySHA256": "d9678e56710b86847b6b4cfa8c59a03dba7ae5b93fa6c2282f58d9807d62e65e",
+    "acceptedFindings": [
+      "aa3bb804ee118f2c5a615001baa09a92806558ec49a74071a34e6735d9a62185:0",
+      "aa3bb804ee118f2c5a615001baa09a92806558ec49a74071a34e6735d9a62185:1",
+      "aa3bb804ee118f2c5a615001baa09a92806558ec49a74071a34e6735d9a62185:2"
+    ],
+    "sourceGeometrySHA256": "04fa890bc2c81d01997f9073f509e013a7fcb40ed8ab6735efa512f1ee207af3",
+    "approvedAt": "2026-12-24T04:54:33.707Z"
+  }
+}

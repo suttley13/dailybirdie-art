@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "course": 193,
+  "date": "2026-12-26",
+  "replacementMatchupID": "daily-pair-v1-193-17f9ec7426ff55de4cf60333e993eb74fecf24b35c218aa957d3d6412cdc9f70",
+  "previousSources": [
+    {
+      "schemaVersion": 1,
+      "course": 193,
+      "geometrySHA256": "d236428b46f7647d08da479370d53cdc92d10f2f29b0f40814654a8835d5387c",
+      "artworkSHA256": "0048428fc16e6489a364b0e3c5792cfe024e3e3e299ae0d3a0950975a51e531a",
+      "artRulesVersion": "geometry-preview"
+    }
+  ],
+  "replacedAtUTC": "2026-12-24T04:56:42.406685+00:00"
+}
