@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_01c38bb688f9badb016b2e8d81787887d1b8cebe2ae88d374a",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 71345,
+    "input_tokens_details": {
+      "cache_write_tokens": 71342,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 71342
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3809,
+    "output_tokens_details": {
+      "reasoning_tokens": 3529
+    },
+    "total_tokens": 75154
+  },
+  "review": {
+    "candidate": 4,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 5,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 4 passes as supplied. Hole 1 is a dry, 394-yard cape par 4 with fairway and greenside bunkers. Its tee dispersion is demanding\u20140 of 9 probes finish safely\u2014but 6 remain playable, so the challenge includes recoverable outcomes. Hole 2 is a 217-yard, 3-wood par 3 with substantial water right and forward of the green; all 9 probes are playable and 8 are safe, making the carry consequential without demanding a single exact shot. Hole 3 is a 559-yard uphill par 5 with substantial shoreline water right/front and a staged route; 6 of 9 tee probes are safe and playable. The dry positional opener, water-side long par 3, and demanding long par 5 give the round distinct decisions and scoring demands. Recent rounds often use familiar par sequences and target holes, but this dry cape opener and the contrast between the right-side shoreline par 3 and staged uphill finish provide sufficient freshness. Geometry facts confirm no water on Hole 1 and water on Holes 2 and 3. No geometry edits are needed.",
+    "edits": []
+  }
+}
