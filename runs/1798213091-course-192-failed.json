@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "course": 192,
+  "outcome": "failed",
+  "error": "Artwork not approved; previous live artwork preserved. The course layout, mapped water and bunkers, and continuous natural putting surfaces are generally faithful. The central Hole 2 fairway patch lacks clearly visible mowing stripes at thumbnail scale, so the current illustration does not meet the fairway-striping requirement.; Artwork attempt limit reached (5)",
+  "startedAt": 1798213091,
+  "seconds": 205.28,
+  "reviewModel": "gpt-6-luna",
+  "reviewEffort": "medium",
+  "imageModel": "gpt-image-2.5-sunburst",
+  "candidatesRequested": 0,
+  "calls": [
+    {
+      "phase": "artwork-0-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_07a33d3aa68348be016b2e8de3e25487d19496933a98e40b5f",
+      "usage": {
+        "input_tokens": 8325,
+        "input_tokens_details": {
+          "cache_write_tokens": 7014,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7014
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2924,
+        "output_tokens_details": {
+          "reasoning_tokens": 2662
+        },
+        "total_tokens": 11249
+      },
+      "seconds": 23.1,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The illustration is broadly faithful and readable, but G2 is marked with a flag labeled \u201c3,\u201d and the mapped short fairway patch for hole 1 lacks visible mowing stripes.",
+      "issues": [
+        {
+          "code": "geometry-mismatch",
+          "hole": 2,
+          "detail": "The bottom-right green, which is G2 in the numbered diagram, has a flag marked \u201c3.\u201d",
+          "consequence": "The overview misidentifies hole 2 as hole 3.",
+          "region": {
+            "x": 0.825,
+            "y": 0.63,
+            "width": 0.065,
+            "height": 0.1
+          }
+        },
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "The mapped short fairway patch near the right-center of the course is uniformly light turf, without clear alternating stripes at thumbnail scale.",
+          "consequence": "The patch does not read consistently as a striped fairway, making the mapped fairway section less clear in the overview.",
+          "region": {
+            "x": 0.59,
+            "y": 0.41,
+            "width": 0.12,
+            "height": 0.16
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 3,
+        "naturalGreens": 5,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-1",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6290,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1927
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6633
+      },
+      "seconds": 21.04
+    },
+    {
+      "phase": "artwork-1-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_04110ed1452932ad016b2e8e1059a087d194b434f047df30cc",
+      "usage": {
+        "input_tokens": 8324,
+        "input_tokens_details": {
+          "cache_write_tokens": 7013,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7013
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2492,
+        "output_tokens_details": {
+          "reasoning_tokens": 2307
+        },
+        "total_tokens": 10816
+      },
+      "seconds": 19.53,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The course layout, mapped hazards, greens, and tees are represented clearly. However, the detached fairway patch for Hole 1 is visibly unstriped, contrary to the required fairway treatment.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "The mapped detached fairway patch between T1 and G1 is rendered as smooth, uniform turf without clearly visible alternating mowing stripes.",
+          "consequence": "At overview scale, the patch can read as an extra putting green rather than a fairway section.",
+          "region": {
+            "x": 0.58,
+            "y": 0.42,
+            "width": 0.11,
+            "height": 0.14
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-2",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6197,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1834
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6540
+      },
+      "seconds": 17.66
+    },
+    {
+      "phase": "artwork-2-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_01d8ad736da67c50016b2e8e35cba487d1b636c904308ca472",
+      "usage": {
+        "input_tokens": 8330,
+        "input_tokens_details": {
+          "cache_write_tokens": 7019,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7019
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 3757,
+        "output_tokens_details": {
+          "reasoning_tokens": 3561
+        },
+        "total_tokens": 12087
+      },
+      "seconds": 30.24,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped course layout, greens, hazards, and striped fairways are well represented. However, dense tree crowns intrude into the broad T1-to-G1 carry corridor, making that route look obstructed in the overview.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 1,
+          "detail": "The grove between T1 and G1, especially around the water\u2019s right side, has crowns extending into the direct tee-to-green carry corridor.",
+          "consequence": "The overview makes the route from T1 to G1 appear obstructed, which is misleading about the mapped layout.",
+          "region": {
+            "x": 0.62,
+            "y": 0.31,
+            "width": 0.08,
+            "height": 0.16
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-3",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6197,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1834
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6540
+      },
+      "seconds": 16.49
+    },
+    {
+      "phase": "artwork-3-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0a9663a1c0884db6016b2e8e652be087d1ae4d17e17a098275",
+      "usage": {
+        "input_tokens": 8331,
+        "input_tokens_details": {
+          "cache_write_tokens": 7020,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7020
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 4661,
+        "output_tokens_details": {
+          "reasoning_tokens": 4382
+        },
+        "total_tokens": 12992
+      },
+      "seconds": 34.69,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The mapped course features are generally recognizable, and the greens read as continuous surfaces. The illustration is not ready to publish because Hole 3's mapped tee is missing and its sweeping fairway stripes do not track the fairway's changing direction.",
+      "issues": [
+        {
+          "code": "geometry-mismatch",
+          "hole": 3,
+          "detail": "The mapped T3 tee is not visible near the lower-right end of Hole 3's fairway.",
+          "consequence": "The overview does not clearly identify where Hole 3 begins.",
+          "region": {
+            "x": 0.75,
+            "y": 0.69,
+            "width": 0.08,
+            "height": 0.1
+          }
+        },
+        {
+          "code": "style",
+          "hole": 3,
+          "detail": "The mowing bands across the long, bending fairway remain at a largely fixed diagonal instead of rotating and fanning across the fairway, perpendicular to its local edges.",
+          "consequence": "At overview scale, the stripes look misaligned with the fairway's bends rather than like consistent crosswise mowing bands.",
+          "region": {
+            "x": 0.22,
+            "y": 0.4,
+            "width": 0.52,
+            "height": 0.36
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 3,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-4",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6197,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1834
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6540
+      },
+      "seconds": 17.12
+    },
+    {
+      "phase": "artwork-4-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_05da2a46953b4210016b2e8e998f1887d197670ddb0f649838",
+      "usage": {
+        "input_tokens": 8325,
+        "input_tokens_details": {
+          "cache_write_tokens": 7014,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7014
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 3394,
+        "output_tokens_details": {
+          "reasoning_tokens": 3191
+        },
+        "total_tokens": 11719
+      },
+      "seconds": 23.38,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The course layout, mapped water and bunkers, and continuous natural putting surfaces are generally faithful. The central Hole 2 fairway patch lacks clearly visible mowing stripes at thumbnail scale, so the current illustration does not meet the fairway-striping requirement.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 2,
+          "detail": "The isolated central fairway patch is nearly uniform green; it needs clearly visible alternating bands crossing the patch edge-to-edge, scaled to its size.",
+          "consequence": "At overview scale, the patch can read as an extra putting surface or an undefined turf area rather than the mapped fairway.",
+          "region": {
+            "x": 0.58,
+            "y": 0.42,
+            "width": 0.12,
+            "height": 0.15
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 5,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    }
+  ],
+  "artworkStatus": null,
+  "artworkFailure": "The course layout, mapped water and bunkers, and continuous natural putting surfaces are generally faithful. The central Hole 2 fairway patch lacks clearly visible mowing stripes at thumbnail scale, so the current illustration does not meet the fairway-striping requirement.; Artwork attempt limit reached (5)"
+}

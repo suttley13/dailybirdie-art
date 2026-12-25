@@ -1,7 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798213087,
+  "generatedAt": 1798213296,
   "runs": [
+    {
+      "file": "1798213091-course-192-failed.json",
+      "course": 192,
+      "outcome": "failed",
+      "error": "Artwork not approved; previous live artwork preserved. The course layout, mapped water and bunkers, and continuous natural putting surfaces are generally faithful. The central Hole 2 fairway patch lacks clearly visible mowing stripes at thumbnail scale, so the current illustration does not meet the fairway-striping requirement.; Artwork attempt limit reached (5)",
+      "startedAt": 1798213091,
+      "seconds": 205.28,
+      "reviewModel": "gpt-6-luna",
+      "reviewEffort": "medium",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "artworkStatus": null,
+      "artworkFailure": "The course layout, mapped water and bunkers, and continuous natural putting surfaces are generally faithful. The central Hole 2 fairway patch lacks clearly visible mowing stripes at thumbnail scale, so the current illustration does not meet the fairway-striping requirement.; Artwork attempt limit reached (5)",
+      "callCount": 9,
+      "totals": {
+        "review": {
+          "calls": 5,
+          "tokens": {
+            "input_tokens": 41635,
+            "input_cache_write_tokens": 35080,
+            "input_cached_tokens": 6540,
+            "output_tokens": 17228,
+            "output_reasoning_tokens": 16103,
+            "total_tokens": 58863
+          },
+          "unreported": 0
+        },
+        "image": {
+          "calls": 4,
+          "tokens": {
+            "input_tokens": 24881,
+            "input_image_tokens": 17452,
+            "input_text_tokens": 7429,
+            "output_tokens": 1372,
+            "output_image_tokens": 1372,
+            "output_text_tokens": 0,
+            "total_tokens": 26253
+          },
+          "unreported": 0
+        }
+      }
+    },
     {
       "file": "1798212984-course-195-published.json",
       "course": 195,

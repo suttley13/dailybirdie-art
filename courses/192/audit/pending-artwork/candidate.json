@@ -1,28 +1,28 @@
 {
   "geometrySHA256": "cf811fcd84f7f7c174eba91e528b064e2a838382272fb9b19a04c8b25442d153",
-  "artworkSHA256": "0d9c96ddd3727873220359896945a57d430ed2f2caea5d6675597a117c6fd1db",
+  "artworkSHA256": "420dcdd82a19a8cd8ae347a53194709c63cdb7ecd822ab65dc8792d0b3175276",
   "review": {
     "reviewKind": "artwork-only-v1",
     "candidate": 0,
     "approved": false,
     "scores": {
-      "geometryFidelity": 4,
-      "naturalGreens": 5,
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
       "visualClarity": 4,
       "styleConsistency": 3
     },
-    "reason": "The mapped property, hole directions, greens, water, and bunkers are generally represented faithfully, and the greens read as continuous natural putting surfaces. However, the short detached fairway patch is visibly unstriped, contrary to the required mowing treatment.",
+    "reason": "The course layout, mapped hazards, greens, and tees are represented clearly. However, the detached fairway patch for Hole 1 is visibly unstriped, contrary to the required fairway treatment.",
     "issues": [
       {
         "code": "style",
         "hole": 1,
-        "detail": "The short detached fairway patch between the central corridor and the island green has uniform turf rather than clearly visible alternating bands.",
-        "consequence": "At thumbnail size, this mapped fairway section may read as rough or another green-like area instead of a fairway.",
+        "detail": "The mapped detached fairway patch between T1 and G1 is rendered as smooth, uniform turf without clearly visible alternating mowing stripes.",
+        "consequence": "At overview scale, the patch can read as an extra putting green rather than a fairway section.",
         "region": {
-          "x": 0.59,
+          "x": 0.58,
           "y": 0.42,
-          "width": 0.1,
-          "height": 0.13
+          "width": 0.11,
+          "height": 0.14
         }
       }
     ]
