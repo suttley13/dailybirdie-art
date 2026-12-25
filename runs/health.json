@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1798130175,
+  "checkedAt": 1798157581,
   "currentCourse": 192,
   "minimumFutureCourses": 3,
   "readyFutureCourses": 2,
@@ -44,7 +44,7 @@
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
-      "failedStep": null,
+      "failedStep": "Author a missing round if the calendar is about to run out",
       "startedAt": 1798126277
     },
     "lastCompleted": {
@@ -53,7 +53,7 @@
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
-      "failedStep": null,
+      "failedStep": "Author a missing round if the calendar is about to run out",
       "startedAt": 1798126277
     }
   }
