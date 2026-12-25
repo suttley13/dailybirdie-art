@@ -1,16 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": 1798157581,
-  "currentCourse": 192,
+  "checkedAt": 1798213390,
+  "currentCourse": 193,
   "minimumFutureCourses": 3,
   "readyFutureCourses": 2,
   "unavailableCourse": null,
   "status": "warning",
   "courses": [
-    {
-      "course": 191,
-      "status": "ready"
-    },
     {
       "course": 192,
       "status": "ready"
@@ -27,11 +23,15 @@
     },
     {
       "course": 195,
+      "status": "ready"
+    },
+    {
+      "course": 196,
       "status": "missing",
       "error": "No published manifest"
     },
     {
-      "course": 196,
+      "course": 197,
       "status": "missing",
       "error": "No published manifest"
     }
@@ -39,22 +39,22 @@
   "authoring": {
     "available": true,
     "latest": {
-      "runID": 51615373853,
-      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/51615373853",
+      "runID": 51807773269,
+      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/51807773269",
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
       "failedStep": "Author a missing round if the calendar is about to run out",
-      "startedAt": 1798126277
+      "startedAt": 1798212797
     },
     "lastCompleted": {
-      "runID": 51615373853,
-      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/51615373853",
+      "runID": 51807773269,
+      "url": "https://github.com/suttley13/dailyBirdie/actions/runs/51807773269",
       "status": "completed",
       "conclusion": "failure",
       "event": "schedule",
       "failedStep": "Author a missing round if the calendar is about to run out",
-      "startedAt": 1798126277
+      "startedAt": 1798212797
     }
   }
 }
