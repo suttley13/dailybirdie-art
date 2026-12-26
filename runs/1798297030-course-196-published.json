@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "course": 196,
+  "outcome": "published",
+  "error": null,
+  "startedAt": 1798297030,
+  "seconds": 125.05,
+  "reviewModel": "gpt-6-luna",
+  "reviewEffort": "medium",
+  "imageModel": "gpt-image-2.5-sunburst",
+  "candidatesRequested": 50,
+  "calls": [
+    {
+      "phase": "selection",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0668e139955d6c7d016b2fd5cee51c87d196fc36d055960fbc",
+      "usage": {
+        "input_tokens": 72561,
+        "input_tokens_details": {
+          "cache_write_tokens": 72558,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 72558
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2148,
+        "output_tokens_details": {
+          "reasoning_tokens": 1827
+        },
+        "total_tokens": 74709
+      },
+      "seconds": 20.07,
+      "imageCount": 8,
+      "approved": true,
+      "reviewKind": "course-design",
+      "reason": "Candidate 4 passes with its current geometry. Hole 1 is a 581-yard uphill par 5 with a substantial lake to the right/front of play. Its staged route makes the long-game challenge meaningful, while 7 of 9 tee-dispersion probes are safe and all are playable. Hole 2 is a 413-yard split-fairway par 4 with substantial water on the right/front; it offers a positional choice, with 7 of 9 probes playable and 6 safe. Hole 3 is a 148-yard island-green par 3 surrounded by substantial water, changing the tee-club demand and providing a distinct target test; all 9 probes are playable and safe. The par-5/4/3 sequence and shift from staged long play to a positional par 4 to an iron carry create good internal variety. Water and island targets are common in recent rounds, but this particular mix of a long grinder, split-fairway decision, and short island finish is sufficiently fresh. Although the probes indicate generous recovery on the first two holes and a forgiving carry on the last, the long par 5 and meaningful water exposures keep the round from being three routine driver-and-wedge holes. Geometry facts confirm substantial water on all three holes, with the island target on Hole 3. No edits are needed.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "strategy": 4,
+        "withinRoundVariety": 4,
+        "acrossDaysVariety": 4,
+        "fairDifficulty": 4
+      }
+    },
+    {
+      "phase": "artwork-0",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 4474,
+        "input_tokens_details": {
+          "image_tokens": 2863,
+          "text_tokens": 1611
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 4817
+      },
+      "seconds": 19.44
+    },
+    {
+      "phase": "artwork-0-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_0902ac0c0c1bcafe016b2fd5f6383c87d195f7748d598c1d4a",
+      "usage": {
+        "input_tokens": 8551,
+        "input_tokens_details": {
+          "cache_write_tokens": 8548,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8548
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2184,
+        "output_tokens_details": {
+          "reasoning_tokens": 2004
+        },
+        "total_tokens": 10735
+      },
+      "seconds": 18.53,
+      "imageCount": 3,
+      "approved": false,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The overall routing, mapped water and green locations are recognizable, and the greens read as continuous surfaces. One detached fairway patch lacks the required mowing stripes.",
+      "issues": [
+        {
+          "code": "style",
+          "hole": 3,
+          "detail": "The detached light-green patch just southeast of the island green is unstriped; mapped fairway sections need visible alternating bands, even when small.",
+          "consequence": "At thumbnail scale, the patch may read as a separate green or generic turf rather than as fairway.",
+          "region": {
+            "x": 0.563,
+            "y": 0.623,
+            "width": 0.057,
+            "height": 0.083
+          }
+        }
+      ],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 3
+      }
+    },
+    {
+      "phase": "artwork-1",
+      "kind": "image",
+      "model": "gpt-image-2.5-sunburst",
+      "usage": {
+        "input_tokens": 6229,
+        "input_tokens_details": {
+          "image_tokens": 4363,
+          "text_tokens": 1866
+        },
+        "output_tokens": 343,
+        "output_tokens_details": {
+          "image_tokens": 343,
+          "text_tokens": 0
+        },
+        "total_tokens": 6572
+      },
+      "seconds": 16.72
+    },
+    {
+      "phase": "artwork-1-review",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_073c502df67eef84016b2fd61b881487d1a3b32432121218d1",
+      "usage": {
+        "input_tokens": 8548,
+        "input_tokens_details": {
+          "cache_write_tokens": 7237,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7237
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2402,
+        "output_tokens_details": {
+          "reasoning_tokens": 2296
+        },
+        "total_tokens": 10950
+      },
+      "seconds": 20.06,
+      "imageCount": 3,
+      "approved": true,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The illustration preserves the numbered tee-to-green routing, mapped fairways and water, and visible tees. Greens read as continuous natural putting surfaces, fairway stripes are clear, and the wooded rendering is consistent with the reference without adding paths.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 4,
+        "naturalGreens": 4,
+        "visualClarity": 4,
+        "styleConsistency": 4
+      }
+    },
+    {
+      "phase": "artwork-1-final",
+      "kind": "review",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "responseID": "resp_01443ea889eeed1a016b2fd62e5fc887d1b56ae05999fc124c",
+      "usage": {
+        "input_tokens": 8548,
+        "input_tokens_details": {
+          "cache_write_tokens": 7237,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7237
+          },
+          "cached_tokens": 1308
+        },
+        "output_tokens": 2513,
+        "output_tokens_details": {
+          "reasoning_tokens": 2394
+        },
+        "total_tokens": 11061
+      },
+      "seconds": 20.37,
+      "imageCount": 3,
+      "approved": true,
+      "reviewKind": "artwork-only-v1",
+      "reason": "The illustration preserves the three mapped tee-to-green routes, water and bunker placements, and the property silhouette. All fairway sections show clear edge-to-edge mowing stripes, and each green reads as one continuous natural putting surface. The mapped tees are visible, with no drawn paths or apparent obstructing vegetation.",
+      "issues": [],
+      "edits": [],
+      "scores": {
+        "geometryFidelity": 5,
+        "naturalGreens": 5,
+        "visualClarity": 4,
+        "styleConsistency": 5
+      }
+    }
+  ],
+  "artworkStatus": "approved",
+  "artworkFailure": null
+}

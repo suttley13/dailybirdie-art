@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_0668e139955d6c7d016b2fd5cee51c87d196fc36d055960fbc",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 72561,
+    "input_tokens_details": {
+      "cache_write_tokens": 72558,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 72558
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2148,
+    "output_tokens_details": {
+      "reasoning_tokens": 1827
+    },
+    "total_tokens": 74709
+  },
+  "review": {
+    "candidate": 4,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 4 passes with its current geometry. Hole 1 is a 581-yard uphill par 5 with a substantial lake to the right/front of play. Its staged route makes the long-game challenge meaningful, while 7 of 9 tee-dispersion probes are safe and all are playable. Hole 2 is a 413-yard split-fairway par 4 with substantial water on the right/front; it offers a positional choice, with 7 of 9 probes playable and 6 safe. Hole 3 is a 148-yard island-green par 3 surrounded by substantial water, changing the tee-club demand and providing a distinct target test; all 9 probes are playable and safe. The par-5/4/3 sequence and shift from staged long play to a positional par 4 to an iron carry create good internal variety. Water and island targets are common in recent rounds, but this particular mix of a long grinder, split-fairway decision, and short island finish is sufficiently fresh. Although the probes indicate generous recovery on the first two holes and a forgiving carry on the last, the long par 5 and meaningful water exposures keep the round from being three routine driver-and-wedge holes. Geometry facts confirm substantial water on all three holes, with the island target on Hole 3. No edits are needed.",
+    "edits": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_0902ac0c0c1bcafe016b2fd5f6383c87d195f7748d598c1d4a",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8551,
+    "input_tokens_details": {
+      "cache_write_tokens": 8548,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8548
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2184,
+    "output_tokens_details": {
+      "reasoning_tokens": 2004
+    },
+    "total_tokens": 10735
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 4,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The overall routing, mapped water and green locations are recognizable, and the greens read as continuous surfaces. One detached fairway patch lacks the required mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 3,
+        "detail": "The detached light-green patch just southeast of the island green is unstriped; mapped fairway sections need visible alternating bands, even when small.",
+        "consequence": "At thumbnail scale, the patch may read as a separate green or generic turf rather than as fairway.",
+        "region": {
+          "x": 0.563,
+          "y": 0.623,
+          "width": 0.057,
+          "height": 0.083
+        }
+      }
+    ]
+  }
+}
