@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_072c8b8bb2995a91016b312b5c3d7087d1a939136fb74d9cf6",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8534,
+    "input_tokens_details": {
+      "cache_write_tokens": 8531,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 8531
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2092,
+    "output_tokens_details": {
+      "reasoning_tokens": 1898
+    },
+    "total_tokens": 10626
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 8,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course broadly follows the numbered layout, and the greens read as natural continuous surfaces. However, Hole 2\u2019s mapped fairway patch lacks the required visible mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 2,
+        "detail": "The short fairway patch between T2 and G2 is uniformly shaded rather than visibly striped edge-to-edge. Its smooth, unstriped surface also risks reading as an extra putting green.",
+        "consequence": "At overview scale, Hole 2\u2019s fairway is not clearly distinguishable from a separate green or surrounding turf.",
+        "region": {
+          "x": 0.387,
+          "y": 0.269,
+          "width": 0.066,
+          "height": 0.105
+        }
+      }
+    ]
+  }
+}

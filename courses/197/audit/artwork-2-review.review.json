@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_054d86e35b95223c016b312ba347e887d18495d4ffdd1dd475",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8542,
+    "input_tokens_details": {
+      "cache_write_tokens": 7231,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7231
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2627,
+    "output_tokens_details": {
+      "reasoning_tokens": 2431
+    },
+    "total_tokens": 11169
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 8,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 4,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The course layout, greens, hazards and property silhouette read faithfully, but Hole 2\u2019s small fairway patch is rendered with a checkerboard pattern rather than clearly visible crosswise mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 2,
+        "detail": "The small fairway patch between T2 and G2 has a checkerboard-like pattern instead of distinct alternating lighter and darker bands running edge to edge across the patch.",
+        "consequence": "At overview scale, this mapped fairway section will not read as striped fairway and may be mistaken for a different turf area.",
+        "region": {
+          "x": 0.39,
+          "y": 0.27,
+          "width": 0.08,
+          "height": 0.12
+        }
+      }
+    ]
+  }
+}

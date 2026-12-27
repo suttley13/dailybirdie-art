@@ -1,0 +1,33 @@
+{
+  "responseID": "resp_0c5ca1253b0f5a27016b312bdd724487d183993edc158f242e",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8542,
+    "input_tokens_details": {
+      "cache_write_tokens": 7231,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7231
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2337,
+    "output_tokens_details": {
+      "reasoning_tokens": 2219
+    },
+    "total_tokens": 10879
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 8,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The numbered tee-to-green routing, mapped water and bunkers, property silhouette, and visible tees are represented clearly. Greens read as continuous putting surfaces, and the fairway sections have visible crosswise mowing stripes. The wooded rendering is consistent with the reference without adding paths or apparent unmapped crossings.",
+    "issues": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "responseID": "resp_06c784a134c2e674016b312b802dc487d1ac9205ad9d8f7b66",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 8546,
+    "input_tokens_details": {
+      "cache_write_tokens": 7235,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 7235
+      },
+      "cached_tokens": 1308
+    },
+    "output_tokens": 2049,
+    "output_tokens_details": {
+      "reasoning_tokens": 1877
+    },
+    "total_tokens": 10595
+  },
+  "review": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 8,
+    "approved": false,
+    "scores": {
+      "geometryFidelity": 4,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 3
+    },
+    "reason": "The mapped course layout, greens, hazards, and visible tees are generally represented clearly, but Hole 2\u2019s detached fairway patch lacks clearly visible alternating mowing stripes.",
+    "issues": [
+      {
+        "code": "style",
+        "hole": 2,
+        "detail": "The detached fairway patch between the tee and green is uniformly shaded rather than showing distinct alternating stripes at thumbnail scale.",
+        "consequence": "The patch may read as rough or an extra green instead of the mapped fairway.",
+        "region": {
+          "x": 0.396,
+          "y": 0.261,
+          "width": 0.07,
+          "height": 0.11
+        }
+      }
+    ]
+  }
+}

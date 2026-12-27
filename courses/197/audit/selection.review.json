@@ -1,0 +1,32 @@
+{
+  "responseID": "resp_0a50e0958611c54f016b312b3a9a4887d1a98cc700e9c5a233",
+  "model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 71873,
+    "input_tokens_details": {
+      "cache_write_tokens": 71870,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 71870
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1703,
+    "output_tokens_details": {
+      "reasoning_tokens": 1452
+    },
+    "total_tokens": 73576
+  },
+  "review": {
+    "candidate": 8,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 8 passes as supplied. Hole 1 is a 400-yard split-fairway par 4 with substantial water right and forward of play; the two-route landing choice gives the tee shot purpose, while all six dispersion probes are playable and safe. Hole 2 is a dry, short 147-yard par 3, a clear change of pace and a scoring opportunity. Hole 3 is a staged 580-yard par 5 with substantial water right and forward of play. Only three of nine tee probes are safe, but all remain playable, making it the demanding counterweight without turning a miss into an automatic penalty. The positional opener, compact target hole, and long staged finish offer distinct decisions. Recent rounds often use familiar par sequences and water, but this set\u2019s split-fairway opener and dry short par 3 distinguish its playing families from recent layouts. Geometry facts confirm water on Holes 1 and 3 and none on Hole 2. No edits are needed.",
+    "edits": []
+  }
+}

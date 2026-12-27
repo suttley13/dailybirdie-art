@@ -1,0 +1,143 @@
+{
+  "course": 197,
+  "geometrySHA256": "5baeb15ac07f0942e6931f53aa7b3bc548ffb17851c85b7a51606e6ef243c5c1",
+  "artworkSHA256": "8e9f7cedd563a11a66ca2a2dce17b4767ea5297dfe09cfbe00a243861740b63c",
+  "holes": [
+    {
+      "bunkerCount": 2,
+      "fairwayArea": 61474.130445521216,
+      "greenArea": 2615.2307851345977,
+      "par": 4,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          197.36747600978188,
+          394.998309245842
+        ],
+        [
+          193.39339353270796,
+          501.4723483233556
+        ]
+      ],
+      "simulatedShotsToGreen": 2,
+      "teeAdvancingOptions": 36,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 6,
+      "teeDispersionSafe": 6,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 136,
+      "teeShotSamples": 216,
+      "type": "splitFairway",
+      "waterArea": 12663.588992142024,
+      "yards": 400
+    },
+    {
+      "bunkerCount": 6,
+      "fairwayArea": 5120.14730193861,
+      "greenArea": 1389.3791049670654,
+      "par": 3,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          187.72813544554555,
+          224.12378159325525
+        ]
+      ],
+      "simulatedShotsToGreen": 1,
+      "teeAdvancingOptions": 18,
+      "teeClub": "3wood",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 6,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 45,
+      "teeShotSamples": 216,
+      "type": "straight",
+      "waterArea": 0,
+      "yards": 147
+    },
+    {
+      "bunkerCount": 5,
+      "fairwayArea": 21623.000246802054,
+      "greenArea": 1781.490599718134,
+      "par": 5,
+      "route": [
+        [
+          200,
+          40
+        ],
+        [
+          201.91628418677817,
+          386.1920672994509
+        ],
+        [
+          203.97791033124926,
+          584.053466801921
+        ],
+        [
+          207.9054434594618,
+          737.6999972858075
+        ]
+      ],
+      "simulatedShotsToGreen": 3,
+      "teeAdvancingOptions": 9,
+      "teeClub": "driver",
+      "teeDispersionPlayable": 9,
+      "teeDispersionSafe": 3,
+      "teeDispersionSamples": 9,
+      "teeSafeOptions": 33,
+      "teeShotSamples": 216,
+      "type": "threeShotPar5",
+      "waterArea": 19886.138358434553,
+      "yards": 580
+    }
+  ],
+  "review": {
+    "candidate": 8,
+    "approved": true,
+    "scores": {
+      "strategy": 4,
+      "withinRoundVariety": 4,
+      "acrossDaysVariety": 4,
+      "fairDifficulty": 4
+    },
+    "reason": "Candidate 8 passes as supplied. Hole 1 is a 400-yard split-fairway par 4 with substantial water right and forward of play; the two-route landing choice gives the tee shot purpose, while all six dispersion probes are playable and safe. Hole 2 is a dry, short 147-yard par 3, a clear change of pace and a scoring opportunity. Hole 3 is a staged 580-yard par 5 with substantial water right and forward of play. Only three of nine tee probes are safe, but all remain playable, making it the demanding counterweight without turning a miss into an automatic penalty. The positional opener, compact target hole, and long staged finish offer distinct decisions. Recent rounds often use familiar par sequences and water, but this set\u2019s split-fairway opener and dry short par 3 distinguish its playing families from recent layouts. Geometry facts confirm water on Holes 1 and 3 and none on Hole 2. No edits are needed.",
+    "edits": []
+  },
+  "playingProfile": {
+    "routingFamilies": [
+      "long-game",
+      "open",
+      "placement"
+    ],
+    "teeClubs": [
+      "3wood",
+      "driver"
+    ],
+    "greenSizes": [
+      "medium",
+      "small"
+    ],
+    "regulationHoles": 3,
+    "underRegulationHoles": 0
+  },
+  "artworkStatus": "approved",
+  "artworkReview": {
+    "reviewKind": "artwork-only-v1",
+    "candidate": 8,
+    "approved": true,
+    "scores": {
+      "geometryFidelity": 5,
+      "naturalGreens": 5,
+      "visualClarity": 4,
+      "styleConsistency": 5
+    },
+    "reason": "The numbered tee-to-green routing, mapped water and bunkers, property silhouette, and visible tees are represented clearly. Greens read as continuous putting surfaces, and the fairway sections have visible crosswise mowing stripes. The wooded rendering is consistent with the reference without adding paths or apparent unmapped crossings.",
+    "issues": []
+  }
+}
