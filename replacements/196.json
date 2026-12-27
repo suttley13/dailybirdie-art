@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "course": 196,
+  "date": "2026-12-29",
+  "replacementMatchupID": "daily-pair-v1-196-acc9678a934c373897fa529f6a69913b1d75a54b401d40a66c504132176b42e3",
+  "previousSources": [
+    {
+      "schemaVersion": 1,
+      "course": 196,
+      "geometrySHA256": "3f3967d1e445251bea5dd44e21cecaed40004ce8bb85ff302e550380bbfd5eb3",
+      "artworkSHA256": "ee701ad4bd17e14148dd3f2abf57d238f682f5d4e27561fd05a741995462165e",
+      "artRulesVersion": "fairway-stripes-v4"
+    }
+  ],
+  "replacedAtUTC": "2026-12-27T17:00:58.195718+00:00"
+}

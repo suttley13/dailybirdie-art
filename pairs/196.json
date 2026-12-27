@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "course": 196,
+  "date": "2026-12-29",
+  "matchupID": "daily-pair-v1-196-acc9678a934c373897fa529f6a69913b1d75a54b401d40a66c504132176b42e3",
+  "members": {
+    "wooded": {
+      "schemaVersion": 1,
+      "course": 196,
+      "geometrySHA256": "46e48db2ce8ff64dd3773b5643c095478e0f99c73feb0662fb337e8de21951f7",
+      "artworkSHA256": "e3f0ee50e81029f192b04da1821545eb91f08dc2de59695af1115a7df64847d1",
+      "artRulesVersion": "fairway-stripes-v4"
+    },
+    "palmSprings": {
+      "schemaVersion": 2,
+      "course": 196,
+      "geometrySHA256": "94c868e6651fca3fdb6c9f92d70a74fb58da04ce48f91b81e75893ded61ae785",
+      "artworkSHA256": "188803470b2cf7886aae1789b36f0879fe4f9640c4fb0654abccfdcf0168b34a",
+      "artRulesVersion": "palm-springs-stripes-v2",
+      "gameplayRules": "environments-v1",
+      "environment": "palmSprings"
+    }
+  },
+  "correspondence": {
+    "palmSpringsGeometrySHA256": "94c868e6651fca3fdb6c9f92d70a74fb58da04ce48f91b81e75893ded61ae785",
+    "policy": "near-identical-v1",
+    "validator": "environment-authoring-1",
+    "woodedGeometrySHA256": "46e48db2ce8ff64dd3773b5643c095478e0f99c73feb0662fb337e8de21951f7"
+  }
+}
