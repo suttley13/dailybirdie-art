@@ -1,0 +1,234 @@
+{
+  "course": 195,
+  "date": "2026-12-28",
+  "name": "Bramble Lakes",
+  "studioJob": "363bea86-9184-44f2-b65c-f8fb7f3753d7",
+  "draftFingerprint": "398fde1ee6c66128c81d20c74f09c3d2e7e2844425a0129582221495097a1b1f",
+  "approval": {
+    "generated": {
+      "run": "153c84df-bc0a-47b2-9e2c-f46d3bfcef1d",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-6",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2026-12-27T02:35:00.195Z",
+    "playtested": true,
+    "humanApproved": true,
+    "retainedOlder": {
+      "legacy": {
+        "course": 195,
+        "artworkSHA256": "5be89f5ed5f7931353ad34d07fee2e9c0e7089bd387d3766d63ad06bd3c03ee9",
+        "schemaVersion": 1,
+        "geometrySHA256": "c805d5f9ae3cd5232ee755a0afd485422b811a37b4843ddf5c3c061abf308036",
+        "artRulesVersion": "fairway-stripes-v4"
+      },
+      "pairMatchupID": null
+    },
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "No automatic artwork check was run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "b87131a4c4430f937f2382f6e7c4ee0de31dee98d8431a31d24a57c729136bf7",
+          "artworkSHA256": "636b306be4ff924b683a67e14f11122902dcc04707312cd8e8cdde208c63c46f",
+          "geometrySHA256": "18bd564f7ce7855618e5a3aaa102a47c076c02dfd1e797dc77673a43106463ee",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "b87131a4c4430f937f2382f6e7c4ee0de31dee98d8431a31d24a57c729136bf7",
+        "artworkSHA256": "636b306be4ff924b683a67e14f11122902dcc04707312cd8e8cdde208c63c46f",
+        "geometrySHA256": "18bd564f7ce7855618e5a3aaa102a47c076c02dfd1e797dc77673a43106463ee",
+        "acceptedFindings": [
+          "b87131a4c4430f937f2382f6e7c4ee0de31dee98d8431a31d24a57c729136bf7:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "No automatic artwork check was run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "a08000f078d53bd5278906e2c43fcd820d4965ab201ee5e4d41a3450f9eab104",
+          "artworkSHA256": "4ef2c467174a6ccbb2f1d16b603b6f2d0fb712be8877524afde0a13a7ac7308f",
+          "geometrySHA256": "04b01257285879983f3dc1f4c6a8970005f0b2cd1a4dd71216d08eb3430535a2",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "a08000f078d53bd5278906e2c43fcd820d4965ab201ee5e4d41a3450f9eab104",
+        "artworkSHA256": "4ef2c467174a6ccbb2f1d16b603b6f2d0fb712be8877524afde0a13a7ac7308f",
+        "geometrySHA256": "04b01257285879983f3dc1f4c6a8970005f0b2cd1a4dd71216d08eb3430535a2",
+        "acceptedFindings": [
+          "a08000f078d53bd5278906e2c43fcd820d4965ab201ee5e4d41a3450f9eab104:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "d743b2123561593858429567aed03d5602d05e1679611fe061e8a1bc58ef9443",
+  "artworkSHA256": "636b306be4ff924b683a67e14f11122902dcc04707312cd8e8cdde208c63c46f",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "review",
+        "hole": 0,
+        "detail": "No automatic artwork check was run on this illustration.",
+        "region": null,
+        "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+      }
+    ],
+    "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+    "reviews": [],
+    "approved": false,
+    "artworkSHA256": "636b306be4ff924b683a67e14f11122902dcc04707312cd8e8cdde208c63c46f",
+    "geometrySHA256": "18bd564f7ce7855618e5a3aaa102a47c076c02dfd1e797dc77673a43106463ee",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "b87131a4c4430f937f2382f6e7c4ee0de31dee98d8431a31d24a57c729136bf7"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": true,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 49.53729261828307,
+        "addedFairwayPercent": 0.44253450290887253,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                211.93667237951945,
+                371.64380934017555
+              ],
+              [
+                211.9425438267672,
+                371.6296344125993
+              ],
+              [
+                211.9921110532944,
+                371.56503714532766
+              ],
+              [
+                224.31717023866366,
+                353.8676998176512
+              ],
+              [
+                224.73529617906942,
+                355.8920023502158
+              ],
+              [
+                213.25951236816914,
+                372.3698799933572
+              ],
+              [
+                213.25279128104987,
+                372.3861061330344
+              ],
+              [
+                213.1841518701572,
+                372.4755587548866
+              ],
+              [
+                212.59766755390854,
+                372.00787027281683
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                236.2425037465253,
+                339.3690038835958
+              ],
+              [
+                236.3662147985541,
+                336.56668707235644
+              ],
+              [
+                250.8735392262193,
+                315.73587317872403
+              ],
+              [
+                250.88026031333857,
+                315.71964703904683
+              ],
+              [
+                250.91927479967742,
+                315.6688023705417
+              ],
+              [
+                252.1514932812824,
+                316.5269634279871
+              ],
+              [
+                252.14094054109404,
+                316.54071602675356
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 150,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 488,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 622,
+      "type": "straight"
+    }
+  ],
+  "retainedOlder": {
+    "legacy": {
+      "course": 195,
+      "artworkSHA256": "5be89f5ed5f7931353ad34d07fee2e9c0e7089bd387d3766d63ad06bd3c03ee9",
+      "schemaVersion": 1,
+      "geometrySHA256": "c805d5f9ae3cd5232ee755a0afd485422b811a37b4843ddf5c3c061abf308036",
+      "artRulesVersion": "fairway-stripes-v4"
+    },
+    "pairMatchupID": null
+  }
+}
