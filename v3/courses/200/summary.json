@@ -1,0 +1,141 @@
+{
+  "course": 200,
+  "date": "2027-01-02",
+  "name": "Cypress Point",
+  "studioJob": "d43f5021-13fe-4bbe-8736-a9c8c87d40ef",
+  "draftFingerprint": "5e989f934d05a4b07abeda10bbb13c6bc3f62628256accfd9e2e2e8ed8ebfdaa",
+  "approval": {
+    "generated": {
+      "run": "1de60bda-1d41-450f-9e12-c8fb02828439",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-6",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2026-12-28T15:49:17.369Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "No automatic artwork check was run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "86a599ce6df30f8cd8df45241497fe715c1eaa60bb2e3715ce201b5d846f92c0",
+          "artworkSHA256": "89cb1c1c7cae3453b0b62725b4c14a2b8e7b32aefa41f11e956d7f0a8ae4961e",
+          "geometrySHA256": "572fcec165c7730b4057a2204c47346dae19de9fb4b54682a309d9c4b9df8f03",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "86a599ce6df30f8cd8df45241497fe715c1eaa60bb2e3715ce201b5d846f92c0",
+        "artworkSHA256": "89cb1c1c7cae3453b0b62725b4c14a2b8e7b32aefa41f11e956d7f0a8ae4961e",
+        "geometrySHA256": "572fcec165c7730b4057a2204c47346dae19de9fb4b54682a309d9c4b9df8f03",
+        "acceptedFindings": [
+          "86a599ce6df30f8cd8df45241497fe715c1eaa60bb2e3715ce201b5d846f92c0:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "No automatic artwork check was run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "eea978eef1462988714eb584d5b6541decb5285f176fa80f51838f390051c44a",
+          "artworkSHA256": "cd35153f51fa6c6d683e3569d941d9eb6fd321a06aec6af76d66881ce260c291",
+          "geometrySHA256": "fb91f459dd3fcdbc4220171cb97b2964855466bfdd8b03012038664b6ad158ec",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "eea978eef1462988714eb584d5b6541decb5285f176fa80f51838f390051c44a",
+        "artworkSHA256": "cd35153f51fa6c6d683e3569d941d9eb6fd321a06aec6af76d66881ce260c291",
+        "geometrySHA256": "fb91f459dd3fcdbc4220171cb97b2964855466bfdd8b03012038664b6ad158ec",
+        "acceptedFindings": [
+          "eea978eef1462988714eb584d5b6541decb5285f176fa80f51838f390051c44a:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "9cc26db65150a5529d9b0b454d009f577b28adcc1c2cb0788b2dba4b5583ce63",
+  "artworkSHA256": "89cb1c1c7cae3453b0b62725b4c14a2b8e7b32aefa41f11e956d7f0a8ae4961e",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "review",
+        "hole": 0,
+        "detail": "No automatic artwork check was run on this illustration.",
+        "region": null,
+        "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+      }
+    ],
+    "reason": "No automatic artwork check was run. The owner looked at this illustration in Generated courses and chose to publish it.",
+    "reviews": [],
+    "approved": false,
+    "artworkSHA256": "89cb1c1c7cae3453b0b62725b4c14a2b8e7b32aefa41f11e956d7f0a8ae4961e",
+    "geometrySHA256": "572fcec165c7730b4057a2204c47346dae19de9fb4b54682a309d9c4b9df8f03",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "86a599ce6df30f8cd8df45241497fe715c1eaa60bb2e3715ce201b5d846f92c0"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": true,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 154,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 439,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 558,
+      "type": "straight"
+    }
+  ]
+}
