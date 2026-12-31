@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 3,
+  "course": 204,
+  "gameplayRules": "studio-v1",
+  "geometrySHA256": "73e0a6ab399a26ef15042167c033d608c3fe6dbd99ce85484224e0d29bfb3d91",
+  "artworkSHA256": "c715c73777107c60e92ca9e9d9c5230f1d8e3c6b7869ec9de6181483fdbdeca2",
+  "artRulesVersion": "course-studio-artwork-1",
+  "minimumAppVersion": "1.8",
+  "forest": "sandhills"
+}
