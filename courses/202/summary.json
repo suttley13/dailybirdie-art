@@ -1,0 +1,141 @@
+{
+  "course": 202,
+  "date": "2027-01-04",
+  "name": "Heron Creek",
+  "studioJob": "09274a59-6870-4525-900a-41a9aa082009",
+  "draftFingerprint": "6e769c761b70923b45382248b011310f718727658f5231e46569fa6d17c8bd6a",
+  "approval": {
+    "generated": {
+      "run": "0b5a4f6a-bc6e-49d4-82fa-34e4d35f027e",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-7",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2026-12-31T02:56:34.013Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "Studio's artwork checks were not run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "40a840b90f31f33c86771012bef006a7d1da3c1373125551fcce949ded9a9c4e",
+          "artworkSHA256": "184653c28f0d9d45f38b9c94e4d9a2ce8684b5ba0850aa9c1d052cace6c7aee3",
+          "geometrySHA256": "e21cfe65bab4251f4cf205389d0fc559340ed69a57acc6465cf3bbcabc604d6c",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "40a840b90f31f33c86771012bef006a7d1da3c1373125551fcce949ded9a9c4e",
+        "artworkSHA256": "184653c28f0d9d45f38b9c94e4d9a2ce8684b5ba0850aa9c1d052cace6c7aee3",
+        "geometrySHA256": "e21cfe65bab4251f4cf205389d0fc559340ed69a57acc6465cf3bbcabc604d6c",
+        "acceptedFindings": [
+          "40a840b90f31f33c86771012bef006a7d1da3c1373125551fcce949ded9a9c4e:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "Studio's artwork checks were not run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "c03255cde7cb217d2220293ce2398975e9dfcada61e86f37dac4466f7d0166e9",
+          "artworkSHA256": "b7559a2002df3d5bc8a5848615d7769413877daedc452b06538d15cb37676a0a",
+          "geometrySHA256": "b0ab66f8b8c5c9e23b6d588a7aeaed2fa43982a3ee819ca2991ca47f00e758f7",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "c03255cde7cb217d2220293ce2398975e9dfcada61e86f37dac4466f7d0166e9",
+        "artworkSHA256": "b7559a2002df3d5bc8a5848615d7769413877daedc452b06538d15cb37676a0a",
+        "geometrySHA256": "b0ab66f8b8c5c9e23b6d588a7aeaed2fa43982a3ee819ca2991ca47f00e758f7",
+        "acceptedFindings": [
+          "c03255cde7cb217d2220293ce2398975e9dfcada61e86f37dac4466f7d0166e9:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "77849f2ce850c20d2811d96bcf94a646a7374c15a3b7dce0c89b2cb2007055c5",
+  "artworkSHA256": "b7559a2002df3d5bc8a5848615d7769413877daedc452b06538d15cb37676a0a",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "review",
+        "hole": 0,
+        "detail": "Studio's artwork checks were not run on this illustration.",
+        "region": null,
+        "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+      }
+    ],
+    "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+    "reviews": [],
+    "approved": false,
+    "artworkSHA256": "b7559a2002df3d5bc8a5848615d7769413877daedc452b06538d15cb37676a0a",
+    "geometrySHA256": "b0ab66f8b8c5c9e23b6d588a7aeaed2fa43982a3ee819ca2991ca47f00e758f7",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "c03255cde7cb217d2220293ce2398975e9dfcada61e86f37dac4466f7d0166e9"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 205,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 430,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 618,
+      "type": "straight"
+    }
+  ]
+}
