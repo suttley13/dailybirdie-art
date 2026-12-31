@@ -1,0 +1,254 @@
+{
+  "course": 205,
+  "date": "2027-01-07",
+  "name": "Saddle Reach",
+  "studioJob": "e4cb5efe-3539-4f67-90dc-9527b4626f69",
+  "draftFingerprint": "1c3ce22760b56cbc50784875f2e6aa0891cd963ca63260aec6ed5d2c97a4283c",
+  "approval": {
+    "generated": {
+      "run": "439248bb-23fb-4d74-9772-c90995d33a3c",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-7",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2026-12-31T04:38:25.075Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "Studio's artwork checks were not run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "3f7e4ee4880be4c44eb6f64d239549f486c537c2e35802fa2a924d9678352e79",
+          "artworkSHA256": "caf07d56093e2b3ec58d2a2f8be025f476d8d738141225d76013a913f3e594af",
+          "geometrySHA256": "2475bf03537519efe08c1e5b19b9aff32b8de0127ef6f0e8669bd2012e5ccd14",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "3f7e4ee4880be4c44eb6f64d239549f486c537c2e35802fa2a924d9678352e79",
+        "artworkSHA256": "caf07d56093e2b3ec58d2a2f8be025f476d8d738141225d76013a913f3e594af",
+        "geometrySHA256": "2475bf03537519efe08c1e5b19b9aff32b8de0127ef6f0e8669bd2012e5ccd14",
+        "acceptedFindings": [
+          "3f7e4ee4880be4c44eb6f64d239549f486c537c2e35802fa2a924d9678352e79:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "Studio's artwork checks were not run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "7c8dd39b13f68e756dc326f5029bbd23bd7f4c869fec540216e76baf9bc5f4c8",
+          "artworkSHA256": "be38972b9d8abd661dbf2e66f766f699b13a2d640215643ab010ccaf8865bb1d",
+          "geometrySHA256": "07b80fff9c36b1c63f92fc3ad41bf8883e990669e9e7dedba14cff90724d449f",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "7c8dd39b13f68e756dc326f5029bbd23bd7f4c869fec540216e76baf9bc5f4c8",
+        "artworkSHA256": "be38972b9d8abd661dbf2e66f766f699b13a2d640215643ab010ccaf8865bb1d",
+        "geometrySHA256": "07b80fff9c36b1c63f92fc3ad41bf8883e990669e9e7dedba14cff90724d449f",
+        "acceptedFindings": [
+          "7c8dd39b13f68e756dc326f5029bbd23bd7f4c869fec540216e76baf9bc5f4c8:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "0244adffa242647cd989b8d2e49ee9d39424431a054572a63341e07e0688eca5",
+  "artworkSHA256": "caf07d56093e2b3ec58d2a2f8be025f476d8d738141225d76013a913f3e594af",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "review",
+        "hole": 0,
+        "detail": "Studio's artwork checks were not run on this illustration.",
+        "region": null,
+        "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+      }
+    ],
+    "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+    "reviews": [],
+    "approved": false,
+    "artworkSHA256": "caf07d56093e2b3ec58d2a2f8be025f476d8d738141225d76013a913f3e594af",
+    "geometrySHA256": "2475bf03537519efe08c1e5b19b9aff32b8de0127ef6f0e8669bd2012e5ccd14",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "3f7e4ee4880be4c44eb6f64d239549f486c537c2e35802fa2a924d9678352e79"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 3,
+        "addedFairwayYards": 5.585457279261795,
+        "addedFairwayPercent": 0.01863854049801114,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                90.96149931522733,
+                110.10283879279827
+              ],
+              [
+                90.98727546403684,
+                109.90704950446819
+              ],
+              [
+                90.99843449621982,
+                109.8801092176291
+              ],
+              [
+                91.26868093858673,
+                108.59763038110171
+              ],
+              [
+                91.2778088011686,
+                108.52829738135497
+              ],
+              [
+                91.32052917713915,
+                108.4251612702972
+              ],
+              [
+                92.0085043727942,
+                108.72408666968505
+              ],
+              [
+                92.75550571799347,
+                108.7960213113318
+              ],
+              [
+                92.73919994441981,
+                108.91987595801513
+              ],
+              [
+                92.72804091223684,
+                108.94681624485422
+              ],
+              [
+                92.45779446986992,
+                110.22929508138161
+              ],
+              [
+                92.45402314609677,
+                110.257941129442
+              ],
+              [
+                91.58445841578745,
+                110.07470475307407
+              ],
+              [
+                90.97578316661537,
+                110.2113354157246
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                94.02925499866956,
+                91.08695372890915
+              ],
+              [
+                94.03096436864419,
+                91.07396977489412
+              ],
+              [
+                94.38436916862689,
+                87.40405699096253
+              ],
+              [
+                94.38263521365674,
+                87.39088629536671
+              ],
+              [
+                94.393801572212,
+                87.30606938144645
+              ],
+              [
+                95.13910693409186,
+                87.39088629536671
+              ],
+              [
+                95.8789644511262,
+                87.26468889155562
+              ],
+              [
+                95.89557865452697,
+                87.39088629536671
+              ],
+              [
+                95.88439890931649,
+                87.47580489102847
+              ],
+              [
+                95.53099410933379,
+                91.14571767496008
+              ],
+              [
+                95.53272806430394,
+                91.1588883705559
+              ],
+              [
+                95.52325768906809,
+                91.23082301220265
+              ]
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 207,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 471,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 648,
+      "type": "straight"
+    }
+  ]
+}
