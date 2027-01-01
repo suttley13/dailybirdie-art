@@ -1,0 +1,230 @@
+{
+  "course": 207,
+  "date": "2027-01-09",
+  "name": "Curlew Run",
+  "studioJob": "b22c663d-7125-48bd-98d5-613fe37f38da",
+  "draftFingerprint": "b4069831f35ed927261a7b57838b03dccb35a885bb514527e30662228377e00b",
+  "approval": {
+    "generated": {
+      "run": "de7a9d29-25d8-44b6-825a-df8e41fd3a56",
+      "policy": "generated-courses-v1",
+      "pipeline": "auto-7",
+      "playtest": "simulated"
+    },
+    "approvedAt": "2027-01-01T23:40:13.594Z",
+    "playtested": true,
+    "humanApproved": true,
+    "artworkOverrides": [
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "Studio's artwork checks were not run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "7d3ac8dc0f1eda769fe3c474afff0450f29efa7e2cb424ca0887f6cf470c4144",
+          "artworkSHA256": "0e909ce550520c95bfd7dda4f2e8fade732b55e4d6e00b28825dd78ce4b8eb15",
+          "geometrySHA256": "68dd0d60e7f228af3e8a280b06d4cc9646a18dc7468e84258d5361e9048b7186",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "7d3ac8dc0f1eda769fe3c474afff0450f29efa7e2cb424ca0887f6cf470c4144",
+        "artworkSHA256": "0e909ce550520c95bfd7dda4f2e8fade732b55e4d6e00b28825dd78ce4b8eb15",
+        "geometrySHA256": "68dd0d60e7f228af3e8a280b06d4cc9646a18dc7468e84258d5361e9048b7186",
+        "acceptedFindings": [
+          "7d3ac8dc0f1eda769fe3c474afff0450f29efa7e2cb424ca0887f6cf470c4144:0"
+        ]
+      },
+      {
+        "policy": "studio-human-artwork-v1",
+        "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+        "review": {
+          "issues": [
+            {
+              "code": "review",
+              "hole": 0,
+              "detail": "Studio's artwork checks were not run on this illustration.",
+              "region": null,
+              "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+            }
+          ],
+          "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+          "reviews": [],
+          "approved": false,
+          "decisionKey": "1bc8703b81cd247d6ae2051b48e16ae46d21c0f79e905cae2def7885905ec0f2",
+          "artworkSHA256": "ad831e7b2a38b560a67cb9e71a8e190e92665a3d19628f8ba325ef8c05897f5b",
+          "geometrySHA256": "dd836bb00cb8d14a372d3342a1214bcf3b0a4a9f399ead3dccea94592aa89d9e",
+          "geometryEncoding": "studio-stable-json-v1"
+        },
+        "decisionKey": "1bc8703b81cd247d6ae2051b48e16ae46d21c0f79e905cae2def7885905ec0f2",
+        "artworkSHA256": "ad831e7b2a38b560a67cb9e71a8e190e92665a3d19628f8ba325ef8c05897f5b",
+        "geometrySHA256": "dd836bb00cb8d14a372d3342a1214bcf3b0a4a9f399ead3dccea94592aa89d9e",
+        "acceptedFindings": [
+          "1bc8703b81cd247d6ae2051b48e16ae46d21c0f79e905cae2def7885905ec0f2:0"
+        ]
+      }
+    ],
+    "compatibilityApproved": true
+  },
+  "artworkStatus": "approved",
+  "geometrySHA256": "6c3ca6819b343a9817c0e55d8a8ddffe2a0a9ce3e60238f5ddb841571e4700b8",
+  "artworkSHA256": "0e909ce550520c95bfd7dda4f2e8fade732b55e4d6e00b28825dd78ce4b8eb15",
+  "artworkReview": {
+    "issues": [
+      {
+        "code": "review",
+        "hole": 0,
+        "detail": "Studio's artwork checks were not run on this illustration.",
+        "region": null,
+        "consequence": "There is no automated verdict. The owner saw the illustration in Generated courses before publishing it."
+      }
+    ],
+    "reason": "Studio's artwork checks were not run. The owner looked at this illustration in Generated courses and chose to publish it.",
+    "reviews": [],
+    "approved": false,
+    "artworkSHA256": "0e909ce550520c95bfd7dda4f2e8fade732b55e4d6e00b28825dd78ce4b8eb15",
+    "geometrySHA256": "68dd0d60e7f228af3e8a280b06d4cc9646a18dc7468e84258d5361e9048b7186",
+    "geometryEncoding": "studio-stable-json-v1",
+    "decisionKey": "7d3ac8dc0f1eda769fe3c474afff0450f29efa7e2cb424ca0887f6cf470c4144"
+  },
+  "compatibility": {
+    "policy": "studio-compatible-v1",
+    "holes": [
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      },
+      {
+        "sections": 2,
+        "addedFairwayYards": 27.78841062689329,
+        "addedFairwayPercent": 0.2360789442081732,
+        "waterReshaped": false,
+        "addedFairway": [
+          [
+            [
+              [
+                196.65162135700857,
+                419.83537935639674
+              ],
+              [
+                196.9756671756185,
+                419.157809379076
+              ],
+              [
+                197.13561996107833,
+                418.4223958423428
+              ],
+              [
+                197.17145646394857,
+                418.42711380745044
+              ],
+              [
+                197.24474800500175,
+                418.4574721577619
+              ],
+              [
+                216.78596535823948,
+                425.3908774448129
+              ],
+              [
+                217.2475288474937,
+                426.28989190951194
+              ],
+              [
+                218.0331901353827,
+                427.0986187071755
+              ],
+              [
+                219.62672795987106,
+                427.63411979528814
+              ],
+              [
+                220.5994469646721,
+                427.6834082852241
+              ],
+              [
+                221.44005587879786,
+                427.4130536919534
+              ],
+              [
+                221.59688730000363,
+                427.09783720190757
+              ],
+              [
+                225.1327027165757,
+                428.3523773290729
+              ],
+              [
+                225.15221290677482,
+                428.35494589434103
+              ],
+              [
+                225.20754866842202,
+                428.3778667172995
+              ],
+              [
+                226.21985753415498,
+                425.52475965736147
+              ],
+              [
+                223.60716030039617,
+                432.8884261977318
+              ],
+              [
+                224.7052985684674,
+                429.7934162146336
+              ],
+              [
+                224.68734278906146,
+                429.7859786872807
+              ],
+              [
+                196.79938807748755,
+                419.8910735159697
+              ],
+              [
+                196.77987788728842,
+                419.8885049507016
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "sections": 1,
+        "addedFairwayYards": 0,
+        "addedFairwayPercent": 0,
+        "waterReshaped": false,
+        "addedFairway": []
+      }
+    ]
+  },
+  "holes": [
+    {
+      "par": 3,
+      "lengthYards": 226,
+      "type": "straight"
+    },
+    {
+      "par": 4,
+      "lengthYards": 442,
+      "type": "straight"
+    },
+    {
+      "par": 5,
+      "lengthYards": 550,
+      "type": "straight"
+    }
+  ]
+}
